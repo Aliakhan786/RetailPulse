@@ -12,4 +12,16 @@
 | 6 | **The data does not say why** a product's sales change. | Example: the Colorbuds decline is measured, but its cause (price, competition, ranging) is unknown. |
 | 7 | **Currency is not stated.** | Values are reported with `$` exactly as in the files. |
 
-Inventory and forecasting limitations will be added in Phases 5–6.
+
+## Inventory
+
+| # | Limitation / assumption | Effect |
+|---|---|---|
+| 8 | **One undated stock snapshot**, assumed to be 2023-09-30 | No stock history: we cannot see how long items were out of stock, and turnover uses the snapshot in place of average inventory. |
+| 9 | **Lead time, service level, review period and thresholds are assumptions** | Results change with them. See the sensitivity table in `business_rules.md`. |
+| 10 | **No supplier data** | Lead time is the same for every product, and minimum order quantities and pack sizes are ignored. |
+| 11 | **Very uneven daily demand** (std dev about 4× the mean) | The normal-distribution safety-stock formula gives large buffers for spiky items. A real system might use a different demand model. |
+| 12 | **41 store-product pairs have no stock record** | Treated as unknown and excluded from reorder suggestions. They need data review, not a guess. |
+| 13 | **Sales while out of stock are unobserved** | If an item was out of stock for part of the window, its demand is under-estimated. All 77 currently out-of-stock items sold within the last 10 days, so the effect is small here. |
+
+Forecasting limitations will be added in Phase 6.

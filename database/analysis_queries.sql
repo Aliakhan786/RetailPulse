@@ -360,3 +360,94 @@ WHERE NOT EXISTS (
 )
 GROUP BY p.product_name
 ORDER BY stores_without_record DESC;
+
+
+-- =============================================================================
+-- SECTION E - REORDER LEVELS AND STOCKOUT RISK
+-- Requires: python src/inventory_analysis.py --update-db  (fills inventory.reorder_level)
+-- Assumptions (same as src/inventory_analysis.py InventoryConfig):
+--   demand window 90 days ending on the snapshot date, lead time 7 days, z = 1.65
+-- =============================================================================
+
+\echo ''
+\echo '=== Q16. Independent SQL check of the reorder points calculated in Python ==='
+-- Rebuilds daily demand in SQL (days without sales count as 0), then:
+--   reorder point = CEIL(avg daily demand x lead time + z x std dev x SQRT(lead time))
+-- and compares it with inventory.reorder_level written by Python. Expected mismatches: 0.
+-- [CTEs, generate_series, LEFT JOIN, STDDEV_SAMP, GREATEST]
+WITH params AS (
+    SELECT MAX(order_date) AS snapshot, 90 AS window_days, 7 AS lead_time, 1.65 AS z
+    FROM sales
+),
+pair_first_sale AS (
+    SELECT store_id, product_id, MIN(order_date) AS first_sale
+    FROM sales
+    GROUP BY store_id, product_id
+),
+calendar AS (            -- one row per store-product per selling day in the window
+    SELECT f.store_id, f.product_id, d::DATE AS day
+    FROM pair_first_sale f
+    CROSS JOIN params p
+    CROSS JOIN LATERAL generate_series(
+        GREATEST(f.first_sale, p.snapshot - (p.window_days - 1)), p.snapshot, INTERVAL '1 day') AS d
+),
+daily AS (
+    SELECT c.store_id, c.product_id, c.day, COALESCE(SUM(s.quantity), 0) AS units
+    FROM calendar c
+    LEFT JOIN sales s
+           ON s.store_id = c.store_id AND s.product_id = c.product_id AND s.order_date = c.day
+    GROUP BY c.store_id, c.product_id, c.day
+),
+demand AS (
+    SELECT store_id, product_id,
+           AVG(units)                         AS avg_daily_demand,
+           COALESCE(STDDEV_SAMP(units), 0)    AS demand_std
+    FROM daily
+    GROUP BY store_id, product_id
+),
+sql_rop AS (
+    SELECT i.store_id, i.product_id, i.reorder_level AS python_reorder_point,
+           CEIL(COALESCE(d.avg_daily_demand, 0) * p.lead_time
+                + p.z * COALESCE(d.demand_std, 0) * SQRT(p.lead_time))::INT AS sql_reorder_point
+    FROM inventory i
+    CROSS JOIN params p
+    LEFT JOIN demand d ON d.store_id = i.store_id AND d.product_id = i.product_id
+)
+SELECT COUNT(*)                                                         AS inventory_rows,
+       COUNT(*) FILTER (WHERE python_reorder_point IS NULL)             AS reorder_level_missing,
+       COUNT(*) FILTER (WHERE python_reorder_point = sql_reorder_point) AS matching,
+       COUNT(*) FILTER (WHERE python_reorder_point <> sql_reorder_point) AS mismatching
+FROM sql_rop;
+
+
+\echo ''
+\echo '=== Q17. Which products are below their reorder level? (count of stores per product) ==='
+-- [JOIN, FILTER, HAVING]
+SELECT
+    p.product_name,
+    COUNT(*) FILTER (WHERE i.available_stock = 0)                                  AS stores_out_of_stock,
+    COUNT(*) FILTER (WHERE i.available_stock > 0 AND i.available_stock <= i.reorder_level) AS stores_below_reorder_level,
+    COUNT(*)                                                                       AS stores_with_record
+FROM inventory i
+JOIN products p ON p.product_id = i.product_id
+WHERE i.reorder_level > 0           -- a reorder level of 0 means no recent demand
+GROUP BY p.product_name
+HAVING COUNT(*) FILTER (WHERE i.available_stock <= i.reorder_level) > 0
+ORDER BY COUNT(*) FILTER (WHERE i.available_stock <= i.reorder_level) DESC, p.product_name
+LIMIT 15;
+
+
+\echo ''
+\echo '=== Q18. Reorder summary by category: stock value and items needing reorder ==='
+-- [JOIN, aggregation, FILTER]
+SELECT
+    p.category,
+    COUNT(*)                                                                   AS store_product_rows,
+    COUNT(*) FILTER (WHERE i.reorder_level > 0 AND i.available_stock <= i.reorder_level) AS reorder_needed,
+    ROUND(100.0 * COUNT(*) FILTER (WHERE i.reorder_level > 0 AND i.available_stock <= i.reorder_level)
+          / COUNT(*), 1)                                                       AS reorder_needed_pct,
+    SUM(i.available_stock * p.unit_cost)                                       AS stock_value_at_cost
+FROM inventory i
+JOIN products p ON p.product_id = i.product_id
+GROUP BY p.category
+ORDER BY reorder_needed_pct DESC;
