@@ -1,0 +1,44 @@
+table,check,rows_affected,action
+products,raw rows,35,loaded
+products,missing Product_ID,0,none
+products,missing Product_Name,0,none
+products,missing Product_Category,0,none
+products,missing Product_Cost,0,none
+products,missing Product_Price,0,none
+products,duplicate Product_ID,0,none
+products,cost or price <= 0,0,none
+products,price below cost,0,kept (business finding)
+products,clean rows,35,saved
+stores,raw rows,50,loaded
+stores,city typo 'Cuidad de Mexico',4,corrected to 'Ciudad de Mexico'
+stores,invalid Store_Open_Date,0,set to missing (not required)
+stores,missing Store_ID,0,none
+stores,missing Store_Name,0,none
+stores,duplicate Store_ID,0,none
+stores,clean rows,50,saved
+sales,raw rows,829262,loaded
+sales,exact duplicate rows,0,none
+sales,invalid Date (unparseable),0,none
+sales,non-integer Units,0,none
+sales,missing Sale_ID,0,none
+sales,missing Date,0,none
+sales,missing Store_ID,0,none
+sales,missing Product_ID,0,none
+sales,missing Units,0,none
+sales,duplicate Sale_ID (different content),0,none
+sales,Units <= 0,0,none
+sales,unknown Product_ID,0,none
+sales,unknown Store_ID,0,none
+sales,sale before store open date,0,kept (reported only)
+sales,clean rows,829262,saved
+inventory,raw rows,1593,loaded
+inventory,missing Store_ID,0,none
+inventory,missing Product_ID,0,none
+inventory,missing Stock_On_Hand,0,none
+inventory,duplicate Store_ID + Product_ID,0,none
+inventory,Stock_On_Hand < 0,0,none
+inventory,unknown Product_ID or Store_ID,0,none
+inventory,zero stock rows,77,kept (out of stock)
+inventory,clean rows,1593,saved
+inventory,sold but no inventory record,41,kept; stock treated as unknown
+inventory,inventory record never sold,3,kept; dead-stock candidate

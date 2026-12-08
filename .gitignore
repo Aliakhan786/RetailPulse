@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets: never commit database credentials
+.env
+*.env
+pgpass.conf
+
+# Power BI temp / lock files
+~$*.pbix
+*.pbix.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large regenerated file (run src/data_cleaning.py to recreate)
+data/processed/sales_clean.csv
