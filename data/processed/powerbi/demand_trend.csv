@@ -1,0 +1,36 @@
+product_id,recent_avg,same_weeks_last_year_avg,change_vs_last_year_pct,previous_weeks_avg,change_vs_previous_weeks_pct,trend,trend_basis
+1,381.25,567.25,-32.789775231379465,489.625,-22.13428644370692,Decreasing,last 8 weeks vs same 8 weeks last year
+2,429.875,308.125,39.5131845841785,470.125,-8.561552778516353,Increasing,last 8 weeks vs same 8 weeks last year
+3,970.875,593.25,63.65360303413401,1335.25,-27.28889721026025,Increasing,last 8 weeks vs same 8 weeks last year
+4,46.25,49.125,-5.852417302798982,50.875,-9.090909090909092,Stable,last 8 weeks vs same 8 weeks last year
+5,48.375,43.5,11.20689655172414,43.625,10.888252148997134,Increasing,last 8 weeks vs same 8 weeks last year
+6,683.125,1346.875,-49.28074245939675,747.25,-8.58146537303446,Decreasing,last 8 weeks vs same 8 weeks last year
+7,267.25,368.125,-27.40237691001698,258.25,3.484995159728945,Decreasing,last 8 weeks vs same 8 weeks last year
+8,801.75,752.125,6.597972411500748,878.875,-8.775423126155596,Stable,last 8 weeks vs same 8 weeks last year
+9,611.875,,,907.125,-32.54788480088191,Insufficient history,no sales in the same weeks last year
+10,349.75,304.5,14.860426929392446,332.25,5.2671181339352895,Increasing,last 8 weeks vs same 8 weeks last year
+11,163.75,,,281.0,-41.72597864768683,Insufficient history,on sale since 2022-11-14: too recent for a same-weeks-last-year comparison
+12,154.125,,,219.5,-29.78359908883827,Insufficient history,on sale since 2023-03-13: too recent for a same-weeks-last-year comparison
+13,248.625,,,229.625,8.274360370168754,Insufficient history,on sale since 2022-07-18: too recent for a same-weeks-last-year comparison
+14,277.5,271.0,2.3985239852398523,361.125,-23.15680166147456,Stable,last 8 weeks vs same 8 weeks last year
+15,287.125,305.625,-6.0531697341513295,304.625,-5.744768157570784,Stable,last 8 weeks vs same 8 weeks last year
+16,33.125,247.75,-86.62966700302725,148.0,-77.61824324324324,Decreasing,last 8 weeks vs same 8 weeks last year
+17,195.0,206.625,-5.626134301270417,245.125,-20.44875063742988,Stable,last 8 weeks vs same 8 weeks last year
+18,578.5,528.625,9.434854575549776,767.875,-24.66221715774052,Stable,last 8 weeks vs same 8 weeks last year
+19,955.375,,,1391.5,-31.34207689543658,Insufficient history,on sale since 2022-08-01: too recent for a same-weeks-last-year comparison
+20,18.25,23.875,-23.56020942408377,23.375,-21.925133689839573,Decreasing,last 8 weeks vs same 8 weeks last year
+21,456.0,246.875,84.70886075949367,479.875,-4.975253972388643,Increasing,last 8 weeks vs same 8 weeks last year
+22,37.125,15.625,137.6,42.625,-12.903225806451612,Increasing,last 8 weeks vs same 8 weeks last year
+23,138.5,,,229.125,-39.55264593562466,Insufficient history,on sale since 2022-08-01: too recent for a same-weeks-last-year comparison
+24,358.75,126.25,184.15841584158412,354.625,1.163200563976031,Increasing,last 8 weeks vs same 8 weeks last year
+25,1342.5,1071.625,25.277032544033595,1656.625,-18.961744510676827,Increasing,last 8 weeks vs same 8 weeks last year
+26,71.125,120.375,-40.91381100726896,87.625,-18.830242510699,Decreasing,last 8 weeks vs same 8 weeks last year
+27,214.375,289.125,-25.85386943363597,237.875,-9.879138202837623,Decreasing,last 8 weeks vs same 8 weeks last year
+28,693.4,,,,,Insufficient history,on sale since 2023-08-21: too recent for a same-weeks-last-year comparison
+29,59.5,,,104.125,-42.85714285714285,Insufficient history,on sale since 2022-06-20: too recent for a same-weeks-last-year comparison
+30,384.875,298.125,29.09853249475891,479.75,-19.775924960917145,Increasing,last 8 weeks vs same 8 weeks last year
+31,479.75,705.875,-32.03470869488224,956.25,-49.830065359477125,Decreasing,last 8 weeks vs same 8 weeks last year
+32,58.25,100.875,-42.25526641883519,87.75,-33.61823361823362,Decreasing,last 8 weeks vs same 8 weeks last year
+33,70.5,39.0,80.76923076923077,66.25,6.415094339622642,Increasing,last 8 weeks vs same 8 weeks last year
+34,111.875,72.25,54.84429065743944,137.625,-18.7102633969119,Increasing,last 8 weeks vs same 8 weeks last year
+35,25.625,24.625,4.060913705583756,50.0,-48.75,Stable,last 8 weeks vs same 8 weeks last year

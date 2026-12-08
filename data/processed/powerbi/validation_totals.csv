@@ -1,0 +1,19 @@
+measure,expected_value
+Total Revenue,14444572.35
+Total Profit,4014029.0
+Profit Margin %,27.79
+Total Orders,829262.0
+Units Sold,1090565.0
+Average Order Value,17.42
+Revenue Jan-Sep 2022,5320115.85
+Revenue Jan-Sep 2023,6962074.27
+Units In Stock,29742.0
+Stock Value at Cost,300209.58
+Out of Stock Items,77.0
+Below Reorder Point Items,907.0
+Items Needing Reorder,984.0
+High Risk Items,377.0
+Slow-Moving Items,287.0
+Units To Reorder,38738.0
+Recommendations,91.0
+High Priority Recommendations,32.0

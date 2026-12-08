@@ -451,3 +451,55 @@ FROM inventory i
 JOIN products p ON p.product_id = i.product_id
 GROUP BY p.category
 ORDER BY reorder_needed_pct DESC;
+
+
+-- =============================================================================
+-- SECTION F. Forecasts and Power BI validation
+-- =============================================================================
+
+\echo ''
+\echo '=== Q19. Forecast for the next 4 weeks vs the last 4 actual weeks (selected model) ==='
+-- [CTE, JOIN, window-free comparison]  Expected forecast total: 46,425 units (moving_average_4w)
+WITH last_4_weeks AS (
+    SELECT product_id, SUM(quantity) AS units_last_4_weeks
+    FROM sales
+    WHERE order_date BETWEEN DATE '2023-08-28' AND DATE '2023-09-24'   -- last 4 complete Monday-Sunday weeks
+    GROUP BY product_id
+),
+next_4_weeks AS (
+    SELECT product_id, SUM(predicted_quantity) AS forecast_next_4_weeks
+    FROM forecasts
+    WHERE model_name = 'moving_average_4w'
+    GROUP BY product_id
+)
+SELECT p.product_name,
+       l.units_last_4_weeks,
+       ROUND(n.forecast_next_4_weeks)                       AS forecast_next_4_weeks,
+       SUM(i.available_stock)                               AS units_in_stock,
+       ROUND(SUM(i.available_stock) / NULLIF(n.forecast_next_4_weeks / 4, 0), 1) AS weeks_of_cover
+FROM next_4_weeks n
+JOIN products p        ON p.product_id = n.product_id
+LEFT JOIN last_4_weeks l ON l.product_id = n.product_id
+LEFT JOIN inventory i  ON i.product_id = n.product_id
+GROUP BY p.product_name, l.units_last_4_weeks, n.forecast_next_4_weeks
+ORDER BY weeks_of_cover NULLS LAST
+LIMIT 10;
+
+
+\echo ''
+\echo '=== Q20. Power BI cross-check: filtered totals the dashboard must reproduce ==='
+-- [JOIN, FILTER]  Must equal Step 6 of powerbi/POWERBI_BUILD_GUIDE.md
+SELECT
+    SUM(s.total_amount) FILTER (WHERE p.category = 'Electronics')                       AS electronics_revenue,
+    ROUND(100 * SUM(s.profit) FILTER (WHERE p.category = 'Electronics')
+              / SUM(s.total_amount) FILTER (WHERE p.category = 'Electronics'), 1)        AS electronics_margin_pct,
+    COUNT(DISTINCT s.order_id) FILTER (WHERE p.category = 'Electronics')                 AS electronics_orders,
+    SUM(s.total_amount) FILTER (WHERE st.store_name = 'Maven Toys Ciudad de Mexico 2')   AS store_cdmx2_revenue,
+    SUM(s.total_amount) FILTER (WHERE p.product_name = 'Lego Bricks')                    AS lego_revenue,
+    SUM(s.total_amount) FILTER (WHERE s.order_date >= DATE '2023-01-01')                 AS revenue_2023,
+    ROUND(100 * (SUM(s.total_amount) FILTER (WHERE s.order_date >= DATE '2023-01-01')
+         / SUM(s.total_amount) FILTER (WHERE s.order_date BETWEEN DATE '2022-01-01' AND DATE '2022-09-30') - 1), 1)
+                                                                                          AS revenue_yoy_pct
+FROM sales s
+JOIN products p ON p.product_id = s.product_id
+JOIN stores st  ON st.store_id  = s.store_id;

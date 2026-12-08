@@ -130,3 +130,33 @@ Last 8 weeks vs the same 8 weeks a year earlier:
   - **no data leakage** (fit and predictions unchanged when future data changes), period ordering
   - trend thresholds at exactly ±10%, last-year comparison, both "insufficient history" cases
 - Forecast totals in PostgreSQL match the CSV output (46,425 units for the moving average, 49,709 for the regression, over 4 weeks × 35 products).
+
+---
+
+## 6. Recommendation engine (Phase 7): `src/recommendations.py`
+- **Rule-based on purpose.** Each recommendation can be traced to one rule and one number, so a manager can check it. The rules and thresholds are in `docs/business_rules.md`.
+- **Inputs come from earlier phases:**
+  - inventory status (Phase 5)
+  - the demand trend and the forecast of the selected model (Phase 6)
+  - profit and margin computed from sales
+- **Tests** (`tests/test_recommendations.py`, 17 tests):
+  - every rule fires, or stays silent, at its threshold
+  - each priority level is assigned
+  - edge cases: exactly 15% margin is not flagged; stores with 0 units are not "slow-moving"
+  - the real output has every required field, unique IDs and correct priority order
+
+## 7. Pipeline, Power BI export and validation (Phases 8–9)
+- `src/data_export.py` runs cleaning → inventory → forecasting → recommendations, then writes 10 Power BI tables (star schema) to `data/processed/powerbi/`. The whole run takes about 35 seconds.
+- **Three-way validation.** Every headline number is calculated three times, and the results must agree:
+
+| Check | Python | PostgreSQL | Result |
+|---|---|---|---|
+| Revenue / profit / orders / units | pandas | `SUM`/`COUNT` | identical: 14,444,572.35 / 4,014,029.00 / 829,262 / 1,090,565 |
+| Reorder points (1,593 rows) | `inventory_analysis.py` | Q16 recomputed from raw sales | 1,593 match, 0 mismatch |
+| Items needing reorder | 984 | Q18: 984 | identical |
+| Filtered totals (category, store, product, year) | `data_export.py` | Q20 | identical |
+| Forecast totals | CSV | `forecasts` table | identical |
+
+- `data_export.py` stops with an error if Python and PostgreSQL disagree.
+- Power BI is the third check. `validation_totals.csv` and Step 6 of `powerbi/POWERBI_BUILD_GUIDE.md` list the values every card must show before screenshots are taken.
+- **Tests:** 81 unit tests run with `python -m unittest discover -s tests`. The SQL reconciliation tests are skipped automatically if PostgreSQL is not running.

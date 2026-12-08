@@ -35,3 +35,12 @@
 | 17 | **Regression not reliably better than the baseline** | The simpler moving average is used. More features (prices, promotions, holidays) are not in the data. |
 | 18 | **New products** (Playfoam, launched Aug 2023) | Too little history to evaluate. A moving-average forecast is still given once 4 weeks exist. |
 | 19 | **Trend needs a full year of history** | 8 products are "Insufficient history" rather than given a misleading figure. |
+
+## Recommendations and dashboard
+
+| # | Limitation | Effect |
+|---|---|---|
+| 20 | **Thresholds are business judgement**, not learned from outcomes | They are documented and set in one place (`RuleConfig`), so a business can tune them. |
+| 21 | **No supplier, discount or competitor data** | "Low profitability" can suggest checking price, cost and discounts, but it cannot say which one is the cause. |
+| 22 | **Stockout risk is chain-level** (all store stock pooled) | It is a lower bound on risk; the store-level reorder list (rule 1) catches local shortages. |
+| 23 | **Power BI reads exported CSVs** | The dashboard is refreshed by re-running `src/data_export.py`, not live from the database. |
