@@ -81,6 +81,26 @@ Calculated for every **store-product pair**, because stock is held, and runs out
 
 Even with no safety stock, 27% of items cannot cover a 7-day lead time, so the low-stock finding does not depend on the buffer chosen. High-risk counts depend only on the lead time.
 
-## Forecasting and recommendation rules
+## Forecasting rules (`src/forecasting.py`)
 
-These will be added in Phases 6–7.
+| Item | Rule |
+|---|---|
+| Demand series | Units per product per **complete** Monday–Sunday week, all stores combined. Starts at the product's first full week on sale; later weeks without sales = 0. |
+| Baseline forecast | Next week = average of the previous 4 weeks |
+| Regression forecast | scikit-learn `LinearRegression` on the previous 4 weeks. Each product is divided by its own average training-week demand so one model fits all products; predictions are scaled back and floored at 0. |
+| Periods | Training: before 10 Apr 2023. **Validation:** 12 weeks from 10 Apr 2023 (chooses the method). **Test:** 12 weeks from 3 Jul 2023 (reports accuracy only). |
+| Evaluation | One week ahead, walk-forward: each week is forecast using only weeks before it |
+| MAE | mean(abs(actual − forecast)), in units per product-week |
+| RMSE | sqrt(mean((actual − forecast)²)); penalises large misses more than MAE |
+| MAE % | MAE ÷ average weekly units, for readability |
+| Method selection | Lower MAE on the **validation** weeks |
+| Future forecast | Next 4 weeks after the data (25 Sep to 16 Oct 2023) with the selected method; each forecast week feeds the next |
+| Demand trend | Average of the last 8 weeks vs the **same 8 weeks one year earlier** (52 weeks back). > +10% Increasing, < −10% Decreasing, otherwise Stable. |
+| Insufficient history | Product on sale for fewer than 8 weeks before last year's comparison weeks, or no sales in those weeks |
+
+**Why the trend uses last year and not the previous 8 weeks:** the last 8 weeks are Aug–Sep, the seasonal summer dip. Against the previous 8 weeks, total demand looks −18.8%; against the same weeks last year it is +25.1%. The sequential change is still reported (`change_vs_previous_weeks_pct`) for context.
+This replaces the "last 8 weeks vs previous 8 weeks" rule proposed in Phase 1, after the data showed that rule mistakes seasonality for decline.
+
+## Recommendation rules
+
+These will be added in Phase 7.

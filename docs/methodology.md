@@ -87,3 +87,46 @@ A product sold in only one of the two periods (new or discontinued) is given the
 
 ### Why safety stock is large for some items
 Daily demand is very uneven: the median standard deviation is about 4× the average, with occasional single days of 50–77 units. The standard formula assumes roughly normal daily demand, so for these spiky items it asks for a large buffer. This is a known limitation of the textbook method and is recorded in `limitations.md`.
+
+---
+
+## 5. Demand forecasting (Phase 6): `src/forecasting.py`
+
+### Approach
+- **Weekly, chain-level demand per product.** Daily sales swing strongly by weekday (Fri/Sat about 1.9× Monday) and by store. Weekly totals per product give a stable series that matches the 7-day replenishment lead time.
+- **Complete weeks only:** 90 weeks, from 3 Jan 2022 to 18 Sep 2023. A product's series starts at its first full week on sale, so there are no fake zeros before launch.
+- **Two methods, as the spec asks:** a 4-week moving-average baseline, and a scikit-learn linear regression on the last 4 weeks. One regression is fitted across all products, after scaling each by its own training average.
+- **No data leakage.** Periods are split by time, never randomly. The model is fitted only on weeks before the period it is scored on, and each forecast uses only earlier weeks. Unit tests prove this: changing the evaluation-period data leaves the fitted model identical.
+- **Choosing vs reporting.** The method is chosen on the validation weeks (Apr–Jun 2023). Accuracy is reported on test weeks (Jul–Sep 2023) that played no part in any choice.
+
+### Results (one week ahead, 34 products; Playfoam excluded because it launched in Aug 2023)
+
+| Period | Method | MAE (units) | RMSE (units) | MAE % of avg weekly units |
+|---|---|---:|---:|---:|
+| Validation | **Moving average (4 weeks)** | **80.9** | **133.8** | **18.3%** |
+| Validation | Linear regression | 85.0 | 145.1 | 19.2% |
+| Test | Moving average (4 weeks) | 71.8 | 107.4 | 19.9% |
+| Test | Linear regression | 69.7 | 100.0 | 19.3% |
+
+**Conclusion:** the regression was worse on validation and only slightly better on test, where it won for just 18 of 34 products. It does **not reliably beat the baseline**, so the 4-week moving average is used for the future forecast and the recommendations. Both forecasts are stored in PostgreSQL (`forecasts.model_name`) for comparison.
+
+**Why the regression struggles:** it learns that weekly demand drifts back towards each product's long-run average (coefficients 0.34, 0.24, 0.07, 0.08 on the last four weeks, plus an intercept of 0.28). For a declining product such as Colorbuds, that pulls forecasts above actual sales: its test MAE was 161.7 units vs 88.9 for the moving average.
+
+**A design that was tried and rejected:** scaling each row by its own recent average instead of the training average was tested on the validation weeks. It made accuracy much worse (MAE 164), because the scaled inputs then always add up to the same value and the regression becomes unstable. It was not used.
+
+### Demand trend results
+Last 8 weeks vs the same 8 weeks a year earlier:
+- **Increasing (11):** e.g. Nerf Gun +184%, Monopoly +138%, Mini Ping Pong Set +85%, Teddy Bear +81%
+- **Decreasing (9):** Jenga −87%, Colorbuds −49%, Supersoaker −42%, PlayDoh Playset −41%, Action Figure −33%, Splash Balls −32%, Dart Gun −27%, PlayDoh Toolkit −26%, Mini Basketball Hoop −24%
+- **Stable (7)** and **Insufficient history (8):** products launched mid-2022 or later, and Dino Egg, which had no sales in Aug–Sep 2022
+
+### Verification
+- **17 unit tests** (`tests/test_forecasting.py`):
+  - complete-week handling, launch weeks and zero weeks
+  - moving-average and lag arithmetic, lags not leaking across products
+  - MAE and RMSE on hand-calculated errors
+  - recursive future forecasts
+  - the regression recovering a known pattern, predictions never negative
+  - **no data leakage** (fit and predictions unchanged when future data changes), period ordering
+  - trend thresholds at exactly ±10%, last-year comparison, both "insufficient history" cases
+- Forecast totals in PostgreSQL match the CSV output (46,425 units for the moving average, 49,709 for the regression, over 4 weeks × 35 products).

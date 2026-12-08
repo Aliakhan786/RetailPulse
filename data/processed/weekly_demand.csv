@@ -1,0 +1,2788 @@
+product_id,week_start,units,product_name
+1,2022-01-03,770.0,Action Figure
+1,2022-01-10,832.0,Action Figure
+1,2022-01-17,655.0,Action Figure
+1,2022-01-24,823.0,Action Figure
+1,2022-01-31,998.0,Action Figure
+1,2022-02-07,699.0,Action Figure
+1,2022-02-14,552.0,Action Figure
+1,2022-02-21,880.0,Action Figure
+1,2022-02-28,810.0,Action Figure
+1,2022-03-07,850.0,Action Figure
+1,2022-03-14,944.0,Action Figure
+1,2022-03-21,745.0,Action Figure
+1,2022-03-28,839.0,Action Figure
+1,2022-04-04,926.0,Action Figure
+1,2022-04-11,912.0,Action Figure
+1,2022-04-18,781.0,Action Figure
+1,2022-04-25,719.0,Action Figure
+1,2022-05-02,535.0,Action Figure
+1,2022-05-09,926.0,Action Figure
+1,2022-05-16,854.0,Action Figure
+1,2022-05-23,849.0,Action Figure
+1,2022-05-30,964.0,Action Figure
+1,2022-06-06,934.0,Action Figure
+1,2022-06-13,913.0,Action Figure
+1,2022-06-20,889.0,Action Figure
+1,2022-06-27,903.0,Action Figure
+1,2022-07-04,671.0,Action Figure
+1,2022-07-11,725.0,Action Figure
+1,2022-07-18,604.0,Action Figure
+1,2022-07-25,686.0,Action Figure
+1,2022-08-01,861.0,Action Figure
+1,2022-08-08,658.0,Action Figure
+1,2022-08-15,529.0,Action Figure
+1,2022-08-22,494.0,Action Figure
+1,2022-08-29,539.0,Action Figure
+1,2022-09-05,413.0,Action Figure
+1,2022-09-12,559.0,Action Figure
+1,2022-09-19,485.0,Action Figure
+1,2022-09-26,697.0,Action Figure
+1,2022-10-03,514.0,Action Figure
+1,2022-10-10,556.0,Action Figure
+1,2022-10-17,590.0,Action Figure
+1,2022-10-24,613.0,Action Figure
+1,2022-10-31,633.0,Action Figure
+1,2022-11-07,581.0,Action Figure
+1,2022-11-14,585.0,Action Figure
+1,2022-11-21,578.0,Action Figure
+1,2022-11-28,504.0,Action Figure
+1,2022-12-05,528.0,Action Figure
+1,2022-12-12,530.0,Action Figure
+1,2022-12-19,642.0,Action Figure
+1,2022-12-26,566.0,Action Figure
+1,2023-01-02,717.0,Action Figure
+1,2023-01-09,261.0,Action Figure
+1,2023-01-16,553.0,Action Figure
+1,2023-01-23,538.0,Action Figure
+1,2023-01-30,551.0,Action Figure
+1,2023-02-06,373.0,Action Figure
+1,2023-02-13,572.0,Action Figure
+1,2023-02-20,487.0,Action Figure
+1,2023-02-27,706.0,Action Figure
+1,2023-03-06,514.0,Action Figure
+1,2023-03-13,804.0,Action Figure
+1,2023-03-20,759.0,Action Figure
+1,2023-03-27,900.0,Action Figure
+1,2023-04-03,596.0,Action Figure
+1,2023-04-10,556.0,Action Figure
+1,2023-04-17,493.0,Action Figure
+1,2023-04-24,794.0,Action Figure
+1,2023-05-01,584.0,Action Figure
+1,2023-05-08,575.0,Action Figure
+1,2023-05-15,763.0,Action Figure
+1,2023-05-22,523.0,Action Figure
+1,2023-05-29,989.0,Action Figure
+1,2023-06-05,568.0,Action Figure
+1,2023-06-12,732.0,Action Figure
+1,2023-06-19,697.0,Action Figure
+1,2023-06-26,543.0,Action Figure
+1,2023-07-03,368.0,Action Figure
+1,2023-07-10,142.0,Action Figure
+1,2023-07-17,384.0,Action Figure
+1,2023-07-24,483.0,Action Figure
+1,2023-07-31,399.0,Action Figure
+1,2023-08-07,318.0,Action Figure
+1,2023-08-14,334.0,Action Figure
+1,2023-08-21,349.0,Action Figure
+1,2023-08-28,447.0,Action Figure
+1,2023-09-04,308.0,Action Figure
+1,2023-09-11,371.0,Action Figure
+1,2023-09-18,524.0,Action Figure
+2,2022-01-03,379.0,Animal Figures
+2,2022-01-10,300.0,Animal Figures
+2,2022-01-17,450.0,Animal Figures
+2,2022-01-24,276.0,Animal Figures
+2,2022-01-31,393.0,Animal Figures
+2,2022-02-07,468.0,Animal Figures
+2,2022-02-14,363.0,Animal Figures
+2,2022-02-21,543.0,Animal Figures
+2,2022-02-28,483.0,Animal Figures
+2,2022-03-07,510.0,Animal Figures
+2,2022-03-14,436.0,Animal Figures
+2,2022-03-21,449.0,Animal Figures
+2,2022-03-28,400.0,Animal Figures
+2,2022-04-04,421.0,Animal Figures
+2,2022-04-11,677.0,Animal Figures
+2,2022-04-18,434.0,Animal Figures
+2,2022-04-25,517.0,Animal Figures
+2,2022-05-02,641.0,Animal Figures
+2,2022-05-09,403.0,Animal Figures
+2,2022-05-16,463.0,Animal Figures
+2,2022-05-23,422.0,Animal Figures
+2,2022-05-30,483.0,Animal Figures
+2,2022-06-06,485.0,Animal Figures
+2,2022-06-13,583.0,Animal Figures
+2,2022-06-20,407.0,Animal Figures
+2,2022-06-27,471.0,Animal Figures
+2,2022-07-04,411.0,Animal Figures
+2,2022-07-11,547.0,Animal Figures
+2,2022-07-18,530.0,Animal Figures
+2,2022-07-25,485.0,Animal Figures
+2,2022-08-01,456.0,Animal Figures
+2,2022-08-08,428.0,Animal Figures
+2,2022-08-15,325.0,Animal Figures
+2,2022-08-22,165.0,Animal Figures
+2,2022-08-29,141.0,Animal Figures
+2,2022-09-05,147.0,Animal Figures
+2,2022-09-12,264.0,Animal Figures
+2,2022-09-19,539.0,Animal Figures
+2,2022-09-26,306.0,Animal Figures
+2,2022-10-03,425.0,Animal Figures
+2,2022-10-10,544.0,Animal Figures
+2,2022-10-17,441.0,Animal Figures
+2,2022-10-24,452.0,Animal Figures
+2,2022-10-31,491.0,Animal Figures
+2,2022-11-07,414.0,Animal Figures
+2,2022-11-14,550.0,Animal Figures
+2,2022-11-21,364.0,Animal Figures
+2,2022-11-28,418.0,Animal Figures
+2,2022-12-05,607.0,Animal Figures
+2,2022-12-12,391.0,Animal Figures
+2,2022-12-19,274.0,Animal Figures
+2,2022-12-26,250.0,Animal Figures
+2,2023-01-02,271.0,Animal Figures
+2,2023-01-09,409.0,Animal Figures
+2,2023-01-16,285.0,Animal Figures
+2,2023-01-23,337.0,Animal Figures
+2,2023-01-30,558.0,Animal Figures
+2,2023-02-06,237.0,Animal Figures
+2,2023-02-13,323.0,Animal Figures
+2,2023-02-20,335.0,Animal Figures
+2,2023-02-27,431.0,Animal Figures
+2,2023-03-06,334.0,Animal Figures
+2,2023-03-13,384.0,Animal Figures
+2,2023-03-20,453.0,Animal Figures
+2,2023-03-27,566.0,Animal Figures
+2,2023-04-03,291.0,Animal Figures
+2,2023-04-10,334.0,Animal Figures
+2,2023-04-17,418.0,Animal Figures
+2,2023-04-24,568.0,Animal Figures
+2,2023-05-01,356.0,Animal Figures
+2,2023-05-08,486.0,Animal Figures
+2,2023-05-15,422.0,Animal Figures
+2,2023-05-22,572.0,Animal Figures
+2,2023-05-29,640.0,Animal Figures
+2,2023-06-05,345.0,Animal Figures
+2,2023-06-12,563.0,Animal Figures
+2,2023-06-19,395.0,Animal Figures
+2,2023-06-26,381.0,Animal Figures
+2,2023-07-03,498.0,Animal Figures
+2,2023-07-10,549.0,Animal Figures
+2,2023-07-17,493.0,Animal Figures
+2,2023-07-24,537.0,Animal Figures
+2,2023-07-31,404.0,Animal Figures
+2,2023-08-07,372.0,Animal Figures
+2,2023-08-14,538.0,Animal Figures
+2,2023-08-21,460.0,Animal Figures
+2,2023-08-28,420.0,Animal Figures
+2,2023-09-04,495.0,Animal Figures
+2,2023-09-11,301.0,Animal Figures
+2,2023-09-18,449.0,Animal Figures
+3,2022-01-03,49.0,Barrel O' Slime
+3,2022-01-10,13.0,Barrel O' Slime
+3,2022-01-17,5.0,Barrel O' Slime
+3,2022-01-24,0.0,Barrel O' Slime
+3,2022-01-31,9.0,Barrel O' Slime
+3,2022-02-07,0.0,Barrel O' Slime
+3,2022-02-14,0.0,Barrel O' Slime
+3,2022-02-21,9.0,Barrel O' Slime
+3,2022-02-28,0.0,Barrel O' Slime
+3,2022-03-07,0.0,Barrel O' Slime
+3,2022-03-14,0.0,Barrel O' Slime
+3,2022-03-21,0.0,Barrel O' Slime
+3,2022-03-28,0.0,Barrel O' Slime
+3,2022-04-04,0.0,Barrel O' Slime
+3,2022-04-11,0.0,Barrel O' Slime
+3,2022-04-18,0.0,Barrel O' Slime
+3,2022-04-25,0.0,Barrel O' Slime
+3,2022-05-02,0.0,Barrel O' Slime
+3,2022-05-09,0.0,Barrel O' Slime
+3,2022-05-16,0.0,Barrel O' Slime
+3,2022-05-23,0.0,Barrel O' Slime
+3,2022-05-30,0.0,Barrel O' Slime
+3,2022-06-06,0.0,Barrel O' Slime
+3,2022-06-13,0.0,Barrel O' Slime
+3,2022-06-20,0.0,Barrel O' Slime
+3,2022-06-27,0.0,Barrel O' Slime
+3,2022-07-04,0.0,Barrel O' Slime
+3,2022-07-11,20.0,Barrel O' Slime
+3,2022-07-18,0.0,Barrel O' Slime
+3,2022-07-25,0.0,Barrel O' Slime
+3,2022-08-01,14.0,Barrel O' Slime
+3,2022-08-08,0.0,Barrel O' Slime
+3,2022-08-15,4.0,Barrel O' Slime
+3,2022-08-22,748.0,Barrel O' Slime
+3,2022-08-29,705.0,Barrel O' Slime
+3,2022-09-05,380.0,Barrel O' Slime
+3,2022-09-12,1164.0,Barrel O' Slime
+3,2022-09-19,1731.0,Barrel O' Slime
+3,2022-09-26,616.0,Barrel O' Slime
+3,2022-10-03,1394.0,Barrel O' Slime
+3,2022-10-10,1455.0,Barrel O' Slime
+3,2022-10-17,2051.0,Barrel O' Slime
+3,2022-10-24,2228.0,Barrel O' Slime
+3,2022-10-31,2384.0,Barrel O' Slime
+3,2022-11-07,1447.0,Barrel O' Slime
+3,2022-11-14,2531.0,Barrel O' Slime
+3,2022-11-21,2019.0,Barrel O' Slime
+3,2022-11-28,2013.0,Barrel O' Slime
+3,2022-12-05,1649.0,Barrel O' Slime
+3,2022-12-12,2178.0,Barrel O' Slime
+3,2022-12-19,2343.0,Barrel O' Slime
+3,2022-12-26,1544.0,Barrel O' Slime
+3,2023-01-02,1598.0,Barrel O' Slime
+3,2023-01-09,1797.0,Barrel O' Slime
+3,2023-01-16,1823.0,Barrel O' Slime
+3,2023-01-23,1883.0,Barrel O' Slime
+3,2023-01-30,2020.0,Barrel O' Slime
+3,2023-02-06,1879.0,Barrel O' Slime
+3,2023-02-13,2307.0,Barrel O' Slime
+3,2023-02-20,1869.0,Barrel O' Slime
+3,2023-02-27,1920.0,Barrel O' Slime
+3,2023-03-06,2099.0,Barrel O' Slime
+3,2023-03-13,2212.0,Barrel O' Slime
+3,2023-03-20,2366.0,Barrel O' Slime
+3,2023-03-27,2435.0,Barrel O' Slime
+3,2023-04-03,1953.0,Barrel O' Slime
+3,2023-04-10,2067.0,Barrel O' Slime
+3,2023-04-17,1831.0,Barrel O' Slime
+3,2023-04-24,1686.0,Barrel O' Slime
+3,2023-05-01,1808.0,Barrel O' Slime
+3,2023-05-08,1446.0,Barrel O' Slime
+3,2023-05-15,1169.0,Barrel O' Slime
+3,2023-05-22,1553.0,Barrel O' Slime
+3,2023-05-29,1453.0,Barrel O' Slime
+3,2023-06-05,1093.0,Barrel O' Slime
+3,2023-06-12,1970.0,Barrel O' Slime
+3,2023-06-19,1339.0,Barrel O' Slime
+3,2023-06-26,1397.0,Barrel O' Slime
+3,2023-07-03,1149.0,Barrel O' Slime
+3,2023-07-10,1277.0,Barrel O' Slime
+3,2023-07-17,1436.0,Barrel O' Slime
+3,2023-07-24,1021.0,Barrel O' Slime
+3,2023-07-31,1120.0,Barrel O' Slime
+3,2023-08-07,884.0,Barrel O' Slime
+3,2023-08-14,957.0,Barrel O' Slime
+3,2023-08-21,642.0,Barrel O' Slime
+3,2023-08-28,722.0,Barrel O' Slime
+3,2023-09-04,907.0,Barrel O' Slime
+3,2023-09-11,1357.0,Barrel O' Slime
+3,2023-09-18,1178.0,Barrel O' Slime
+4,2022-01-03,29.0,Chutes & Ladders
+4,2022-01-10,58.0,Chutes & Ladders
+4,2022-01-17,0.0,Chutes & Ladders
+4,2022-01-24,19.0,Chutes & Ladders
+4,2022-01-31,21.0,Chutes & Ladders
+4,2022-02-07,16.0,Chutes & Ladders
+4,2022-02-14,0.0,Chutes & Ladders
+4,2022-02-21,0.0,Chutes & Ladders
+4,2022-02-28,9.0,Chutes & Ladders
+4,2022-03-07,0.0,Chutes & Ladders
+4,2022-03-14,5.0,Chutes & Ladders
+4,2022-03-21,0.0,Chutes & Ladders
+4,2022-03-28,3.0,Chutes & Ladders
+4,2022-04-04,0.0,Chutes & Ladders
+4,2022-04-11,17.0,Chutes & Ladders
+4,2022-04-18,2.0,Chutes & Ladders
+4,2022-04-25,5.0,Chutes & Ladders
+4,2022-05-02,0.0,Chutes & Ladders
+4,2022-05-09,0.0,Chutes & Ladders
+4,2022-05-16,0.0,Chutes & Ladders
+4,2022-05-23,0.0,Chutes & Ladders
+4,2022-05-30,12.0,Chutes & Ladders
+4,2022-06-06,38.0,Chutes & Ladders
+4,2022-06-13,88.0,Chutes & Ladders
+4,2022-06-20,36.0,Chutes & Ladders
+4,2022-06-27,68.0,Chutes & Ladders
+4,2022-07-04,72.0,Chutes & Ladders
+4,2022-07-11,44.0,Chutes & Ladders
+4,2022-07-18,4.0,Chutes & Ladders
+4,2022-07-25,30.0,Chutes & Ladders
+4,2022-08-01,61.0,Chutes & Ladders
+4,2022-08-08,50.0,Chutes & Ladders
+4,2022-08-15,62.0,Chutes & Ladders
+4,2022-08-22,50.0,Chutes & Ladders
+4,2022-08-29,39.0,Chutes & Ladders
+4,2022-09-05,64.0,Chutes & Ladders
+4,2022-09-12,47.0,Chutes & Ladders
+4,2022-09-19,20.0,Chutes & Ladders
+4,2022-09-26,23.0,Chutes & Ladders
+4,2022-10-03,21.0,Chutes & Ladders
+4,2022-10-10,15.0,Chutes & Ladders
+4,2022-10-17,54.0,Chutes & Ladders
+4,2022-10-24,57.0,Chutes & Ladders
+4,2022-10-31,57.0,Chutes & Ladders
+4,2022-11-07,70.0,Chutes & Ladders
+4,2022-11-14,59.0,Chutes & Ladders
+4,2022-11-21,63.0,Chutes & Ladders
+4,2022-11-28,35.0,Chutes & Ladders
+4,2022-12-05,84.0,Chutes & Ladders
+4,2022-12-12,41.0,Chutes & Ladders
+4,2022-12-19,238.0,Chutes & Ladders
+4,2022-12-26,94.0,Chutes & Ladders
+4,2023-01-02,141.0,Chutes & Ladders
+4,2023-01-09,11.0,Chutes & Ladders
+4,2023-01-16,50.0,Chutes & Ladders
+4,2023-01-23,50.0,Chutes & Ladders
+4,2023-01-30,69.0,Chutes & Ladders
+4,2023-02-06,79.0,Chutes & Ladders
+4,2023-02-13,13.0,Chutes & Ladders
+4,2023-02-20,53.0,Chutes & Ladders
+4,2023-02-27,38.0,Chutes & Ladders
+4,2023-03-06,16.0,Chutes & Ladders
+4,2023-03-13,37.0,Chutes & Ladders
+4,2023-03-20,100.0,Chutes & Ladders
+4,2023-03-27,48.0,Chutes & Ladders
+4,2023-04-03,34.0,Chutes & Ladders
+4,2023-04-10,67.0,Chutes & Ladders
+4,2023-04-17,49.0,Chutes & Ladders
+4,2023-04-24,27.0,Chutes & Ladders
+4,2023-05-01,22.0,Chutes & Ladders
+4,2023-05-08,34.0,Chutes & Ladders
+4,2023-05-15,57.0,Chutes & Ladders
+4,2023-05-22,56.0,Chutes & Ladders
+4,2023-05-29,42.0,Chutes & Ladders
+4,2023-06-05,26.0,Chutes & Ladders
+4,2023-06-12,43.0,Chutes & Ladders
+4,2023-06-19,104.0,Chutes & Ladders
+4,2023-06-26,20.0,Chutes & Ladders
+4,2023-07-03,59.0,Chutes & Ladders
+4,2023-07-10,27.0,Chutes & Ladders
+4,2023-07-17,82.0,Chutes & Ladders
+4,2023-07-24,46.0,Chutes & Ladders
+4,2023-07-31,44.0,Chutes & Ladders
+4,2023-08-07,98.0,Chutes & Ladders
+4,2023-08-14,6.0,Chutes & Ladders
+4,2023-08-21,55.0,Chutes & Ladders
+4,2023-08-28,53.0,Chutes & Ladders
+4,2023-09-04,37.0,Chutes & Ladders
+4,2023-09-11,45.0,Chutes & Ladders
+4,2023-09-18,32.0,Chutes & Ladders
+5,2022-01-03,96.0,Classic Dominoes
+5,2022-01-10,43.0,Classic Dominoes
+5,2022-01-17,62.0,Classic Dominoes
+5,2022-01-24,50.0,Classic Dominoes
+5,2022-01-31,22.0,Classic Dominoes
+5,2022-02-07,59.0,Classic Dominoes
+5,2022-02-14,35.0,Classic Dominoes
+5,2022-02-21,75.0,Classic Dominoes
+5,2022-02-28,22.0,Classic Dominoes
+5,2022-03-07,5.0,Classic Dominoes
+5,2022-03-14,116.0,Classic Dominoes
+5,2022-03-21,36.0,Classic Dominoes
+5,2022-03-28,66.0,Classic Dominoes
+5,2022-04-04,49.0,Classic Dominoes
+5,2022-04-11,79.0,Classic Dominoes
+5,2022-04-18,45.0,Classic Dominoes
+5,2022-04-25,68.0,Classic Dominoes
+5,2022-05-02,56.0,Classic Dominoes
+5,2022-05-09,17.0,Classic Dominoes
+5,2022-05-16,48.0,Classic Dominoes
+5,2022-05-23,16.0,Classic Dominoes
+5,2022-05-30,75.0,Classic Dominoes
+5,2022-06-06,43.0,Classic Dominoes
+5,2022-06-13,115.0,Classic Dominoes
+5,2022-06-20,27.0,Classic Dominoes
+5,2022-06-27,34.0,Classic Dominoes
+5,2022-07-04,62.0,Classic Dominoes
+5,2022-07-11,48.0,Classic Dominoes
+5,2022-07-18,48.0,Classic Dominoes
+5,2022-07-25,25.0,Classic Dominoes
+5,2022-08-01,64.0,Classic Dominoes
+5,2022-08-08,45.0,Classic Dominoes
+5,2022-08-15,56.0,Classic Dominoes
+5,2022-08-22,38.0,Classic Dominoes
+5,2022-08-29,46.0,Classic Dominoes
+5,2022-09-05,21.0,Classic Dominoes
+5,2022-09-12,30.0,Classic Dominoes
+5,2022-09-19,48.0,Classic Dominoes
+5,2022-09-26,23.0,Classic Dominoes
+5,2022-10-03,24.0,Classic Dominoes
+5,2022-10-10,57.0,Classic Dominoes
+5,2022-10-17,15.0,Classic Dominoes
+5,2022-10-24,0.0,Classic Dominoes
+5,2022-10-31,69.0,Classic Dominoes
+5,2022-11-07,34.0,Classic Dominoes
+5,2022-11-14,9.0,Classic Dominoes
+5,2022-11-21,41.0,Classic Dominoes
+5,2022-11-28,26.0,Classic Dominoes
+5,2022-12-05,34.0,Classic Dominoes
+5,2022-12-12,38.0,Classic Dominoes
+5,2022-12-19,130.0,Classic Dominoes
+5,2022-12-26,127.0,Classic Dominoes
+5,2023-01-02,85.0,Classic Dominoes
+5,2023-01-09,41.0,Classic Dominoes
+5,2023-01-16,60.0,Classic Dominoes
+5,2023-01-23,79.0,Classic Dominoes
+5,2023-01-30,21.0,Classic Dominoes
+5,2023-02-06,44.0,Classic Dominoes
+5,2023-02-13,57.0,Classic Dominoes
+5,2023-02-20,56.0,Classic Dominoes
+5,2023-02-27,44.0,Classic Dominoes
+5,2023-03-06,43.0,Classic Dominoes
+5,2023-03-13,55.0,Classic Dominoes
+5,2023-03-20,59.0,Classic Dominoes
+5,2023-03-27,97.0,Classic Dominoes
+5,2023-04-03,68.0,Classic Dominoes
+5,2023-04-10,25.0,Classic Dominoes
+5,2023-04-17,60.0,Classic Dominoes
+5,2023-04-24,38.0,Classic Dominoes
+5,2023-05-01,31.0,Classic Dominoes
+5,2023-05-08,59.0,Classic Dominoes
+5,2023-05-15,46.0,Classic Dominoes
+5,2023-05-22,42.0,Classic Dominoes
+5,2023-05-29,43.0,Classic Dominoes
+5,2023-06-05,20.0,Classic Dominoes
+5,2023-06-12,57.0,Classic Dominoes
+5,2023-06-19,32.0,Classic Dominoes
+5,2023-06-26,45.0,Classic Dominoes
+5,2023-07-03,42.0,Classic Dominoes
+5,2023-07-10,53.0,Classic Dominoes
+5,2023-07-17,46.0,Classic Dominoes
+5,2023-07-24,54.0,Classic Dominoes
+5,2023-07-31,100.0,Classic Dominoes
+5,2023-08-07,45.0,Classic Dominoes
+5,2023-08-14,24.0,Classic Dominoes
+5,2023-08-21,62.0,Classic Dominoes
+5,2023-08-28,35.0,Classic Dominoes
+5,2023-09-04,22.0,Classic Dominoes
+5,2023-09-11,40.0,Classic Dominoes
+5,2023-09-18,59.0,Classic Dominoes
+6,2022-01-03,1792.0,Colorbuds
+6,2022-01-10,1889.0,Colorbuds
+6,2022-01-17,1857.0,Colorbuds
+6,2022-01-24,1820.0,Colorbuds
+6,2022-01-31,1718.0,Colorbuds
+6,2022-02-07,2054.0,Colorbuds
+6,2022-02-14,1918.0,Colorbuds
+6,2022-02-21,1918.0,Colorbuds
+6,2022-02-28,2238.0,Colorbuds
+6,2022-03-07,1952.0,Colorbuds
+6,2022-03-14,1356.0,Colorbuds
+6,2022-03-21,1649.0,Colorbuds
+6,2022-03-28,1531.0,Colorbuds
+6,2022-04-04,1891.0,Colorbuds
+6,2022-04-11,1557.0,Colorbuds
+6,2022-04-18,1730.0,Colorbuds
+6,2022-04-25,1542.0,Colorbuds
+6,2022-05-02,1495.0,Colorbuds
+6,2022-05-09,1559.0,Colorbuds
+6,2022-05-16,1622.0,Colorbuds
+6,2022-05-23,1480.0,Colorbuds
+6,2022-05-30,1812.0,Colorbuds
+6,2022-06-06,1225.0,Colorbuds
+6,2022-06-13,1606.0,Colorbuds
+6,2022-06-20,1720.0,Colorbuds
+6,2022-06-27,1444.0,Colorbuds
+6,2022-07-04,1438.0,Colorbuds
+6,2022-07-11,1633.0,Colorbuds
+6,2022-07-18,1367.0,Colorbuds
+6,2022-07-25,1451.0,Colorbuds
+6,2022-08-01,1480.0,Colorbuds
+6,2022-08-08,1616.0,Colorbuds
+6,2022-08-15,1360.0,Colorbuds
+6,2022-08-22,1325.0,Colorbuds
+6,2022-08-29,1277.0,Colorbuds
+6,2022-09-05,1313.0,Colorbuds
+6,2022-09-12,1073.0,Colorbuds
+6,2022-09-19,1331.0,Colorbuds
+6,2022-09-26,880.0,Colorbuds
+6,2022-10-03,1062.0,Colorbuds
+6,2022-10-10,920.0,Colorbuds
+6,2022-10-17,1172.0,Colorbuds
+6,2022-10-24,986.0,Colorbuds
+6,2022-10-31,1456.0,Colorbuds
+6,2022-11-07,753.0,Colorbuds
+6,2022-11-14,977.0,Colorbuds
+6,2022-11-21,885.0,Colorbuds
+6,2022-11-28,1101.0,Colorbuds
+6,2022-12-05,865.0,Colorbuds
+6,2022-12-12,1019.0,Colorbuds
+6,2022-12-19,845.0,Colorbuds
+6,2022-12-26,756.0,Colorbuds
+6,2023-01-02,744.0,Colorbuds
+6,2023-01-09,791.0,Colorbuds
+6,2023-01-16,938.0,Colorbuds
+6,2023-01-23,802.0,Colorbuds
+6,2023-01-30,966.0,Colorbuds
+6,2023-02-06,677.0,Colorbuds
+6,2023-02-13,959.0,Colorbuds
+6,2023-02-20,759.0,Colorbuds
+6,2023-02-27,899.0,Colorbuds
+6,2023-03-06,753.0,Colorbuds
+6,2023-03-13,782.0,Colorbuds
+6,2023-03-20,729.0,Colorbuds
+6,2023-03-27,960.0,Colorbuds
+6,2023-04-03,780.0,Colorbuds
+6,2023-04-10,870.0,Colorbuds
+6,2023-04-17,725.0,Colorbuds
+6,2023-04-24,784.0,Colorbuds
+6,2023-05-01,710.0,Colorbuds
+6,2023-05-08,584.0,Colorbuds
+6,2023-05-15,622.0,Colorbuds
+6,2023-05-22,553.0,Colorbuds
+6,2023-05-29,785.0,Colorbuds
+6,2023-06-05,570.0,Colorbuds
+6,2023-06-12,754.0,Colorbuds
+6,2023-06-19,777.0,Colorbuds
+6,2023-06-26,749.0,Colorbuds
+6,2023-07-03,828.0,Colorbuds
+6,2023-07-10,846.0,Colorbuds
+6,2023-07-17,714.0,Colorbuds
+6,2023-07-24,740.0,Colorbuds
+6,2023-07-31,830.0,Colorbuds
+6,2023-08-07,789.0,Colorbuds
+6,2023-08-14,573.0,Colorbuds
+6,2023-08-21,787.0,Colorbuds
+6,2023-08-28,674.0,Colorbuds
+6,2023-09-04,567.0,Colorbuds
+6,2023-09-11,723.0,Colorbuds
+6,2023-09-18,522.0,Colorbuds
+7,2022-01-03,603.0,Dart Gun
+7,2022-01-10,383.0,Dart Gun
+7,2022-01-17,249.0,Dart Gun
+7,2022-01-24,371.0,Dart Gun
+7,2022-01-31,347.0,Dart Gun
+7,2022-02-07,568.0,Dart Gun
+7,2022-02-14,310.0,Dart Gun
+7,2022-02-21,501.0,Dart Gun
+7,2022-02-28,454.0,Dart Gun
+7,2022-03-07,396.0,Dart Gun
+7,2022-03-14,509.0,Dart Gun
+7,2022-03-21,295.0,Dart Gun
+7,2022-03-28,416.0,Dart Gun
+7,2022-04-04,361.0,Dart Gun
+7,2022-04-11,472.0,Dart Gun
+7,2022-04-18,407.0,Dart Gun
+7,2022-04-25,460.0,Dart Gun
+7,2022-05-02,532.0,Dart Gun
+7,2022-05-09,368.0,Dart Gun
+7,2022-05-16,334.0,Dart Gun
+7,2022-05-23,219.0,Dart Gun
+7,2022-05-30,582.0,Dart Gun
+7,2022-06-06,394.0,Dart Gun
+7,2022-06-13,503.0,Dart Gun
+7,2022-06-20,433.0,Dart Gun
+7,2022-06-27,689.0,Dart Gun
+7,2022-07-04,444.0,Dart Gun
+7,2022-07-11,414.0,Dart Gun
+7,2022-07-18,380.0,Dart Gun
+7,2022-07-25,467.0,Dart Gun
+7,2022-08-01,378.0,Dart Gun
+7,2022-08-08,407.0,Dart Gun
+7,2022-08-15,277.0,Dart Gun
+7,2022-08-22,362.0,Dart Gun
+7,2022-08-29,391.0,Dart Gun
+7,2022-09-05,353.0,Dart Gun
+7,2022-09-12,498.0,Dart Gun
+7,2022-09-19,279.0,Dart Gun
+7,2022-09-26,319.0,Dart Gun
+7,2022-10-03,327.0,Dart Gun
+7,2022-10-10,392.0,Dart Gun
+7,2022-10-17,366.0,Dart Gun
+7,2022-10-24,311.0,Dart Gun
+7,2022-10-31,357.0,Dart Gun
+7,2022-11-07,303.0,Dart Gun
+7,2022-11-14,519.0,Dart Gun
+7,2022-11-21,383.0,Dart Gun
+7,2022-11-28,347.0,Dart Gun
+7,2022-12-05,488.0,Dart Gun
+7,2022-12-12,403.0,Dart Gun
+7,2022-12-19,584.0,Dart Gun
+7,2022-12-26,443.0,Dart Gun
+7,2023-01-02,402.0,Dart Gun
+7,2023-01-09,288.0,Dart Gun
+7,2023-01-16,233.0,Dart Gun
+7,2023-01-23,274.0,Dart Gun
+7,2023-01-30,324.0,Dart Gun
+7,2023-02-06,151.0,Dart Gun
+7,2023-02-13,287.0,Dart Gun
+7,2023-02-20,187.0,Dart Gun
+7,2023-02-27,257.0,Dart Gun
+7,2023-03-06,206.0,Dart Gun
+7,2023-03-13,239.0,Dart Gun
+7,2023-03-20,259.0,Dart Gun
+7,2023-03-27,341.0,Dart Gun
+7,2023-04-03,158.0,Dart Gun
+7,2023-04-10,262.0,Dart Gun
+7,2023-04-17,119.0,Dart Gun
+7,2023-04-24,259.0,Dart Gun
+7,2023-05-01,397.0,Dart Gun
+7,2023-05-08,202.0,Dart Gun
+7,2023-05-15,345.0,Dart Gun
+7,2023-05-22,266.0,Dart Gun
+7,2023-05-29,248.0,Dart Gun
+7,2023-06-05,239.0,Dart Gun
+7,2023-06-12,336.0,Dart Gun
+7,2023-06-19,180.0,Dart Gun
+7,2023-06-26,259.0,Dart Gun
+7,2023-07-03,231.0,Dart Gun
+7,2023-07-10,223.0,Dart Gun
+7,2023-07-17,332.0,Dart Gun
+7,2023-07-24,266.0,Dart Gun
+7,2023-07-31,287.0,Dart Gun
+7,2023-08-07,355.0,Dart Gun
+7,2023-08-14,359.0,Dart Gun
+7,2023-08-21,165.0,Dart Gun
+7,2023-08-28,306.0,Dart Gun
+7,2023-09-04,243.0,Dart Gun
+7,2023-09-11,267.0,Dart Gun
+7,2023-09-18,156.0,Dart Gun
+8,2022-01-03,873.0,Deck Of Cards
+8,2022-01-10,1134.0,Deck Of Cards
+8,2022-01-17,725.0,Deck Of Cards
+8,2022-01-24,1150.0,Deck Of Cards
+8,2022-01-31,891.0,Deck Of Cards
+8,2022-02-07,654.0,Deck Of Cards
+8,2022-02-14,1045.0,Deck Of Cards
+8,2022-02-21,1010.0,Deck Of Cards
+8,2022-02-28,859.0,Deck Of Cards
+8,2022-03-07,707.0,Deck Of Cards
+8,2022-03-14,932.0,Deck Of Cards
+8,2022-03-21,683.0,Deck Of Cards
+8,2022-03-28,830.0,Deck Of Cards
+8,2022-04-04,1267.0,Deck Of Cards
+8,2022-04-11,1472.0,Deck Of Cards
+8,2022-04-18,854.0,Deck Of Cards
+8,2022-04-25,1022.0,Deck Of Cards
+8,2022-05-02,1113.0,Deck Of Cards
+8,2022-05-09,909.0,Deck Of Cards
+8,2022-05-16,830.0,Deck Of Cards
+8,2022-05-23,563.0,Deck Of Cards
+8,2022-05-30,886.0,Deck Of Cards
+8,2022-06-06,768.0,Deck Of Cards
+8,2022-06-13,1093.0,Deck Of Cards
+8,2022-06-20,1086.0,Deck Of Cards
+8,2022-06-27,856.0,Deck Of Cards
+8,2022-07-04,856.0,Deck Of Cards
+8,2022-07-11,1110.0,Deck Of Cards
+8,2022-07-18,979.0,Deck Of Cards
+8,2022-07-25,842.0,Deck Of Cards
+8,2022-08-01,830.0,Deck Of Cards
+8,2022-08-08,865.0,Deck Of Cards
+8,2022-08-15,959.0,Deck Of Cards
+8,2022-08-22,576.0,Deck Of Cards
+8,2022-08-29,521.0,Deck Of Cards
+8,2022-09-05,646.0,Deck Of Cards
+8,2022-09-12,955.0,Deck Of Cards
+8,2022-09-19,665.0,Deck Of Cards
+8,2022-09-26,798.0,Deck Of Cards
+8,2022-10-03,684.0,Deck Of Cards
+8,2022-10-10,735.0,Deck Of Cards
+8,2022-10-17,815.0,Deck Of Cards
+8,2022-10-24,1043.0,Deck Of Cards
+8,2022-10-31,750.0,Deck Of Cards
+8,2022-11-07,825.0,Deck Of Cards
+8,2022-11-14,744.0,Deck Of Cards
+8,2022-11-21,879.0,Deck Of Cards
+8,2022-11-28,700.0,Deck Of Cards
+8,2022-12-05,848.0,Deck Of Cards
+8,2022-12-12,1026.0,Deck Of Cards
+8,2022-12-19,1560.0,Deck Of Cards
+8,2022-12-26,1837.0,Deck Of Cards
+8,2023-01-02,1289.0,Deck Of Cards
+8,2023-01-09,1348.0,Deck Of Cards
+8,2023-01-16,854.0,Deck Of Cards
+8,2023-01-23,1078.0,Deck Of Cards
+8,2023-01-30,1144.0,Deck Of Cards
+8,2023-02-06,963.0,Deck Of Cards
+8,2023-02-13,872.0,Deck Of Cards
+8,2023-02-20,899.0,Deck Of Cards
+8,2023-02-27,811.0,Deck Of Cards
+8,2023-03-06,838.0,Deck Of Cards
+8,2023-03-13,847.0,Deck Of Cards
+8,2023-03-20,1154.0,Deck Of Cards
+8,2023-03-27,1972.0,Deck Of Cards
+8,2023-04-03,1211.0,Deck Of Cards
+8,2023-04-10,1161.0,Deck Of Cards
+8,2023-04-17,767.0,Deck Of Cards
+8,2023-04-24,858.0,Deck Of Cards
+8,2023-05-01,1006.0,Deck Of Cards
+8,2023-05-08,639.0,Deck Of Cards
+8,2023-05-15,928.0,Deck Of Cards
+8,2023-05-22,905.0,Deck Of Cards
+8,2023-05-29,842.0,Deck Of Cards
+8,2023-06-05,753.0,Deck Of Cards
+8,2023-06-12,921.0,Deck Of Cards
+8,2023-06-19,746.0,Deck Of Cards
+8,2023-06-26,813.0,Deck Of Cards
+8,2023-07-03,743.0,Deck Of Cards
+8,2023-07-10,997.0,Deck Of Cards
+8,2023-07-17,824.0,Deck Of Cards
+8,2023-07-24,1234.0,Deck Of Cards
+8,2023-07-31,1061.0,Deck Of Cards
+8,2023-08-07,854.0,Deck Of Cards
+8,2023-08-14,952.0,Deck Of Cards
+8,2023-08-21,668.0,Deck Of Cards
+8,2023-08-28,842.0,Deck Of Cards
+8,2023-09-04,606.0,Deck Of Cards
+8,2023-09-11,714.0,Deck Of Cards
+8,2023-09-18,717.0,Deck Of Cards
+9,2022-01-03,560.0,Dino Egg
+9,2022-01-10,556.0,Dino Egg
+9,2022-01-17,812.0,Dino Egg
+9,2022-01-24,771.0,Dino Egg
+9,2022-01-31,662.0,Dino Egg
+9,2022-02-07,510.0,Dino Egg
+9,2022-02-14,117.0,Dino Egg
+9,2022-02-21,140.0,Dino Egg
+9,2022-02-28,50.0,Dino Egg
+9,2022-03-07,15.0,Dino Egg
+9,2022-03-14,492.0,Dino Egg
+9,2022-03-21,116.0,Dino Egg
+9,2022-03-28,135.0,Dino Egg
+9,2022-04-04,40.0,Dino Egg
+9,2022-04-11,63.0,Dino Egg
+9,2022-04-18,699.0,Dino Egg
+9,2022-04-25,806.0,Dino Egg
+9,2022-05-02,704.0,Dino Egg
+9,2022-05-09,918.0,Dino Egg
+9,2022-05-16,927.0,Dino Egg
+9,2022-05-23,1078.0,Dino Egg
+9,2022-05-30,238.0,Dino Egg
+9,2022-06-06,97.0,Dino Egg
+9,2022-06-13,114.0,Dino Egg
+9,2022-06-20,0.0,Dino Egg
+9,2022-06-27,11.0,Dino Egg
+9,2022-07-04,23.0,Dino Egg
+9,2022-07-11,0.0,Dino Egg
+9,2022-07-18,5.0,Dino Egg
+9,2022-07-25,0.0,Dino Egg
+9,2022-08-01,0.0,Dino Egg
+9,2022-08-08,0.0,Dino Egg
+9,2022-08-15,0.0,Dino Egg
+9,2022-08-22,0.0,Dino Egg
+9,2022-08-29,0.0,Dino Egg
+9,2022-09-05,0.0,Dino Egg
+9,2022-09-12,0.0,Dino Egg
+9,2022-09-19,0.0,Dino Egg
+9,2022-09-26,0.0,Dino Egg
+9,2022-10-03,0.0,Dino Egg
+9,2022-10-10,0.0,Dino Egg
+9,2022-10-17,0.0,Dino Egg
+9,2022-10-24,0.0,Dino Egg
+9,2022-10-31,0.0,Dino Egg
+9,2022-11-07,2.0,Dino Egg
+9,2022-11-14,0.0,Dino Egg
+9,2022-11-21,0.0,Dino Egg
+9,2022-11-28,0.0,Dino Egg
+9,2022-12-05,0.0,Dino Egg
+9,2022-12-12,166.0,Dino Egg
+9,2022-12-19,113.0,Dino Egg
+9,2022-12-26,51.0,Dino Egg
+9,2023-01-02,45.0,Dino Egg
+9,2023-01-09,49.0,Dino Egg
+9,2023-01-16,138.0,Dino Egg
+9,2023-01-23,683.0,Dino Egg
+9,2023-01-30,677.0,Dino Egg
+9,2023-02-06,489.0,Dino Egg
+9,2023-02-13,307.0,Dino Egg
+9,2023-02-20,678.0,Dino Egg
+9,2023-02-27,774.0,Dino Egg
+9,2023-03-06,730.0,Dino Egg
+9,2023-03-13,943.0,Dino Egg
+9,2023-03-20,809.0,Dino Egg
+9,2023-03-27,642.0,Dino Egg
+9,2023-04-03,759.0,Dino Egg
+9,2023-04-10,804.0,Dino Egg
+9,2023-04-17,656.0,Dino Egg
+9,2023-04-24,1080.0,Dino Egg
+9,2023-05-01,647.0,Dino Egg
+9,2023-05-08,970.0,Dino Egg
+9,2023-05-15,832.0,Dino Egg
+9,2023-05-22,772.0,Dino Egg
+9,2023-05-29,790.0,Dino Egg
+9,2023-06-05,762.0,Dino Egg
+9,2023-06-12,888.0,Dino Egg
+9,2023-06-19,904.0,Dino Egg
+9,2023-06-26,1026.0,Dino Egg
+9,2023-07-03,954.0,Dino Egg
+9,2023-07-10,928.0,Dino Egg
+9,2023-07-17,939.0,Dino Egg
+9,2023-07-24,856.0,Dino Egg
+9,2023-07-31,791.0,Dino Egg
+9,2023-08-07,772.0,Dino Egg
+9,2023-08-14,672.0,Dino Egg
+9,2023-08-21,510.0,Dino Egg
+9,2023-08-28,613.0,Dino Egg
+9,2023-09-04,509.0,Dino Egg
+9,2023-09-11,466.0,Dino Egg
+9,2023-09-18,562.0,Dino Egg
+10,2022-01-03,241.0,Dinosaur Figures
+10,2022-01-10,81.0,Dinosaur Figures
+10,2022-01-17,168.0,Dinosaur Figures
+10,2022-01-24,163.0,Dinosaur Figures
+10,2022-01-31,259.0,Dinosaur Figures
+10,2022-02-07,337.0,Dinosaur Figures
+10,2022-02-14,359.0,Dinosaur Figures
+10,2022-02-21,183.0,Dinosaur Figures
+10,2022-02-28,334.0,Dinosaur Figures
+10,2022-03-07,219.0,Dinosaur Figures
+10,2022-03-14,300.0,Dinosaur Figures
+10,2022-03-21,262.0,Dinosaur Figures
+10,2022-03-28,175.0,Dinosaur Figures
+10,2022-04-04,330.0,Dinosaur Figures
+10,2022-04-11,430.0,Dinosaur Figures
+10,2022-04-18,284.0,Dinosaur Figures
+10,2022-04-25,688.0,Dinosaur Figures
+10,2022-05-02,450.0,Dinosaur Figures
+10,2022-05-09,418.0,Dinosaur Figures
+10,2022-05-16,370.0,Dinosaur Figures
+10,2022-05-23,337.0,Dinosaur Figures
+10,2022-05-30,464.0,Dinosaur Figures
+10,2022-06-06,293.0,Dinosaur Figures
+10,2022-06-13,407.0,Dinosaur Figures
+10,2022-06-20,387.0,Dinosaur Figures
+10,2022-06-27,434.0,Dinosaur Figures
+10,2022-07-04,316.0,Dinosaur Figures
+10,2022-07-11,403.0,Dinosaur Figures
+10,2022-07-18,444.0,Dinosaur Figures
+10,2022-07-25,287.0,Dinosaur Figures
+10,2022-08-01,446.0,Dinosaur Figures
+10,2022-08-08,257.0,Dinosaur Figures
+10,2022-08-15,378.0,Dinosaur Figures
+10,2022-08-22,271.0,Dinosaur Figures
+10,2022-08-29,324.0,Dinosaur Figures
+10,2022-09-05,170.0,Dinosaur Figures
+10,2022-09-12,329.0,Dinosaur Figures
+10,2022-09-19,261.0,Dinosaur Figures
+10,2022-09-26,402.0,Dinosaur Figures
+10,2022-10-03,238.0,Dinosaur Figures
+10,2022-10-10,441.0,Dinosaur Figures
+10,2022-10-17,411.0,Dinosaur Figures
+10,2022-10-24,276.0,Dinosaur Figures
+10,2022-10-31,423.0,Dinosaur Figures
+10,2022-11-07,451.0,Dinosaur Figures
+10,2022-11-14,325.0,Dinosaur Figures
+10,2022-11-21,284.0,Dinosaur Figures
+10,2022-11-28,309.0,Dinosaur Figures
+10,2022-12-05,272.0,Dinosaur Figures
+10,2022-12-12,316.0,Dinosaur Figures
+10,2022-12-19,266.0,Dinosaur Figures
+10,2022-12-26,353.0,Dinosaur Figures
+10,2023-01-02,262.0,Dinosaur Figures
+10,2023-01-09,288.0,Dinosaur Figures
+10,2023-01-16,172.0,Dinosaur Figures
+10,2023-01-23,157.0,Dinosaur Figures
+10,2023-01-30,247.0,Dinosaur Figures
+10,2023-02-06,205.0,Dinosaur Figures
+10,2023-02-13,158.0,Dinosaur Figures
+10,2023-02-20,318.0,Dinosaur Figures
+10,2023-02-27,419.0,Dinosaur Figures
+10,2023-03-06,243.0,Dinosaur Figures
+10,2023-03-13,380.0,Dinosaur Figures
+10,2023-03-20,333.0,Dinosaur Figures
+10,2023-03-27,262.0,Dinosaur Figures
+10,2023-04-03,360.0,Dinosaur Figures
+10,2023-04-10,211.0,Dinosaur Figures
+10,2023-04-17,414.0,Dinosaur Figures
+10,2023-04-24,338.0,Dinosaur Figures
+10,2023-05-01,322.0,Dinosaur Figures
+10,2023-05-08,400.0,Dinosaur Figures
+10,2023-05-15,320.0,Dinosaur Figures
+10,2023-05-22,257.0,Dinosaur Figures
+10,2023-05-29,162.0,Dinosaur Figures
+10,2023-06-05,390.0,Dinosaur Figures
+10,2023-06-12,215.0,Dinosaur Figures
+10,2023-06-19,272.0,Dinosaur Figures
+10,2023-06-26,272.0,Dinosaur Figures
+10,2023-07-03,490.0,Dinosaur Figures
+10,2023-07-10,467.0,Dinosaur Figures
+10,2023-07-17,257.0,Dinosaur Figures
+10,2023-07-24,295.0,Dinosaur Figures
+10,2023-07-31,351.0,Dinosaur Figures
+10,2023-08-07,587.0,Dinosaur Figures
+10,2023-08-14,336.0,Dinosaur Figures
+10,2023-08-21,263.0,Dinosaur Figures
+10,2023-08-28,257.0,Dinosaur Figures
+10,2023-09-04,326.0,Dinosaur Figures
+10,2023-09-11,347.0,Dinosaur Figures
+10,2023-09-18,331.0,Dinosaur Figures
+11,2022-11-14,457.0,Etch A Sketch
+11,2022-11-21,324.0,Etch A Sketch
+11,2022-11-28,357.0,Etch A Sketch
+11,2022-12-05,375.0,Etch A Sketch
+11,2022-12-12,205.0,Etch A Sketch
+11,2022-12-19,449.0,Etch A Sketch
+11,2022-12-26,359.0,Etch A Sketch
+11,2023-01-02,247.0,Etch A Sketch
+11,2023-01-09,219.0,Etch A Sketch
+11,2023-01-16,256.0,Etch A Sketch
+11,2023-01-23,326.0,Etch A Sketch
+11,2023-01-30,498.0,Etch A Sketch
+11,2023-02-06,224.0,Etch A Sketch
+11,2023-02-13,279.0,Etch A Sketch
+11,2023-02-20,217.0,Etch A Sketch
+11,2023-02-27,260.0,Etch A Sketch
+11,2023-03-06,177.0,Etch A Sketch
+11,2023-03-13,194.0,Etch A Sketch
+11,2023-03-20,274.0,Etch A Sketch
+11,2023-03-27,243.0,Etch A Sketch
+11,2023-04-03,225.0,Etch A Sketch
+11,2023-04-10,225.0,Etch A Sketch
+11,2023-04-17,187.0,Etch A Sketch
+11,2023-04-24,436.0,Etch A Sketch
+11,2023-05-01,309.0,Etch A Sketch
+11,2023-05-08,231.0,Etch A Sketch
+11,2023-05-15,236.0,Etch A Sketch
+11,2023-05-22,378.0,Etch A Sketch
+11,2023-05-29,235.0,Etch A Sketch
+11,2023-06-05,173.0,Etch A Sketch
+11,2023-06-12,199.0,Etch A Sketch
+11,2023-06-19,257.0,Etch A Sketch
+11,2023-06-26,254.0,Etch A Sketch
+11,2023-07-03,407.0,Etch A Sketch
+11,2023-07-10,456.0,Etch A Sketch
+11,2023-07-17,249.0,Etch A Sketch
+11,2023-07-24,253.0,Etch A Sketch
+11,2023-07-31,133.0,Etch A Sketch
+11,2023-08-07,131.0,Etch A Sketch
+11,2023-08-14,255.0,Etch A Sketch
+11,2023-08-21,150.0,Etch A Sketch
+11,2023-08-28,182.0,Etch A Sketch
+11,2023-09-04,211.0,Etch A Sketch
+11,2023-09-11,135.0,Etch A Sketch
+11,2023-09-18,113.0,Etch A Sketch
+12,2023-03-13,362.0,Foam Disk Launcher
+12,2023-03-20,391.0,Foam Disk Launcher
+12,2023-03-27,425.0,Foam Disk Launcher
+12,2023-04-03,204.0,Foam Disk Launcher
+12,2023-04-10,378.0,Foam Disk Launcher
+12,2023-04-17,263.0,Foam Disk Launcher
+12,2023-04-24,480.0,Foam Disk Launcher
+12,2023-05-01,331.0,Foam Disk Launcher
+12,2023-05-08,387.0,Foam Disk Launcher
+12,2023-05-15,370.0,Foam Disk Launcher
+12,2023-05-22,382.0,Foam Disk Launcher
+12,2023-05-29,404.0,Foam Disk Launcher
+12,2023-06-05,284.0,Foam Disk Launcher
+12,2023-06-12,150.0,Foam Disk Launcher
+12,2023-06-19,167.0,Foam Disk Launcher
+12,2023-06-26,270.0,Foam Disk Launcher
+12,2023-07-03,238.0,Foam Disk Launcher
+12,2023-07-10,218.0,Foam Disk Launcher
+12,2023-07-17,268.0,Foam Disk Launcher
+12,2023-07-24,161.0,Foam Disk Launcher
+12,2023-07-31,201.0,Foam Disk Launcher
+12,2023-08-07,179.0,Foam Disk Launcher
+12,2023-08-14,113.0,Foam Disk Launcher
+12,2023-08-21,98.0,Foam Disk Launcher
+12,2023-08-28,174.0,Foam Disk Launcher
+12,2023-09-04,80.0,Foam Disk Launcher
+12,2023-09-11,168.0,Foam Disk Launcher
+12,2023-09-18,220.0,Foam Disk Launcher
+13,2022-07-18,129.0,Gamer Headphones
+13,2022-07-25,70.0,Gamer Headphones
+13,2022-08-01,109.0,Gamer Headphones
+13,2022-08-08,110.0,Gamer Headphones
+13,2022-08-15,224.0,Gamer Headphones
+13,2022-08-22,259.0,Gamer Headphones
+13,2022-08-29,314.0,Gamer Headphones
+13,2022-09-05,236.0,Gamer Headphones
+13,2022-09-12,278.0,Gamer Headphones
+13,2022-09-19,291.0,Gamer Headphones
+13,2022-09-26,278.0,Gamer Headphones
+13,2022-10-03,308.0,Gamer Headphones
+13,2022-10-10,231.0,Gamer Headphones
+13,2022-10-17,286.0,Gamer Headphones
+13,2022-10-24,431.0,Gamer Headphones
+13,2022-10-31,301.0,Gamer Headphones
+13,2022-11-07,330.0,Gamer Headphones
+13,2022-11-14,267.0,Gamer Headphones
+13,2022-11-21,197.0,Gamer Headphones
+13,2022-11-28,385.0,Gamer Headphones
+13,2022-12-05,300.0,Gamer Headphones
+13,2022-12-12,354.0,Gamer Headphones
+13,2022-12-19,376.0,Gamer Headphones
+13,2022-12-26,318.0,Gamer Headphones
+13,2023-01-02,309.0,Gamer Headphones
+13,2023-01-09,396.0,Gamer Headphones
+13,2023-01-16,315.0,Gamer Headphones
+13,2023-01-23,421.0,Gamer Headphones
+13,2023-01-30,425.0,Gamer Headphones
+13,2023-02-06,386.0,Gamer Headphones
+13,2023-02-13,449.0,Gamer Headphones
+13,2023-02-20,343.0,Gamer Headphones
+13,2023-02-27,459.0,Gamer Headphones
+13,2023-03-06,308.0,Gamer Headphones
+13,2023-03-13,357.0,Gamer Headphones
+13,2023-03-20,402.0,Gamer Headphones
+13,2023-03-27,280.0,Gamer Headphones
+13,2023-04-03,262.0,Gamer Headphones
+13,2023-04-10,268.0,Gamer Headphones
+13,2023-04-17,263.0,Gamer Headphones
+13,2023-04-24,332.0,Gamer Headphones
+13,2023-05-01,450.0,Gamer Headphones
+13,2023-05-08,209.0,Gamer Headphones
+13,2023-05-15,354.0,Gamer Headphones
+13,2023-05-22,251.0,Gamer Headphones
+13,2023-05-29,252.0,Gamer Headphones
+13,2023-06-05,243.0,Gamer Headphones
+13,2023-06-12,288.0,Gamer Headphones
+13,2023-06-19,272.0,Gamer Headphones
+13,2023-06-26,260.0,Gamer Headphones
+13,2023-07-03,245.0,Gamer Headphones
+13,2023-07-10,316.0,Gamer Headphones
+13,2023-07-17,114.0,Gamer Headphones
+13,2023-07-24,99.0,Gamer Headphones
+13,2023-07-31,281.0,Gamer Headphones
+13,2023-08-07,242.0,Gamer Headphones
+13,2023-08-14,271.0,Gamer Headphones
+13,2023-08-21,262.0,Gamer Headphones
+13,2023-08-28,279.0,Gamer Headphones
+13,2023-09-04,227.0,Gamer Headphones
+13,2023-09-11,223.0,Gamer Headphones
+13,2023-09-18,204.0,Gamer Headphones
+14,2022-01-03,344.0,Glass Marbles
+14,2022-01-10,165.0,Glass Marbles
+14,2022-01-17,481.0,Glass Marbles
+14,2022-01-24,521.0,Glass Marbles
+14,2022-01-31,619.0,Glass Marbles
+14,2022-02-07,550.0,Glass Marbles
+14,2022-02-14,628.0,Glass Marbles
+14,2022-02-21,432.0,Glass Marbles
+14,2022-02-28,425.0,Glass Marbles
+14,2022-03-07,512.0,Glass Marbles
+14,2022-03-14,447.0,Glass Marbles
+14,2022-03-21,419.0,Glass Marbles
+14,2022-03-28,435.0,Glass Marbles
+14,2022-04-04,587.0,Glass Marbles
+14,2022-04-11,260.0,Glass Marbles
+14,2022-04-18,212.0,Glass Marbles
+14,2022-04-25,474.0,Glass Marbles
+14,2022-05-02,446.0,Glass Marbles
+14,2022-05-09,389.0,Glass Marbles
+14,2022-05-16,344.0,Glass Marbles
+14,2022-05-23,454.0,Glass Marbles
+14,2022-05-30,301.0,Glass Marbles
+14,2022-06-06,396.0,Glass Marbles
+14,2022-06-13,284.0,Glass Marbles
+14,2022-06-20,241.0,Glass Marbles
+14,2022-06-27,406.0,Glass Marbles
+14,2022-07-04,212.0,Glass Marbles
+14,2022-07-11,375.0,Glass Marbles
+14,2022-07-18,292.0,Glass Marbles
+14,2022-07-25,307.0,Glass Marbles
+14,2022-08-01,238.0,Glass Marbles
+14,2022-08-08,221.0,Glass Marbles
+14,2022-08-15,191.0,Glass Marbles
+14,2022-08-22,283.0,Glass Marbles
+14,2022-08-29,320.0,Glass Marbles
+14,2022-09-05,235.0,Glass Marbles
+14,2022-09-12,350.0,Glass Marbles
+14,2022-09-19,330.0,Glass Marbles
+14,2022-09-26,383.0,Glass Marbles
+14,2022-10-03,203.0,Glass Marbles
+14,2022-10-10,367.0,Glass Marbles
+14,2022-10-17,487.0,Glass Marbles
+14,2022-10-24,359.0,Glass Marbles
+14,2022-10-31,521.0,Glass Marbles
+14,2022-11-07,449.0,Glass Marbles
+14,2022-11-14,324.0,Glass Marbles
+14,2022-11-21,687.0,Glass Marbles
+14,2022-11-28,599.0,Glass Marbles
+14,2022-12-05,663.0,Glass Marbles
+14,2022-12-12,455.0,Glass Marbles
+14,2022-12-19,816.0,Glass Marbles
+14,2022-12-26,375.0,Glass Marbles
+14,2023-01-02,452.0,Glass Marbles
+14,2023-01-09,601.0,Glass Marbles
+14,2023-01-16,301.0,Glass Marbles
+14,2023-01-23,560.0,Glass Marbles
+14,2023-01-30,714.0,Glass Marbles
+14,2023-02-06,591.0,Glass Marbles
+14,2023-02-13,693.0,Glass Marbles
+14,2023-02-20,409.0,Glass Marbles
+14,2023-02-27,649.0,Glass Marbles
+14,2023-03-06,403.0,Glass Marbles
+14,2023-03-13,802.0,Glass Marbles
+14,2023-03-20,337.0,Glass Marbles
+14,2023-03-27,664.0,Glass Marbles
+14,2023-04-03,712.0,Glass Marbles
+14,2023-04-10,363.0,Glass Marbles
+14,2023-04-17,533.0,Glass Marbles
+14,2023-04-24,600.0,Glass Marbles
+14,2023-05-01,359.0,Glass Marbles
+14,2023-05-08,427.0,Glass Marbles
+14,2023-05-15,345.0,Glass Marbles
+14,2023-05-22,348.0,Glass Marbles
+14,2023-05-29,505.0,Glass Marbles
+14,2023-06-05,453.0,Glass Marbles
+14,2023-06-12,443.0,Glass Marbles
+14,2023-06-19,216.0,Glass Marbles
+14,2023-06-26,374.0,Glass Marbles
+14,2023-07-03,406.0,Glass Marbles
+14,2023-07-10,295.0,Glass Marbles
+14,2023-07-17,312.0,Glass Marbles
+14,2023-07-24,390.0,Glass Marbles
+14,2023-07-31,414.0,Glass Marbles
+14,2023-08-07,337.0,Glass Marbles
+14,2023-08-14,204.0,Glass Marbles
+14,2023-08-21,250.0,Glass Marbles
+14,2023-08-28,288.0,Glass Marbles
+14,2023-09-04,222.0,Glass Marbles
+14,2023-09-11,180.0,Glass Marbles
+14,2023-09-18,325.0,Glass Marbles
+15,2022-03-07,248.0,Hot Wheels 5-Pack
+15,2022-03-14,354.0,Hot Wheels 5-Pack
+15,2022-03-21,262.0,Hot Wheels 5-Pack
+15,2022-03-28,323.0,Hot Wheels 5-Pack
+15,2022-04-04,269.0,Hot Wheels 5-Pack
+15,2022-04-11,407.0,Hot Wheels 5-Pack
+15,2022-04-18,201.0,Hot Wheels 5-Pack
+15,2022-04-25,392.0,Hot Wheels 5-Pack
+15,2022-05-02,267.0,Hot Wheels 5-Pack
+15,2022-05-09,213.0,Hot Wheels 5-Pack
+15,2022-05-16,280.0,Hot Wheels 5-Pack
+15,2022-05-23,279.0,Hot Wheels 5-Pack
+15,2022-05-30,142.0,Hot Wheels 5-Pack
+15,2022-06-06,171.0,Hot Wheels 5-Pack
+15,2022-06-13,177.0,Hot Wheels 5-Pack
+15,2022-06-20,215.0,Hot Wheels 5-Pack
+15,2022-06-27,326.0,Hot Wheels 5-Pack
+15,2022-07-04,327.0,Hot Wheels 5-Pack
+15,2022-07-11,338.0,Hot Wheels 5-Pack
+15,2022-07-18,325.0,Hot Wheels 5-Pack
+15,2022-07-25,380.0,Hot Wheels 5-Pack
+15,2022-08-01,273.0,Hot Wheels 5-Pack
+15,2022-08-08,373.0,Hot Wheels 5-Pack
+15,2022-08-15,435.0,Hot Wheels 5-Pack
+15,2022-08-22,337.0,Hot Wheels 5-Pack
+15,2022-08-29,278.0,Hot Wheels 5-Pack
+15,2022-09-05,264.0,Hot Wheels 5-Pack
+15,2022-09-12,270.0,Hot Wheels 5-Pack
+15,2022-09-19,215.0,Hot Wheels 5-Pack
+15,2022-09-26,284.0,Hot Wheels 5-Pack
+15,2022-10-03,277.0,Hot Wheels 5-Pack
+15,2022-10-10,241.0,Hot Wheels 5-Pack
+15,2022-10-17,295.0,Hot Wheels 5-Pack
+15,2022-10-24,362.0,Hot Wheels 5-Pack
+15,2022-10-31,257.0,Hot Wheels 5-Pack
+15,2022-11-07,263.0,Hot Wheels 5-Pack
+15,2022-11-14,347.0,Hot Wheels 5-Pack
+15,2022-11-21,252.0,Hot Wheels 5-Pack
+15,2022-11-28,272.0,Hot Wheels 5-Pack
+15,2022-12-05,259.0,Hot Wheels 5-Pack
+15,2022-12-12,167.0,Hot Wheels 5-Pack
+15,2022-12-19,220.0,Hot Wheels 5-Pack
+15,2022-12-26,145.0,Hot Wheels 5-Pack
+15,2023-01-02,193.0,Hot Wheels 5-Pack
+15,2023-01-09,136.0,Hot Wheels 5-Pack
+15,2023-01-16,203.0,Hot Wheels 5-Pack
+15,2023-01-23,108.0,Hot Wheels 5-Pack
+15,2023-01-30,174.0,Hot Wheels 5-Pack
+15,2023-02-06,237.0,Hot Wheels 5-Pack
+15,2023-02-13,218.0,Hot Wheels 5-Pack
+15,2023-02-20,250.0,Hot Wheels 5-Pack
+15,2023-02-27,264.0,Hot Wheels 5-Pack
+15,2023-03-06,202.0,Hot Wheels 5-Pack
+15,2023-03-13,230.0,Hot Wheels 5-Pack
+15,2023-03-20,258.0,Hot Wheels 5-Pack
+15,2023-03-27,349.0,Hot Wheels 5-Pack
+15,2023-04-03,191.0,Hot Wheels 5-Pack
+15,2023-04-10,241.0,Hot Wheels 5-Pack
+15,2023-04-17,316.0,Hot Wheels 5-Pack
+15,2023-04-24,301.0,Hot Wheels 5-Pack
+15,2023-05-01,370.0,Hot Wheels 5-Pack
+15,2023-05-08,168.0,Hot Wheels 5-Pack
+15,2023-05-15,458.0,Hot Wheels 5-Pack
+15,2023-05-22,238.0,Hot Wheels 5-Pack
+15,2023-05-29,356.0,Hot Wheels 5-Pack
+15,2023-06-05,285.0,Hot Wheels 5-Pack
+15,2023-06-12,277.0,Hot Wheels 5-Pack
+15,2023-06-19,288.0,Hot Wheels 5-Pack
+15,2023-06-26,270.0,Hot Wheels 5-Pack
+15,2023-07-03,353.0,Hot Wheels 5-Pack
+15,2023-07-10,340.0,Hot Wheels 5-Pack
+15,2023-07-17,278.0,Hot Wheels 5-Pack
+15,2023-07-24,346.0,Hot Wheels 5-Pack
+15,2023-07-31,355.0,Hot Wheels 5-Pack
+15,2023-08-07,224.0,Hot Wheels 5-Pack
+15,2023-08-14,257.0,Hot Wheels 5-Pack
+15,2023-08-21,235.0,Hot Wheels 5-Pack
+15,2023-08-28,241.0,Hot Wheels 5-Pack
+15,2023-09-04,318.0,Hot Wheels 5-Pack
+15,2023-09-11,329.0,Hot Wheels 5-Pack
+15,2023-09-18,338.0,Hot Wheels 5-Pack
+16,2022-05-16,325.0,Jenga
+16,2022-05-23,235.0,Jenga
+16,2022-05-30,240.0,Jenga
+16,2022-06-06,173.0,Jenga
+16,2022-06-13,248.0,Jenga
+16,2022-06-20,297.0,Jenga
+16,2022-06-27,327.0,Jenga
+16,2022-07-04,340.0,Jenga
+16,2022-07-11,374.0,Jenga
+16,2022-07-18,220.0,Jenga
+16,2022-07-25,318.0,Jenga
+16,2022-08-01,345.0,Jenga
+16,2022-08-08,306.0,Jenga
+16,2022-08-15,237.0,Jenga
+16,2022-08-22,176.0,Jenga
+16,2022-08-29,280.0,Jenga
+16,2022-09-05,126.0,Jenga
+16,2022-09-12,292.0,Jenga
+16,2022-09-19,220.0,Jenga
+16,2022-09-26,209.0,Jenga
+16,2022-10-03,211.0,Jenga
+16,2022-10-10,291.0,Jenga
+16,2022-10-17,141.0,Jenga
+16,2022-10-24,222.0,Jenga
+16,2022-10-31,159.0,Jenga
+16,2022-11-07,115.0,Jenga
+16,2022-11-14,167.0,Jenga
+16,2022-11-21,140.0,Jenga
+16,2022-11-28,102.0,Jenga
+16,2022-12-05,190.0,Jenga
+16,2022-12-12,173.0,Jenga
+16,2022-12-19,437.0,Jenga
+16,2022-12-26,426.0,Jenga
+16,2023-01-02,333.0,Jenga
+16,2023-01-09,224.0,Jenga
+16,2023-01-16,129.0,Jenga
+16,2023-01-23,130.0,Jenga
+16,2023-01-30,73.0,Jenga
+16,2023-02-06,83.0,Jenga
+16,2023-02-13,230.0,Jenga
+16,2023-02-20,134.0,Jenga
+16,2023-02-27,210.0,Jenga
+16,2023-03-06,139.0,Jenga
+16,2023-03-13,134.0,Jenga
+16,2023-03-20,124.0,Jenga
+16,2023-03-27,176.0,Jenga
+16,2023-04-03,128.0,Jenga
+16,2023-04-10,167.0,Jenga
+16,2023-04-17,125.0,Jenga
+16,2023-04-24,199.0,Jenga
+16,2023-05-01,182.0,Jenga
+16,2023-05-08,225.0,Jenga
+16,2023-05-15,114.0,Jenga
+16,2023-05-22,137.0,Jenga
+16,2023-05-29,113.0,Jenga
+16,2023-06-05,175.0,Jenga
+16,2023-06-12,279.0,Jenga
+16,2023-06-19,111.0,Jenga
+16,2023-06-26,131.0,Jenga
+16,2023-07-03,145.0,Jenga
+16,2023-07-10,105.0,Jenga
+16,2023-07-17,129.0,Jenga
+16,2023-07-24,109.0,Jenga
+16,2023-07-31,65.0,Jenga
+16,2023-08-07,13.0,Jenga
+16,2023-08-14,47.0,Jenga
+16,2023-08-21,46.0,Jenga
+16,2023-08-28,30.0,Jenga
+16,2023-09-04,23.0,Jenga
+16,2023-09-11,32.0,Jenga
+16,2023-09-18,9.0,Jenga
+17,2022-01-03,390.0,Kids Makeup Kit
+17,2022-01-10,178.0,Kids Makeup Kit
+17,2022-01-17,155.0,Kids Makeup Kit
+17,2022-01-24,297.0,Kids Makeup Kit
+17,2022-01-31,275.0,Kids Makeup Kit
+17,2022-02-07,189.0,Kids Makeup Kit
+17,2022-02-14,264.0,Kids Makeup Kit
+17,2022-02-21,267.0,Kids Makeup Kit
+17,2022-02-28,453.0,Kids Makeup Kit
+17,2022-03-07,514.0,Kids Makeup Kit
+17,2022-03-14,398.0,Kids Makeup Kit
+17,2022-03-21,301.0,Kids Makeup Kit
+17,2022-03-28,440.0,Kids Makeup Kit
+17,2022-04-04,537.0,Kids Makeup Kit
+17,2022-04-11,570.0,Kids Makeup Kit
+17,2022-04-18,470.0,Kids Makeup Kit
+17,2022-04-25,659.0,Kids Makeup Kit
+17,2022-05-02,574.0,Kids Makeup Kit
+17,2022-05-09,501.0,Kids Makeup Kit
+17,2022-05-16,498.0,Kids Makeup Kit
+17,2022-05-23,474.0,Kids Makeup Kit
+17,2022-05-30,370.0,Kids Makeup Kit
+17,2022-06-06,465.0,Kids Makeup Kit
+17,2022-06-13,405.0,Kids Makeup Kit
+17,2022-06-20,189.0,Kids Makeup Kit
+17,2022-06-27,377.0,Kids Makeup Kit
+17,2022-07-04,163.0,Kids Makeup Kit
+17,2022-07-11,182.0,Kids Makeup Kit
+17,2022-07-18,117.0,Kids Makeup Kit
+17,2022-07-25,383.0,Kids Makeup Kit
+17,2022-08-01,368.0,Kids Makeup Kit
+17,2022-08-08,179.0,Kids Makeup Kit
+17,2022-08-15,131.0,Kids Makeup Kit
+17,2022-08-22,78.0,Kids Makeup Kit
+17,2022-08-29,125.0,Kids Makeup Kit
+17,2022-09-05,160.0,Kids Makeup Kit
+17,2022-09-12,286.0,Kids Makeup Kit
+17,2022-09-19,326.0,Kids Makeup Kit
+17,2022-09-26,142.0,Kids Makeup Kit
+17,2022-10-03,234.0,Kids Makeup Kit
+17,2022-10-10,315.0,Kids Makeup Kit
+17,2022-10-17,248.0,Kids Makeup Kit
+17,2022-10-24,180.0,Kids Makeup Kit
+17,2022-10-31,280.0,Kids Makeup Kit
+17,2022-11-07,210.0,Kids Makeup Kit
+17,2022-11-14,188.0,Kids Makeup Kit
+17,2022-11-21,291.0,Kids Makeup Kit
+17,2022-11-28,268.0,Kids Makeup Kit
+17,2022-12-05,123.0,Kids Makeup Kit
+17,2022-12-12,352.0,Kids Makeup Kit
+17,2022-12-19,288.0,Kids Makeup Kit
+17,2022-12-26,165.0,Kids Makeup Kit
+17,2023-01-02,245.0,Kids Makeup Kit
+17,2023-01-09,121.0,Kids Makeup Kit
+17,2023-01-16,128.0,Kids Makeup Kit
+17,2023-01-23,116.0,Kids Makeup Kit
+17,2023-01-30,140.0,Kids Makeup Kit
+17,2023-02-06,150.0,Kids Makeup Kit
+17,2023-02-13,203.0,Kids Makeup Kit
+17,2023-02-20,124.0,Kids Makeup Kit
+17,2023-02-27,143.0,Kids Makeup Kit
+17,2023-03-06,101.0,Kids Makeup Kit
+17,2023-03-13,256.0,Kids Makeup Kit
+17,2023-03-20,223.0,Kids Makeup Kit
+17,2023-03-27,371.0,Kids Makeup Kit
+17,2023-04-03,109.0,Kids Makeup Kit
+17,2023-04-10,253.0,Kids Makeup Kit
+17,2023-04-17,225.0,Kids Makeup Kit
+17,2023-04-24,325.0,Kids Makeup Kit
+17,2023-05-01,259.0,Kids Makeup Kit
+17,2023-05-08,350.0,Kids Makeup Kit
+17,2023-05-15,287.0,Kids Makeup Kit
+17,2023-05-22,321.0,Kids Makeup Kit
+17,2023-05-29,201.0,Kids Makeup Kit
+17,2023-06-05,229.0,Kids Makeup Kit
+17,2023-06-12,189.0,Kids Makeup Kit
+17,2023-06-19,271.0,Kids Makeup Kit
+17,2023-06-26,232.0,Kids Makeup Kit
+17,2023-07-03,243.0,Kids Makeup Kit
+17,2023-07-10,263.0,Kids Makeup Kit
+17,2023-07-17,187.0,Kids Makeup Kit
+17,2023-07-24,347.0,Kids Makeup Kit
+17,2023-07-31,200.0,Kids Makeup Kit
+17,2023-08-07,222.0,Kids Makeup Kit
+17,2023-08-14,193.0,Kids Makeup Kit
+17,2023-08-21,112.0,Kids Makeup Kit
+17,2023-08-28,282.0,Kids Makeup Kit
+17,2023-09-04,117.0,Kids Makeup Kit
+17,2023-09-11,205.0,Kids Makeup Kit
+17,2023-09-18,229.0,Kids Makeup Kit
+18,2022-01-03,356.0,Lego Bricks
+18,2022-01-10,322.0,Lego Bricks
+18,2022-01-17,439.0,Lego Bricks
+18,2022-01-24,443.0,Lego Bricks
+18,2022-01-31,546.0,Lego Bricks
+18,2022-02-07,781.0,Lego Bricks
+18,2022-02-14,507.0,Lego Bricks
+18,2022-02-21,515.0,Lego Bricks
+18,2022-02-28,654.0,Lego Bricks
+18,2022-03-07,723.0,Lego Bricks
+18,2022-03-14,657.0,Lego Bricks
+18,2022-03-21,652.0,Lego Bricks
+18,2022-03-28,815.0,Lego Bricks
+18,2022-04-04,817.0,Lego Bricks
+18,2022-04-11,841.0,Lego Bricks
+18,2022-04-18,680.0,Lego Bricks
+18,2022-04-25,968.0,Lego Bricks
+18,2022-05-02,804.0,Lego Bricks
+18,2022-05-09,937.0,Lego Bricks
+18,2022-05-16,518.0,Lego Bricks
+18,2022-05-23,665.0,Lego Bricks
+18,2022-05-30,844.0,Lego Bricks
+18,2022-06-06,934.0,Lego Bricks
+18,2022-06-13,910.0,Lego Bricks
+18,2022-06-20,563.0,Lego Bricks
+18,2022-06-27,394.0,Lego Bricks
+18,2022-07-04,131.0,Lego Bricks
+18,2022-07-11,57.0,Lego Bricks
+18,2022-07-18,15.0,Lego Bricks
+18,2022-07-25,92.0,Lego Bricks
+18,2022-08-01,0.0,Lego Bricks
+18,2022-08-08,12.0,Lego Bricks
+18,2022-08-15,256.0,Lego Bricks
+18,2022-08-22,529.0,Lego Bricks
+18,2022-08-29,608.0,Lego Bricks
+18,2022-09-05,881.0,Lego Bricks
+18,2022-09-12,1029.0,Lego Bricks
+18,2022-09-19,914.0,Lego Bricks
+18,2022-09-26,933.0,Lego Bricks
+18,2022-10-03,658.0,Lego Bricks
+18,2022-10-10,963.0,Lego Bricks
+18,2022-10-17,811.0,Lego Bricks
+18,2022-10-24,784.0,Lego Bricks
+18,2022-10-31,761.0,Lego Bricks
+18,2022-11-07,928.0,Lego Bricks
+18,2022-11-14,772.0,Lego Bricks
+18,2022-11-21,716.0,Lego Bricks
+18,2022-11-28,956.0,Lego Bricks
+18,2022-12-05,769.0,Lego Bricks
+18,2022-12-12,799.0,Lego Bricks
+18,2022-12-19,909.0,Lego Bricks
+18,2022-12-26,749.0,Lego Bricks
+18,2023-01-02,824.0,Lego Bricks
+18,2023-01-09,607.0,Lego Bricks
+18,2023-01-16,577.0,Lego Bricks
+18,2023-01-23,581.0,Lego Bricks
+18,2023-01-30,648.0,Lego Bricks
+18,2023-02-06,598.0,Lego Bricks
+18,2023-02-13,806.0,Lego Bricks
+18,2023-02-20,625.0,Lego Bricks
+18,2023-02-27,750.0,Lego Bricks
+18,2023-03-06,1047.0,Lego Bricks
+18,2023-03-13,679.0,Lego Bricks
+18,2023-03-20,726.0,Lego Bricks
+18,2023-03-27,769.0,Lego Bricks
+18,2023-04-03,715.0,Lego Bricks
+18,2023-04-10,470.0,Lego Bricks
+18,2023-04-17,666.0,Lego Bricks
+18,2023-04-24,759.0,Lego Bricks
+18,2023-05-01,697.0,Lego Bricks
+18,2023-05-08,645.0,Lego Bricks
+18,2023-05-15,626.0,Lego Bricks
+18,2023-05-22,656.0,Lego Bricks
+18,2023-05-29,599.0,Lego Bricks
+18,2023-06-05,523.0,Lego Bricks
+18,2023-06-12,897.0,Lego Bricks
+18,2023-06-19,654.0,Lego Bricks
+18,2023-06-26,934.0,Lego Bricks
+18,2023-07-03,665.0,Lego Bricks
+18,2023-07-10,933.0,Lego Bricks
+18,2023-07-17,802.0,Lego Bricks
+18,2023-07-24,735.0,Lego Bricks
+18,2023-07-31,736.0,Lego Bricks
+18,2023-08-07,632.0,Lego Bricks
+18,2023-08-14,627.0,Lego Bricks
+18,2023-08-21,485.0,Lego Bricks
+18,2023-08-28,593.0,Lego Bricks
+18,2023-09-04,555.0,Lego Bricks
+18,2023-09-11,495.0,Lego Bricks
+18,2023-09-18,505.0,Lego Bricks
+19,2022-08-01,17.0,Magic Sand
+19,2022-08-08,9.0,Magic Sand
+19,2022-08-15,9.0,Magic Sand
+19,2022-08-22,9.0,Magic Sand
+19,2022-08-29,44.0,Magic Sand
+19,2022-09-05,8.0,Magic Sand
+19,2022-09-12,70.0,Magic Sand
+19,2022-09-19,27.0,Magic Sand
+19,2022-09-26,20.0,Magic Sand
+19,2022-10-03,99.0,Magic Sand
+19,2022-10-10,54.0,Magic Sand
+19,2022-10-17,39.0,Magic Sand
+19,2022-10-24,56.0,Magic Sand
+19,2022-10-31,51.0,Magic Sand
+19,2022-11-07,68.0,Magic Sand
+19,2022-11-14,462.0,Magic Sand
+19,2022-11-21,432.0,Magic Sand
+19,2022-11-28,593.0,Magic Sand
+19,2022-12-05,680.0,Magic Sand
+19,2022-12-12,898.0,Magic Sand
+19,2022-12-19,1508.0,Magic Sand
+19,2022-12-26,1231.0,Magic Sand
+19,2023-01-02,1282.0,Magic Sand
+19,2023-01-09,1146.0,Magic Sand
+19,2023-01-16,1623.0,Magic Sand
+19,2023-01-23,1779.0,Magic Sand
+19,2023-01-30,1729.0,Magic Sand
+19,2023-02-06,1466.0,Magic Sand
+19,2023-02-13,1644.0,Magic Sand
+19,2023-02-20,1422.0,Magic Sand
+19,2023-02-27,1381.0,Magic Sand
+19,2023-03-06,1144.0,Magic Sand
+19,2023-03-13,1350.0,Magic Sand
+19,2023-03-20,1224.0,Magic Sand
+19,2023-03-27,1484.0,Magic Sand
+19,2023-04-03,1718.0,Magic Sand
+19,2023-04-10,1754.0,Magic Sand
+19,2023-04-17,1377.0,Magic Sand
+19,2023-04-24,2610.0,Magic Sand
+19,2023-05-01,1575.0,Magic Sand
+19,2023-05-08,1427.0,Magic Sand
+19,2023-05-15,1916.0,Magic Sand
+19,2023-05-22,1701.0,Magic Sand
+19,2023-05-29,1589.0,Magic Sand
+19,2023-06-05,1475.0,Magic Sand
+19,2023-06-12,1621.0,Magic Sand
+19,2023-06-19,1528.0,Magic Sand
+19,2023-06-26,1326.0,Magic Sand
+19,2023-07-03,1449.0,Magic Sand
+19,2023-07-10,1216.0,Magic Sand
+19,2023-07-17,1418.0,Magic Sand
+19,2023-07-24,1099.0,Magic Sand
+19,2023-07-31,1133.0,Magic Sand
+19,2023-08-07,827.0,Magic Sand
+19,2023-08-14,978.0,Magic Sand
+19,2023-08-21,812.0,Magic Sand
+19,2023-08-28,984.0,Magic Sand
+19,2023-09-04,723.0,Magic Sand
+19,2023-09-11,1074.0,Magic Sand
+19,2023-09-18,1112.0,Magic Sand
+20,2022-01-03,69.0,Mini Basketball Hoop
+20,2022-01-10,2.0,Mini Basketball Hoop
+20,2022-01-17,50.0,Mini Basketball Hoop
+20,2022-01-24,36.0,Mini Basketball Hoop
+20,2022-01-31,45.0,Mini Basketball Hoop
+20,2022-02-07,11.0,Mini Basketball Hoop
+20,2022-02-14,13.0,Mini Basketball Hoop
+20,2022-02-21,41.0,Mini Basketball Hoop
+20,2022-02-28,35.0,Mini Basketball Hoop
+20,2022-03-07,2.0,Mini Basketball Hoop
+20,2022-03-14,0.0,Mini Basketball Hoop
+20,2022-03-21,0.0,Mini Basketball Hoop
+20,2022-03-28,21.0,Mini Basketball Hoop
+20,2022-04-04,17.0,Mini Basketball Hoop
+20,2022-04-11,16.0,Mini Basketball Hoop
+20,2022-04-18,5.0,Mini Basketball Hoop
+20,2022-04-25,37.0,Mini Basketball Hoop
+20,2022-05-02,33.0,Mini Basketball Hoop
+20,2022-05-09,94.0,Mini Basketball Hoop
+20,2022-05-16,75.0,Mini Basketball Hoop
+20,2022-05-23,71.0,Mini Basketball Hoop
+20,2022-05-30,25.0,Mini Basketball Hoop
+20,2022-06-06,57.0,Mini Basketball Hoop
+20,2022-06-13,82.0,Mini Basketball Hoop
+20,2022-06-20,22.0,Mini Basketball Hoop
+20,2022-06-27,40.0,Mini Basketball Hoop
+20,2022-07-04,24.0,Mini Basketball Hoop
+20,2022-07-11,18.0,Mini Basketball Hoop
+20,2022-07-18,57.0,Mini Basketball Hoop
+20,2022-07-25,57.0,Mini Basketball Hoop
+20,2022-08-01,39.0,Mini Basketball Hoop
+20,2022-08-08,8.0,Mini Basketball Hoop
+20,2022-08-15,23.0,Mini Basketball Hoop
+20,2022-08-22,40.0,Mini Basketball Hoop
+20,2022-08-29,34.0,Mini Basketball Hoop
+20,2022-09-05,27.0,Mini Basketball Hoop
+20,2022-09-12,13.0,Mini Basketball Hoop
+20,2022-09-19,7.0,Mini Basketball Hoop
+20,2022-09-26,24.0,Mini Basketball Hoop
+20,2022-10-03,4.0,Mini Basketball Hoop
+20,2022-10-10,34.0,Mini Basketball Hoop
+20,2022-10-17,38.0,Mini Basketball Hoop
+20,2022-10-24,46.0,Mini Basketball Hoop
+20,2022-10-31,5.0,Mini Basketball Hoop
+20,2022-11-07,14.0,Mini Basketball Hoop
+20,2022-11-14,12.0,Mini Basketball Hoop
+20,2022-11-21,24.0,Mini Basketball Hoop
+20,2022-11-28,48.0,Mini Basketball Hoop
+20,2022-12-05,45.0,Mini Basketball Hoop
+20,2022-12-12,43.0,Mini Basketball Hoop
+20,2022-12-19,95.0,Mini Basketball Hoop
+20,2022-12-26,33.0,Mini Basketball Hoop
+20,2023-01-02,51.0,Mini Basketball Hoop
+20,2023-01-09,54.0,Mini Basketball Hoop
+20,2023-01-16,9.0,Mini Basketball Hoop
+20,2023-01-23,42.0,Mini Basketball Hoop
+20,2023-01-30,19.0,Mini Basketball Hoop
+20,2023-02-06,26.0,Mini Basketball Hoop
+20,2023-02-13,24.0,Mini Basketball Hoop
+20,2023-02-20,33.0,Mini Basketball Hoop
+20,2023-02-27,23.0,Mini Basketball Hoop
+20,2023-03-06,33.0,Mini Basketball Hoop
+20,2023-03-13,17.0,Mini Basketball Hoop
+20,2023-03-20,18.0,Mini Basketball Hoop
+20,2023-03-27,26.0,Mini Basketball Hoop
+20,2023-04-03,0.0,Mini Basketball Hoop
+20,2023-04-10,0.0,Mini Basketball Hoop
+20,2023-04-17,7.0,Mini Basketball Hoop
+20,2023-04-24,61.0,Mini Basketball Hoop
+20,2023-05-01,39.0,Mini Basketball Hoop
+20,2023-05-08,19.0,Mini Basketball Hoop
+20,2023-05-15,44.0,Mini Basketball Hoop
+20,2023-05-22,7.0,Mini Basketball Hoop
+20,2023-05-29,25.0,Mini Basketball Hoop
+20,2023-06-05,0.0,Mini Basketball Hoop
+20,2023-06-12,37.0,Mini Basketball Hoop
+20,2023-06-19,30.0,Mini Basketball Hoop
+20,2023-06-26,42.0,Mini Basketball Hoop
+20,2023-07-03,36.0,Mini Basketball Hoop
+20,2023-07-10,30.0,Mini Basketball Hoop
+20,2023-07-17,12.0,Mini Basketball Hoop
+20,2023-07-24,0.0,Mini Basketball Hoop
+20,2023-07-31,10.0,Mini Basketball Hoop
+20,2023-08-07,11.0,Mini Basketball Hoop
+20,2023-08-14,38.0,Mini Basketball Hoop
+20,2023-08-21,18.0,Mini Basketball Hoop
+20,2023-08-28,5.0,Mini Basketball Hoop
+20,2023-09-04,30.0,Mini Basketball Hoop
+20,2023-09-11,21.0,Mini Basketball Hoop
+20,2023-09-18,13.0,Mini Basketball Hoop
+21,2022-01-03,255.0,Mini Ping Pong Set
+21,2022-01-10,179.0,Mini Ping Pong Set
+21,2022-01-17,227.0,Mini Ping Pong Set
+21,2022-01-24,273.0,Mini Ping Pong Set
+21,2022-01-31,396.0,Mini Ping Pong Set
+21,2022-02-07,208.0,Mini Ping Pong Set
+21,2022-02-14,274.0,Mini Ping Pong Set
+21,2022-02-21,285.0,Mini Ping Pong Set
+21,2022-02-28,201.0,Mini Ping Pong Set
+21,2022-03-07,260.0,Mini Ping Pong Set
+21,2022-03-14,321.0,Mini Ping Pong Set
+21,2022-03-21,204.0,Mini Ping Pong Set
+21,2022-03-28,147.0,Mini Ping Pong Set
+21,2022-04-04,286.0,Mini Ping Pong Set
+21,2022-04-11,402.0,Mini Ping Pong Set
+21,2022-04-18,311.0,Mini Ping Pong Set
+21,2022-04-25,367.0,Mini Ping Pong Set
+21,2022-05-02,309.0,Mini Ping Pong Set
+21,2022-05-09,92.0,Mini Ping Pong Set
+21,2022-05-16,17.0,Mini Ping Pong Set
+21,2022-05-23,77.0,Mini Ping Pong Set
+21,2022-05-30,15.0,Mini Ping Pong Set
+21,2022-06-06,13.0,Mini Ping Pong Set
+21,2022-06-13,24.0,Mini Ping Pong Set
+21,2022-06-20,59.0,Mini Ping Pong Set
+21,2022-06-27,133.0,Mini Ping Pong Set
+21,2022-07-04,111.0,Mini Ping Pong Set
+21,2022-07-11,292.0,Mini Ping Pong Set
+21,2022-07-18,180.0,Mini Ping Pong Set
+21,2022-07-25,200.0,Mini Ping Pong Set
+21,2022-08-01,230.0,Mini Ping Pong Set
+21,2022-08-08,176.0,Mini Ping Pong Set
+21,2022-08-15,220.0,Mini Ping Pong Set
+21,2022-08-22,290.0,Mini Ping Pong Set
+21,2022-08-29,177.0,Mini Ping Pong Set
+21,2022-09-05,339.0,Mini Ping Pong Set
+21,2022-09-12,309.0,Mini Ping Pong Set
+21,2022-09-19,234.0,Mini Ping Pong Set
+21,2022-09-26,262.0,Mini Ping Pong Set
+21,2022-10-03,319.0,Mini Ping Pong Set
+21,2022-10-10,128.0,Mini Ping Pong Set
+21,2022-10-17,175.0,Mini Ping Pong Set
+21,2022-10-24,294.0,Mini Ping Pong Set
+21,2022-10-31,247.0,Mini Ping Pong Set
+21,2022-11-07,433.0,Mini Ping Pong Set
+21,2022-11-14,480.0,Mini Ping Pong Set
+21,2022-11-21,346.0,Mini Ping Pong Set
+21,2022-11-28,605.0,Mini Ping Pong Set
+21,2022-12-05,780.0,Mini Ping Pong Set
+21,2022-12-12,1083.0,Mini Ping Pong Set
+21,2022-12-19,980.0,Mini Ping Pong Set
+21,2022-12-26,638.0,Mini Ping Pong Set
+21,2023-01-02,481.0,Mini Ping Pong Set
+21,2023-01-09,562.0,Mini Ping Pong Set
+21,2023-01-16,411.0,Mini Ping Pong Set
+21,2023-01-23,408.0,Mini Ping Pong Set
+21,2023-01-30,809.0,Mini Ping Pong Set
+21,2023-02-06,480.0,Mini Ping Pong Set
+21,2023-02-13,379.0,Mini Ping Pong Set
+21,2023-02-20,380.0,Mini Ping Pong Set
+21,2023-02-27,413.0,Mini Ping Pong Set
+21,2023-03-06,402.0,Mini Ping Pong Set
+21,2023-03-13,542.0,Mini Ping Pong Set
+21,2023-03-20,585.0,Mini Ping Pong Set
+21,2023-03-27,487.0,Mini Ping Pong Set
+21,2023-04-03,478.0,Mini Ping Pong Set
+21,2023-04-10,461.0,Mini Ping Pong Set
+21,2023-04-17,397.0,Mini Ping Pong Set
+21,2023-04-24,406.0,Mini Ping Pong Set
+21,2023-05-01,455.0,Mini Ping Pong Set
+21,2023-05-08,534.0,Mini Ping Pong Set
+21,2023-05-15,493.0,Mini Ping Pong Set
+21,2023-05-22,514.0,Mini Ping Pong Set
+21,2023-05-29,561.0,Mini Ping Pong Set
+21,2023-06-05,449.0,Mini Ping Pong Set
+21,2023-06-12,553.0,Mini Ping Pong Set
+21,2023-06-19,436.0,Mini Ping Pong Set
+21,2023-06-26,586.0,Mini Ping Pong Set
+21,2023-07-03,441.0,Mini Ping Pong Set
+21,2023-07-10,466.0,Mini Ping Pong Set
+21,2023-07-17,506.0,Mini Ping Pong Set
+21,2023-07-24,402.0,Mini Ping Pong Set
+21,2023-07-31,405.0,Mini Ping Pong Set
+21,2023-08-07,457.0,Mini Ping Pong Set
+21,2023-08-14,510.0,Mini Ping Pong Set
+21,2023-08-21,456.0,Mini Ping Pong Set
+21,2023-08-28,352.0,Mini Ping Pong Set
+21,2023-09-04,368.0,Mini Ping Pong Set
+21,2023-09-11,694.0,Mini Ping Pong Set
+21,2023-09-18,406.0,Mini Ping Pong Set
+22,2022-01-03,35.0,Monopoly
+22,2022-01-10,16.0,Monopoly
+22,2022-01-17,0.0,Monopoly
+22,2022-01-24,44.0,Monopoly
+22,2022-01-31,12.0,Monopoly
+22,2022-02-07,26.0,Monopoly
+22,2022-02-14,20.0,Monopoly
+22,2022-02-21,0.0,Monopoly
+22,2022-02-28,0.0,Monopoly
+22,2022-03-07,9.0,Monopoly
+22,2022-03-14,0.0,Monopoly
+22,2022-03-21,0.0,Monopoly
+22,2022-03-28,0.0,Monopoly
+22,2022-04-04,0.0,Monopoly
+22,2022-04-11,16.0,Monopoly
+22,2022-04-18,0.0,Monopoly
+22,2022-04-25,49.0,Monopoly
+22,2022-05-02,0.0,Monopoly
+22,2022-05-09,2.0,Monopoly
+22,2022-05-16,0.0,Monopoly
+22,2022-05-23,0.0,Monopoly
+22,2022-05-30,1.0,Monopoly
+22,2022-06-06,28.0,Monopoly
+22,2022-06-13,358.0,Monopoly
+22,2022-06-20,47.0,Monopoly
+22,2022-06-27,33.0,Monopoly
+22,2022-07-04,37.0,Monopoly
+22,2022-07-11,44.0,Monopoly
+22,2022-07-18,62.0,Monopoly
+22,2022-07-25,19.0,Monopoly
+22,2022-08-01,12.0,Monopoly
+22,2022-08-08,24.0,Monopoly
+22,2022-08-15,19.0,Monopoly
+22,2022-08-22,0.0,Monopoly
+22,2022-08-29,5.0,Monopoly
+22,2022-09-05,36.0,Monopoly
+22,2022-09-12,15.0,Monopoly
+22,2022-09-19,14.0,Monopoly
+22,2022-09-26,15.0,Monopoly
+22,2022-10-03,19.0,Monopoly
+22,2022-10-10,54.0,Monopoly
+22,2022-10-17,25.0,Monopoly
+22,2022-10-24,23.0,Monopoly
+22,2022-10-31,42.0,Monopoly
+22,2022-11-07,3.0,Monopoly
+22,2022-11-14,45.0,Monopoly
+22,2022-11-21,56.0,Monopoly
+22,2022-11-28,52.0,Monopoly
+22,2022-12-05,43.0,Monopoly
+22,2022-12-12,80.0,Monopoly
+22,2022-12-19,157.0,Monopoly
+22,2022-12-26,128.0,Monopoly
+22,2023-01-02,116.0,Monopoly
+22,2023-01-09,76.0,Monopoly
+22,2023-01-16,48.0,Monopoly
+22,2023-01-23,23.0,Monopoly
+22,2023-01-30,35.0,Monopoly
+22,2023-02-06,0.0,Monopoly
+22,2023-02-13,41.0,Monopoly
+22,2023-02-20,23.0,Monopoly
+22,2023-02-27,18.0,Monopoly
+22,2023-03-06,40.0,Monopoly
+22,2023-03-13,31.0,Monopoly
+22,2023-03-20,47.0,Monopoly
+22,2023-03-27,76.0,Monopoly
+22,2023-04-03,46.0,Monopoly
+22,2023-04-10,31.0,Monopoly
+22,2023-04-17,24.0,Monopoly
+22,2023-04-24,54.0,Monopoly
+22,2023-05-01,25.0,Monopoly
+22,2023-05-08,50.0,Monopoly
+22,2023-05-15,80.0,Monopoly
+22,2023-05-22,38.0,Monopoly
+22,2023-05-29,38.0,Monopoly
+22,2023-06-05,45.0,Monopoly
+22,2023-06-12,37.0,Monopoly
+22,2023-06-19,34.0,Monopoly
+22,2023-06-26,31.0,Monopoly
+22,2023-07-03,21.0,Monopoly
+22,2023-07-10,78.0,Monopoly
+22,2023-07-17,32.0,Monopoly
+22,2023-07-24,63.0,Monopoly
+22,2023-07-31,3.0,Monopoly
+22,2023-08-07,48.0,Monopoly
+22,2023-08-14,64.0,Monopoly
+22,2023-08-21,23.0,Monopoly
+22,2023-08-28,26.0,Monopoly
+22,2023-09-04,48.0,Monopoly
+22,2023-09-11,52.0,Monopoly
+22,2023-09-18,33.0,Monopoly
+23,2022-08-01,28.0,Mr. Potatohead
+23,2022-08-08,0.0,Mr. Potatohead
+23,2022-08-15,20.0,Mr. Potatohead
+23,2022-08-22,12.0,Mr. Potatohead
+23,2022-08-29,7.0,Mr. Potatohead
+23,2022-09-05,0.0,Mr. Potatohead
+23,2022-09-12,5.0,Mr. Potatohead
+23,2022-09-19,43.0,Mr. Potatohead
+23,2022-09-26,7.0,Mr. Potatohead
+23,2022-10-03,19.0,Mr. Potatohead
+23,2022-10-10,17.0,Mr. Potatohead
+23,2022-10-17,0.0,Mr. Potatohead
+23,2022-10-24,30.0,Mr. Potatohead
+23,2022-10-31,182.0,Mr. Potatohead
+23,2022-11-07,140.0,Mr. Potatohead
+23,2022-11-14,321.0,Mr. Potatohead
+23,2022-11-21,264.0,Mr. Potatohead
+23,2022-11-28,262.0,Mr. Potatohead
+23,2022-12-05,192.0,Mr. Potatohead
+23,2022-12-12,272.0,Mr. Potatohead
+23,2022-12-19,226.0,Mr. Potatohead
+23,2022-12-26,186.0,Mr. Potatohead
+23,2023-01-02,199.0,Mr. Potatohead
+23,2023-01-09,264.0,Mr. Potatohead
+23,2023-01-16,116.0,Mr. Potatohead
+23,2023-01-23,186.0,Mr. Potatohead
+23,2023-01-30,288.0,Mr. Potatohead
+23,2023-02-06,167.0,Mr. Potatohead
+23,2023-02-13,132.0,Mr. Potatohead
+23,2023-02-20,79.0,Mr. Potatohead
+23,2023-02-27,136.0,Mr. Potatohead
+23,2023-03-06,90.0,Mr. Potatohead
+23,2023-03-13,125.0,Mr. Potatohead
+23,2023-03-20,131.0,Mr. Potatohead
+23,2023-03-27,135.0,Mr. Potatohead
+23,2023-04-03,153.0,Mr. Potatohead
+23,2023-04-10,81.0,Mr. Potatohead
+23,2023-04-17,86.0,Mr. Potatohead
+23,2023-04-24,190.0,Mr. Potatohead
+23,2023-05-01,172.0,Mr. Potatohead
+23,2023-05-08,149.0,Mr. Potatohead
+23,2023-05-15,155.0,Mr. Potatohead
+23,2023-05-22,216.0,Mr. Potatohead
+23,2023-05-29,101.0,Mr. Potatohead
+23,2023-06-05,254.0,Mr. Potatohead
+23,2023-06-12,240.0,Mr. Potatohead
+23,2023-06-19,253.0,Mr. Potatohead
+23,2023-06-26,249.0,Mr. Potatohead
+23,2023-07-03,259.0,Mr. Potatohead
+23,2023-07-10,228.0,Mr. Potatohead
+23,2023-07-17,150.0,Mr. Potatohead
+23,2023-07-24,200.0,Mr. Potatohead
+23,2023-07-31,270.0,Mr. Potatohead
+23,2023-08-07,203.0,Mr. Potatohead
+23,2023-08-14,157.0,Mr. Potatohead
+23,2023-08-21,144.0,Mr. Potatohead
+23,2023-08-28,92.0,Mr. Potatohead
+23,2023-09-04,93.0,Mr. Potatohead
+23,2023-09-11,47.0,Mr. Potatohead
+23,2023-09-18,102.0,Mr. Potatohead
+24,2022-01-03,194.0,Nerf Gun
+24,2022-01-10,305.0,Nerf Gun
+24,2022-01-17,156.0,Nerf Gun
+24,2022-01-24,216.0,Nerf Gun
+24,2022-01-31,276.0,Nerf Gun
+24,2022-02-07,177.0,Nerf Gun
+24,2022-02-14,155.0,Nerf Gun
+24,2022-02-21,275.0,Nerf Gun
+24,2022-02-28,152.0,Nerf Gun
+24,2022-03-07,130.0,Nerf Gun
+24,2022-03-14,219.0,Nerf Gun
+24,2022-03-21,113.0,Nerf Gun
+24,2022-03-28,197.0,Nerf Gun
+24,2022-04-04,121.0,Nerf Gun
+24,2022-04-11,200.0,Nerf Gun
+24,2022-04-18,142.0,Nerf Gun
+24,2022-04-25,190.0,Nerf Gun
+24,2022-05-02,142.0,Nerf Gun
+24,2022-05-09,222.0,Nerf Gun
+24,2022-05-16,111.0,Nerf Gun
+24,2022-05-23,203.0,Nerf Gun
+24,2022-05-30,142.0,Nerf Gun
+24,2022-06-06,136.0,Nerf Gun
+24,2022-06-13,234.0,Nerf Gun
+24,2022-06-20,98.0,Nerf Gun
+24,2022-06-27,116.0,Nerf Gun
+24,2022-07-04,156.0,Nerf Gun
+24,2022-07-11,156.0,Nerf Gun
+24,2022-07-18,184.0,Nerf Gun
+24,2022-07-25,243.0,Nerf Gun
+24,2022-08-01,163.0,Nerf Gun
+24,2022-08-08,150.0,Nerf Gun
+24,2022-08-15,95.0,Nerf Gun
+24,2022-08-22,83.0,Nerf Gun
+24,2022-08-29,180.0,Nerf Gun
+24,2022-09-05,121.0,Nerf Gun
+24,2022-09-12,125.0,Nerf Gun
+24,2022-09-19,93.0,Nerf Gun
+24,2022-09-26,157.0,Nerf Gun
+24,2022-10-03,163.0,Nerf Gun
+24,2022-10-10,133.0,Nerf Gun
+24,2022-10-17,99.0,Nerf Gun
+24,2022-10-24,111.0,Nerf Gun
+24,2022-10-31,186.0,Nerf Gun
+24,2022-11-07,152.0,Nerf Gun
+24,2022-11-14,246.0,Nerf Gun
+24,2022-11-21,129.0,Nerf Gun
+24,2022-11-28,185.0,Nerf Gun
+24,2022-12-05,312.0,Nerf Gun
+24,2022-12-12,422.0,Nerf Gun
+24,2022-12-19,426.0,Nerf Gun
+24,2022-12-26,403.0,Nerf Gun
+24,2023-01-02,500.0,Nerf Gun
+24,2023-01-09,358.0,Nerf Gun
+24,2023-01-16,255.0,Nerf Gun
+24,2023-01-23,315.0,Nerf Gun
+24,2023-01-30,407.0,Nerf Gun
+24,2023-02-06,477.0,Nerf Gun
+24,2023-02-13,493.0,Nerf Gun
+24,2023-02-20,387.0,Nerf Gun
+24,2023-02-27,262.0,Nerf Gun
+24,2023-03-06,619.0,Nerf Gun
+24,2023-03-13,658.0,Nerf Gun
+24,2023-03-20,674.0,Nerf Gun
+24,2023-03-27,862.0,Nerf Gun
+24,2023-04-03,460.0,Nerf Gun
+24,2023-04-10,511.0,Nerf Gun
+24,2023-04-17,494.0,Nerf Gun
+24,2023-04-24,714.0,Nerf Gun
+24,2023-05-01,506.0,Nerf Gun
+24,2023-05-08,674.0,Nerf Gun
+24,2023-05-15,501.0,Nerf Gun
+24,2023-05-22,293.0,Nerf Gun
+24,2023-05-29,298.0,Nerf Gun
+24,2023-06-05,338.0,Nerf Gun
+24,2023-06-12,282.0,Nerf Gun
+24,2023-06-19,321.0,Nerf Gun
+24,2023-06-26,395.0,Nerf Gun
+24,2023-07-03,406.0,Nerf Gun
+24,2023-07-10,375.0,Nerf Gun
+24,2023-07-17,436.0,Nerf Gun
+24,2023-07-24,284.0,Nerf Gun
+24,2023-07-31,377.0,Nerf Gun
+24,2023-08-07,254.0,Nerf Gun
+24,2023-08-14,233.0,Nerf Gun
+24,2023-08-21,232.0,Nerf Gun
+24,2023-08-28,402.0,Nerf Gun
+24,2023-09-04,382.0,Nerf Gun
+24,2023-09-11,434.0,Nerf Gun
+24,2023-09-18,556.0,Nerf Gun
+25,2022-01-03,269.0,PlayDoh Can
+25,2022-01-10,298.0,PlayDoh Can
+25,2022-01-17,279.0,PlayDoh Can
+25,2022-01-24,496.0,PlayDoh Can
+25,2022-01-31,622.0,PlayDoh Can
+25,2022-02-07,414.0,PlayDoh Can
+25,2022-02-14,675.0,PlayDoh Can
+25,2022-02-21,629.0,PlayDoh Can
+25,2022-02-28,808.0,PlayDoh Can
+25,2022-03-07,580.0,PlayDoh Can
+25,2022-03-14,824.0,PlayDoh Can
+25,2022-03-21,586.0,PlayDoh Can
+25,2022-03-28,799.0,PlayDoh Can
+25,2022-04-04,690.0,PlayDoh Can
+25,2022-04-11,821.0,PlayDoh Can
+25,2022-04-18,870.0,PlayDoh Can
+25,2022-04-25,739.0,PlayDoh Can
+25,2022-05-02,625.0,PlayDoh Can
+25,2022-05-09,789.0,PlayDoh Can
+25,2022-05-16,654.0,PlayDoh Can
+25,2022-05-23,884.0,PlayDoh Can
+25,2022-05-30,1022.0,PlayDoh Can
+25,2022-06-06,1038.0,PlayDoh Can
+25,2022-06-13,1072.0,PlayDoh Can
+25,2022-06-20,999.0,PlayDoh Can
+25,2022-06-27,1078.0,PlayDoh Can
+25,2022-07-04,956.0,PlayDoh Can
+25,2022-07-11,1302.0,PlayDoh Can
+25,2022-07-18,1162.0,PlayDoh Can
+25,2022-07-25,1223.0,PlayDoh Can
+25,2022-08-01,1084.0,PlayDoh Can
+25,2022-08-08,1377.0,PlayDoh Can
+25,2022-08-15,1382.0,PlayDoh Can
+25,2022-08-22,931.0,PlayDoh Can
+25,2022-08-29,1100.0,PlayDoh Can
+25,2022-09-05,794.0,PlayDoh Can
+25,2022-09-12,946.0,PlayDoh Can
+25,2022-09-19,959.0,PlayDoh Can
+25,2022-09-26,1265.0,PlayDoh Can
+25,2022-10-03,917.0,PlayDoh Can
+25,2022-10-10,1388.0,PlayDoh Can
+25,2022-10-17,1127.0,PlayDoh Can
+25,2022-10-24,995.0,PlayDoh Can
+25,2022-10-31,1316.0,PlayDoh Can
+25,2022-11-07,1330.0,PlayDoh Can
+25,2022-11-14,1095.0,PlayDoh Can
+25,2022-11-21,1066.0,PlayDoh Can
+25,2022-11-28,1304.0,PlayDoh Can
+25,2022-12-05,1426.0,PlayDoh Can
+25,2022-12-12,1089.0,PlayDoh Can
+25,2022-12-19,1044.0,PlayDoh Can
+25,2022-12-26,1141.0,PlayDoh Can
+25,2023-01-02,1156.0,PlayDoh Can
+25,2023-01-09,1053.0,PlayDoh Can
+25,2023-01-16,959.0,PlayDoh Can
+25,2023-01-23,985.0,PlayDoh Can
+25,2023-01-30,1000.0,PlayDoh Can
+25,2023-02-06,829.0,PlayDoh Can
+25,2023-02-13,1218.0,PlayDoh Can
+25,2023-02-20,783.0,PlayDoh Can
+25,2023-02-27,1066.0,PlayDoh Can
+25,2023-03-06,1350.0,PlayDoh Can
+25,2023-03-13,1869.0,PlayDoh Can
+25,2023-03-20,1475.0,PlayDoh Can
+25,2023-03-27,1640.0,PlayDoh Can
+25,2023-04-03,1281.0,PlayDoh Can
+25,2023-04-10,1689.0,PlayDoh Can
+25,2023-04-17,1573.0,PlayDoh Can
+25,2023-04-24,1723.0,PlayDoh Can
+25,2023-05-01,1547.0,PlayDoh Can
+25,2023-05-08,1413.0,PlayDoh Can
+25,2023-05-15,1678.0,PlayDoh Can
+25,2023-05-22,1587.0,PlayDoh Can
+25,2023-05-29,1645.0,PlayDoh Can
+25,2023-06-05,1531.0,PlayDoh Can
+25,2023-06-12,1934.0,PlayDoh Can
+25,2023-06-19,1918.0,PlayDoh Can
+25,2023-06-26,1590.0,PlayDoh Can
+25,2023-07-03,1729.0,PlayDoh Can
+25,2023-07-10,1521.0,PlayDoh Can
+25,2023-07-17,1462.0,PlayDoh Can
+25,2023-07-24,1568.0,PlayDoh Can
+25,2023-07-31,1293.0,PlayDoh Can
+25,2023-08-07,1609.0,PlayDoh Can
+25,2023-08-14,1340.0,PlayDoh Can
+25,2023-08-21,1244.0,PlayDoh Can
+25,2023-08-28,1352.0,PlayDoh Can
+25,2023-09-04,1320.0,PlayDoh Can
+25,2023-09-11,1205.0,PlayDoh Can
+25,2023-09-18,1377.0,PlayDoh Can
+26,2022-05-23,157.0,PlayDoh Playset
+26,2022-05-30,105.0,PlayDoh Playset
+26,2022-06-06,158.0,PlayDoh Playset
+26,2022-06-13,117.0,PlayDoh Playset
+26,2022-06-20,74.0,PlayDoh Playset
+26,2022-06-27,154.0,PlayDoh Playset
+26,2022-07-04,194.0,PlayDoh Playset
+26,2022-07-11,171.0,PlayDoh Playset
+26,2022-07-18,176.0,PlayDoh Playset
+26,2022-07-25,188.0,PlayDoh Playset
+26,2022-08-01,135.0,PlayDoh Playset
+26,2022-08-08,101.0,PlayDoh Playset
+26,2022-08-15,169.0,PlayDoh Playset
+26,2022-08-22,130.0,PlayDoh Playset
+26,2022-08-29,92.0,PlayDoh Playset
+26,2022-09-05,112.0,PlayDoh Playset
+26,2022-09-12,80.0,PlayDoh Playset
+26,2022-09-19,144.0,PlayDoh Playset
+26,2022-09-26,92.0,PlayDoh Playset
+26,2022-10-03,91.0,PlayDoh Playset
+26,2022-10-10,113.0,PlayDoh Playset
+26,2022-10-17,61.0,PlayDoh Playset
+26,2022-10-24,78.0,PlayDoh Playset
+26,2022-10-31,45.0,PlayDoh Playset
+26,2022-11-07,52.0,PlayDoh Playset
+26,2022-11-14,108.0,PlayDoh Playset
+26,2022-11-21,66.0,PlayDoh Playset
+26,2022-11-28,46.0,PlayDoh Playset
+26,2022-12-05,58.0,PlayDoh Playset
+26,2022-12-12,55.0,PlayDoh Playset
+26,2022-12-19,122.0,PlayDoh Playset
+26,2022-12-26,71.0,PlayDoh Playset
+26,2023-01-02,146.0,PlayDoh Playset
+26,2023-01-09,48.0,PlayDoh Playset
+26,2023-01-16,81.0,PlayDoh Playset
+26,2023-01-23,57.0,PlayDoh Playset
+26,2023-01-30,34.0,PlayDoh Playset
+26,2023-02-06,57.0,PlayDoh Playset
+26,2023-02-13,41.0,PlayDoh Playset
+26,2023-02-20,31.0,PlayDoh Playset
+26,2023-02-27,46.0,PlayDoh Playset
+26,2023-03-06,62.0,PlayDoh Playset
+26,2023-03-13,48.0,PlayDoh Playset
+26,2023-03-20,96.0,PlayDoh Playset
+26,2023-03-27,22.0,PlayDoh Playset
+26,2023-04-03,36.0,PlayDoh Playset
+26,2023-04-10,35.0,PlayDoh Playset
+26,2023-04-17,77.0,PlayDoh Playset
+26,2023-04-24,61.0,PlayDoh Playset
+26,2023-05-01,78.0,PlayDoh Playset
+26,2023-05-08,54.0,PlayDoh Playset
+26,2023-05-15,88.0,PlayDoh Playset
+26,2023-05-22,68.0,PlayDoh Playset
+26,2023-05-29,69.0,PlayDoh Playset
+26,2023-06-05,122.0,PlayDoh Playset
+26,2023-06-12,76.0,PlayDoh Playset
+26,2023-06-19,106.0,PlayDoh Playset
+26,2023-06-26,111.0,PlayDoh Playset
+26,2023-07-03,55.0,PlayDoh Playset
+26,2023-07-10,30.0,PlayDoh Playset
+26,2023-07-17,73.0,PlayDoh Playset
+26,2023-07-24,128.0,PlayDoh Playset
+26,2023-07-31,49.0,PlayDoh Playset
+26,2023-08-07,68.0,PlayDoh Playset
+26,2023-08-14,81.0,PlayDoh Playset
+26,2023-08-21,87.0,PlayDoh Playset
+26,2023-08-28,102.0,PlayDoh Playset
+26,2023-09-04,57.0,PlayDoh Playset
+26,2023-09-11,98.0,PlayDoh Playset
+26,2023-09-18,27.0,PlayDoh Playset
+27,2022-01-03,480.0,PlayDoh Toolkit
+27,2022-01-10,382.0,PlayDoh Toolkit
+27,2022-01-17,293.0,PlayDoh Toolkit
+27,2022-01-24,347.0,PlayDoh Toolkit
+27,2022-01-31,404.0,PlayDoh Toolkit
+27,2022-02-07,181.0,PlayDoh Toolkit
+27,2022-02-14,382.0,PlayDoh Toolkit
+27,2022-02-21,419.0,PlayDoh Toolkit
+27,2022-02-28,291.0,PlayDoh Toolkit
+27,2022-03-07,205.0,PlayDoh Toolkit
+27,2022-03-14,211.0,PlayDoh Toolkit
+27,2022-03-21,265.0,PlayDoh Toolkit
+27,2022-03-28,218.0,PlayDoh Toolkit
+27,2022-04-04,300.0,PlayDoh Toolkit
+27,2022-04-11,312.0,PlayDoh Toolkit
+27,2022-04-18,204.0,PlayDoh Toolkit
+27,2022-04-25,652.0,PlayDoh Toolkit
+27,2022-05-02,530.0,PlayDoh Toolkit
+27,2022-05-09,283.0,PlayDoh Toolkit
+27,2022-05-16,362.0,PlayDoh Toolkit
+27,2022-05-23,456.0,PlayDoh Toolkit
+27,2022-05-30,383.0,PlayDoh Toolkit
+27,2022-06-06,469.0,PlayDoh Toolkit
+27,2022-06-13,456.0,PlayDoh Toolkit
+27,2022-06-20,273.0,PlayDoh Toolkit
+27,2022-06-27,296.0,PlayDoh Toolkit
+27,2022-07-04,297.0,PlayDoh Toolkit
+27,2022-07-11,372.0,PlayDoh Toolkit
+27,2022-07-18,373.0,PlayDoh Toolkit
+27,2022-07-25,354.0,PlayDoh Toolkit
+27,2022-08-01,279.0,PlayDoh Toolkit
+27,2022-08-08,552.0,PlayDoh Toolkit
+27,2022-08-15,278.0,PlayDoh Toolkit
+27,2022-08-22,203.0,PlayDoh Toolkit
+27,2022-08-29,274.0,PlayDoh Toolkit
+27,2022-09-05,291.0,PlayDoh Toolkit
+27,2022-09-12,255.0,PlayDoh Toolkit
+27,2022-09-19,181.0,PlayDoh Toolkit
+27,2022-09-26,260.0,PlayDoh Toolkit
+27,2022-10-03,205.0,PlayDoh Toolkit
+27,2022-10-10,266.0,PlayDoh Toolkit
+27,2022-10-17,185.0,PlayDoh Toolkit
+27,2022-10-24,202.0,PlayDoh Toolkit
+27,2022-10-31,189.0,PlayDoh Toolkit
+27,2022-11-07,174.0,PlayDoh Toolkit
+27,2022-11-14,241.0,PlayDoh Toolkit
+27,2022-11-21,185.0,PlayDoh Toolkit
+27,2022-11-28,97.0,PlayDoh Toolkit
+27,2022-12-05,82.0,PlayDoh Toolkit
+27,2022-12-12,169.0,PlayDoh Toolkit
+27,2022-12-19,226.0,PlayDoh Toolkit
+27,2022-12-26,119.0,PlayDoh Toolkit
+27,2023-01-02,269.0,PlayDoh Toolkit
+27,2023-01-09,165.0,PlayDoh Toolkit
+27,2023-01-16,126.0,PlayDoh Toolkit
+27,2023-01-23,108.0,PlayDoh Toolkit
+27,2023-01-30,240.0,PlayDoh Toolkit
+27,2023-02-06,64.0,PlayDoh Toolkit
+27,2023-02-13,56.0,PlayDoh Toolkit
+27,2023-02-20,172.0,PlayDoh Toolkit
+27,2023-02-27,51.0,PlayDoh Toolkit
+27,2023-03-06,100.0,PlayDoh Toolkit
+27,2023-03-13,168.0,PlayDoh Toolkit
+27,2023-03-20,154.0,PlayDoh Toolkit
+27,2023-03-27,239.0,PlayDoh Toolkit
+27,2023-04-03,88.0,PlayDoh Toolkit
+27,2023-04-10,191.0,PlayDoh Toolkit
+27,2023-04-17,138.0,PlayDoh Toolkit
+27,2023-04-24,301.0,PlayDoh Toolkit
+27,2023-05-01,230.0,PlayDoh Toolkit
+27,2023-05-08,308.0,PlayDoh Toolkit
+27,2023-05-15,207.0,PlayDoh Toolkit
+27,2023-05-22,270.0,PlayDoh Toolkit
+27,2023-05-29,218.0,PlayDoh Toolkit
+27,2023-06-05,290.0,PlayDoh Toolkit
+27,2023-06-12,238.0,PlayDoh Toolkit
+27,2023-06-19,222.0,PlayDoh Toolkit
+27,2023-06-26,197.0,PlayDoh Toolkit
+27,2023-07-03,272.0,PlayDoh Toolkit
+27,2023-07-10,190.0,PlayDoh Toolkit
+27,2023-07-17,213.0,PlayDoh Toolkit
+27,2023-07-24,281.0,PlayDoh Toolkit
+27,2023-07-31,136.0,PlayDoh Toolkit
+27,2023-08-07,227.0,PlayDoh Toolkit
+27,2023-08-14,282.0,PlayDoh Toolkit
+27,2023-08-21,240.0,PlayDoh Toolkit
+27,2023-08-28,213.0,PlayDoh Toolkit
+27,2023-09-04,251.0,PlayDoh Toolkit
+27,2023-09-11,185.0,PlayDoh Toolkit
+27,2023-09-18,181.0,PlayDoh Toolkit
+28,2023-08-21,727.0,Playfoam
+28,2023-08-28,757.0,Playfoam
+28,2023-09-04,627.0,Playfoam
+28,2023-09-11,706.0,Playfoam
+28,2023-09-18,650.0,Playfoam
+29,2022-06-20,133.0,Plush Pony
+29,2022-06-27,190.0,Plush Pony
+29,2022-07-04,79.0,Plush Pony
+29,2022-07-11,167.0,Plush Pony
+29,2022-07-18,96.0,Plush Pony
+29,2022-07-25,86.0,Plush Pony
+29,2022-08-01,100.0,Plush Pony
+29,2022-08-08,72.0,Plush Pony
+29,2022-08-15,134.0,Plush Pony
+29,2022-08-22,105.0,Plush Pony
+29,2022-08-29,70.0,Plush Pony
+29,2022-09-05,47.0,Plush Pony
+29,2022-09-12,127.0,Plush Pony
+29,2022-09-19,127.0,Plush Pony
+29,2022-09-26,68.0,Plush Pony
+29,2022-10-03,73.0,Plush Pony
+29,2022-10-10,73.0,Plush Pony
+29,2022-10-17,105.0,Plush Pony
+29,2022-10-24,91.0,Plush Pony
+29,2022-10-31,63.0,Plush Pony
+29,2022-11-07,112.0,Plush Pony
+29,2022-11-14,87.0,Plush Pony
+29,2022-11-21,82.0,Plush Pony
+29,2022-11-28,91.0,Plush Pony
+29,2022-12-05,74.0,Plush Pony
+29,2022-12-12,65.0,Plush Pony
+29,2022-12-19,217.0,Plush Pony
+29,2022-12-26,79.0,Plush Pony
+29,2023-01-02,100.0,Plush Pony
+29,2023-01-09,73.0,Plush Pony
+29,2023-01-16,114.0,Plush Pony
+29,2023-01-23,26.0,Plush Pony
+29,2023-01-30,52.0,Plush Pony
+29,2023-02-06,38.0,Plush Pony
+29,2023-02-13,5.0,Plush Pony
+29,2023-02-20,12.0,Plush Pony
+29,2023-02-27,41.0,Plush Pony
+29,2023-03-06,30.0,Plush Pony
+29,2023-03-13,23.0,Plush Pony
+29,2023-03-20,13.0,Plush Pony
+29,2023-03-27,0.0,Plush Pony
+29,2023-04-03,41.0,Plush Pony
+29,2023-04-10,10.0,Plush Pony
+29,2023-04-17,47.0,Plush Pony
+29,2023-04-24,128.0,Plush Pony
+29,2023-05-01,104.0,Plush Pony
+29,2023-05-08,73.0,Plush Pony
+29,2023-05-15,109.0,Plush Pony
+29,2023-05-22,69.0,Plush Pony
+29,2023-05-29,32.0,Plush Pony
+29,2023-06-05,133.0,Plush Pony
+29,2023-06-12,123.0,Plush Pony
+29,2023-06-19,115.0,Plush Pony
+29,2023-06-26,60.0,Plush Pony
+29,2023-07-03,154.0,Plush Pony
+29,2023-07-10,54.0,Plush Pony
+29,2023-07-17,100.0,Plush Pony
+29,2023-07-24,94.0,Plush Pony
+29,2023-07-31,92.0,Plush Pony
+29,2023-08-07,74.0,Plush Pony
+29,2023-08-14,95.0,Plush Pony
+29,2023-08-21,53.0,Plush Pony
+29,2023-08-28,27.0,Plush Pony
+29,2023-09-04,60.0,Plush Pony
+29,2023-09-11,46.0,Plush Pony
+29,2023-09-18,29.0,Plush Pony
+30,2022-01-03,456.0,Rubik's Cube
+30,2022-01-10,423.0,Rubik's Cube
+30,2022-01-17,521.0,Rubik's Cube
+30,2022-01-24,405.0,Rubik's Cube
+30,2022-01-31,418.0,Rubik's Cube
+30,2022-02-07,418.0,Rubik's Cube
+30,2022-02-14,495.0,Rubik's Cube
+30,2022-02-21,614.0,Rubik's Cube
+30,2022-02-28,457.0,Rubik's Cube
+30,2022-03-07,390.0,Rubik's Cube
+30,2022-03-14,648.0,Rubik's Cube
+30,2022-03-21,429.0,Rubik's Cube
+30,2022-03-28,377.0,Rubik's Cube
+30,2022-04-04,612.0,Rubik's Cube
+30,2022-04-11,420.0,Rubik's Cube
+30,2022-04-18,376.0,Rubik's Cube
+30,2022-04-25,640.0,Rubik's Cube
+30,2022-05-02,349.0,Rubik's Cube
+30,2022-05-09,399.0,Rubik's Cube
+30,2022-05-16,359.0,Rubik's Cube
+30,2022-05-23,461.0,Rubik's Cube
+30,2022-05-30,488.0,Rubik's Cube
+30,2022-06-06,312.0,Rubik's Cube
+30,2022-06-13,333.0,Rubik's Cube
+30,2022-06-20,320.0,Rubik's Cube
+30,2022-06-27,451.0,Rubik's Cube
+30,2022-07-04,322.0,Rubik's Cube
+30,2022-07-11,398.0,Rubik's Cube
+30,2022-07-18,345.0,Rubik's Cube
+30,2022-07-25,297.0,Rubik's Cube
+30,2022-08-01,312.0,Rubik's Cube
+30,2022-08-08,401.0,Rubik's Cube
+30,2022-08-15,239.0,Rubik's Cube
+30,2022-08-22,266.0,Rubik's Cube
+30,2022-08-29,329.0,Rubik's Cube
+30,2022-09-05,271.0,Rubik's Cube
+30,2022-09-12,351.0,Rubik's Cube
+30,2022-09-19,216.0,Rubik's Cube
+30,2022-09-26,464.0,Rubik's Cube
+30,2022-10-03,372.0,Rubik's Cube
+30,2022-10-10,634.0,Rubik's Cube
+30,2022-10-17,552.0,Rubik's Cube
+30,2022-10-24,525.0,Rubik's Cube
+30,2022-10-31,670.0,Rubik's Cube
+30,2022-11-07,695.0,Rubik's Cube
+30,2022-11-14,665.0,Rubik's Cube
+30,2022-11-21,376.0,Rubik's Cube
+30,2022-11-28,795.0,Rubik's Cube
+30,2022-12-05,576.0,Rubik's Cube
+30,2022-12-12,848.0,Rubik's Cube
+30,2022-12-19,1266.0,Rubik's Cube
+30,2022-12-26,838.0,Rubik's Cube
+30,2023-01-02,825.0,Rubik's Cube
+30,2023-01-09,674.0,Rubik's Cube
+30,2023-01-16,544.0,Rubik's Cube
+30,2023-01-23,610.0,Rubik's Cube
+30,2023-01-30,795.0,Rubik's Cube
+30,2023-02-06,865.0,Rubik's Cube
+30,2023-02-13,803.0,Rubik's Cube
+30,2023-02-20,758.0,Rubik's Cube
+30,2023-02-27,780.0,Rubik's Cube
+30,2023-03-06,591.0,Rubik's Cube
+30,2023-03-13,639.0,Rubik's Cube
+30,2023-03-20,487.0,Rubik's Cube
+30,2023-03-27,643.0,Rubik's Cube
+30,2023-04-03,547.0,Rubik's Cube
+30,2023-04-10,497.0,Rubik's Cube
+30,2023-04-17,531.0,Rubik's Cube
+30,2023-04-24,534.0,Rubik's Cube
+30,2023-05-01,507.0,Rubik's Cube
+30,2023-05-08,662.0,Rubik's Cube
+30,2023-05-15,454.0,Rubik's Cube
+30,2023-05-22,477.0,Rubik's Cube
+30,2023-05-29,560.0,Rubik's Cube
+30,2023-06-05,510.0,Rubik's Cube
+30,2023-06-12,519.0,Rubik's Cube
+30,2023-06-19,448.0,Rubik's Cube
+30,2023-06-26,340.0,Rubik's Cube
+30,2023-07-03,477.0,Rubik's Cube
+30,2023-07-10,585.0,Rubik's Cube
+30,2023-07-17,542.0,Rubik's Cube
+30,2023-07-24,417.0,Rubik's Cube
+30,2023-07-31,440.0,Rubik's Cube
+30,2023-08-07,357.0,Rubik's Cube
+30,2023-08-14,469.0,Rubik's Cube
+30,2023-08-21,420.0,Rubik's Cube
+30,2023-08-28,390.0,Rubik's Cube
+30,2023-09-04,265.0,Rubik's Cube
+30,2023-09-11,388.0,Rubik's Cube
+30,2023-09-18,350.0,Rubik's Cube
+31,2022-01-03,234.0,Splash Balls
+31,2022-01-10,303.0,Splash Balls
+31,2022-01-17,326.0,Splash Balls
+31,2022-01-24,303.0,Splash Balls
+31,2022-01-31,419.0,Splash Balls
+31,2022-02-07,449.0,Splash Balls
+31,2022-02-14,354.0,Splash Balls
+31,2022-02-21,371.0,Splash Balls
+31,2022-02-28,376.0,Splash Balls
+31,2022-03-07,480.0,Splash Balls
+31,2022-03-14,639.0,Splash Balls
+31,2022-03-21,484.0,Splash Balls
+31,2022-03-28,610.0,Splash Balls
+31,2022-04-04,680.0,Splash Balls
+31,2022-04-11,938.0,Splash Balls
+31,2022-04-18,696.0,Splash Balls
+31,2022-04-25,930.0,Splash Balls
+31,2022-05-02,889.0,Splash Balls
+31,2022-05-09,923.0,Splash Balls
+31,2022-05-16,674.0,Splash Balls
+31,2022-05-23,902.0,Splash Balls
+31,2022-05-30,1503.0,Splash Balls
+31,2022-06-06,1067.0,Splash Balls
+31,2022-06-13,1475.0,Splash Balls
+31,2022-06-20,1578.0,Splash Balls
+31,2022-06-27,1590.0,Splash Balls
+31,2022-07-04,1556.0,Splash Balls
+31,2022-07-11,1604.0,Splash Balls
+31,2022-07-18,1644.0,Splash Balls
+31,2022-07-25,1289.0,Splash Balls
+31,2022-08-01,1290.0,Splash Balls
+31,2022-08-08,1132.0,Splash Balls
+31,2022-08-15,730.0,Splash Balls
+31,2022-08-22,771.0,Splash Balls
+31,2022-08-29,549.0,Splash Balls
+31,2022-09-05,408.0,Splash Balls
+31,2022-09-12,405.0,Splash Balls
+31,2022-09-19,362.0,Splash Balls
+31,2022-09-26,718.0,Splash Balls
+31,2022-10-03,615.0,Splash Balls
+31,2022-10-10,423.0,Splash Balls
+31,2022-10-17,348.0,Splash Balls
+31,2022-10-24,458.0,Splash Balls
+31,2022-10-31,433.0,Splash Balls
+31,2022-11-07,324.0,Splash Balls
+31,2022-11-14,395.0,Splash Balls
+31,2022-11-21,451.0,Splash Balls
+31,2022-11-28,452.0,Splash Balls
+31,2022-12-05,334.0,Splash Balls
+31,2022-12-12,326.0,Splash Balls
+31,2022-12-19,393.0,Splash Balls
+31,2022-12-26,306.0,Splash Balls
+31,2023-01-02,327.0,Splash Balls
+31,2023-01-09,257.0,Splash Balls
+31,2023-01-16,214.0,Splash Balls
+31,2023-01-23,335.0,Splash Balls
+31,2023-01-30,305.0,Splash Balls
+31,2023-02-06,331.0,Splash Balls
+31,2023-02-13,306.0,Splash Balls
+31,2023-02-20,265.0,Splash Balls
+31,2023-02-27,269.0,Splash Balls
+31,2023-03-06,379.0,Splash Balls
+31,2023-03-13,448.0,Splash Balls
+31,2023-03-20,604.0,Splash Balls
+31,2023-03-27,1048.0,Splash Balls
+31,2023-04-03,763.0,Splash Balls
+31,2023-04-10,505.0,Splash Balls
+31,2023-04-17,503.0,Splash Balls
+31,2023-04-24,844.0,Splash Balls
+31,2023-05-01,570.0,Splash Balls
+31,2023-05-08,847.0,Splash Balls
+31,2023-05-15,723.0,Splash Balls
+31,2023-05-22,694.0,Splash Balls
+31,2023-05-29,733.0,Splash Balls
+31,2023-06-05,664.0,Splash Balls
+31,2023-06-12,777.0,Splash Balls
+31,2023-06-19,1310.0,Splash Balls
+31,2023-06-26,1293.0,Splash Balls
+31,2023-07-03,960.0,Splash Balls
+31,2023-07-10,971.0,Splash Balls
+31,2023-07-17,744.0,Splash Balls
+31,2023-07-24,931.0,Splash Balls
+31,2023-07-31,837.0,Splash Balls
+31,2023-08-07,491.0,Splash Balls
+31,2023-08-14,433.0,Splash Balls
+31,2023-08-21,540.0,Splash Balls
+31,2023-08-28,460.0,Splash Balls
+31,2023-09-04,405.0,Splash Balls
+31,2023-09-11,413.0,Splash Balls
+31,2023-09-18,259.0,Splash Balls
+32,2022-03-21,172.0,Supersoaker Water Gun
+32,2022-03-28,139.0,Supersoaker Water Gun
+32,2022-04-04,151.0,Supersoaker Water Gun
+32,2022-04-11,300.0,Supersoaker Water Gun
+32,2022-04-18,141.0,Supersoaker Water Gun
+32,2022-04-25,136.0,Supersoaker Water Gun
+32,2022-05-02,157.0,Supersoaker Water Gun
+32,2022-05-09,83.0,Supersoaker Water Gun
+32,2022-05-16,98.0,Supersoaker Water Gun
+32,2022-05-23,119.0,Supersoaker Water Gun
+32,2022-05-30,87.0,Supersoaker Water Gun
+32,2022-06-06,162.0,Supersoaker Water Gun
+32,2022-06-13,56.0,Supersoaker Water Gun
+32,2022-06-20,261.0,Supersoaker Water Gun
+32,2022-06-27,151.0,Supersoaker Water Gun
+32,2022-07-04,147.0,Supersoaker Water Gun
+32,2022-07-11,55.0,Supersoaker Water Gun
+32,2022-07-18,119.0,Supersoaker Water Gun
+32,2022-07-25,127.0,Supersoaker Water Gun
+32,2022-08-01,112.0,Supersoaker Water Gun
+32,2022-08-08,111.0,Supersoaker Water Gun
+32,2022-08-15,111.0,Supersoaker Water Gun
+32,2022-08-22,109.0,Supersoaker Water Gun
+32,2022-08-29,55.0,Supersoaker Water Gun
+32,2022-09-05,112.0,Supersoaker Water Gun
+32,2022-09-12,73.0,Supersoaker Water Gun
+32,2022-09-19,124.0,Supersoaker Water Gun
+32,2022-09-26,70.0,Supersoaker Water Gun
+32,2022-10-03,50.0,Supersoaker Water Gun
+32,2022-10-10,79.0,Supersoaker Water Gun
+32,2022-10-17,47.0,Supersoaker Water Gun
+32,2022-10-24,26.0,Supersoaker Water Gun
+32,2022-10-31,84.0,Supersoaker Water Gun
+32,2022-11-07,7.0,Supersoaker Water Gun
+32,2022-11-14,85.0,Supersoaker Water Gun
+32,2022-11-21,38.0,Supersoaker Water Gun
+32,2022-11-28,48.0,Supersoaker Water Gun
+32,2022-12-05,49.0,Supersoaker Water Gun
+32,2022-12-12,28.0,Supersoaker Water Gun
+32,2022-12-19,46.0,Supersoaker Water Gun
+32,2022-12-26,71.0,Supersoaker Water Gun
+32,2023-01-02,27.0,Supersoaker Water Gun
+32,2023-01-09,21.0,Supersoaker Water Gun
+32,2023-01-16,44.0,Supersoaker Water Gun
+32,2023-01-23,87.0,Supersoaker Water Gun
+32,2023-01-30,55.0,Supersoaker Water Gun
+32,2023-02-06,43.0,Supersoaker Water Gun
+32,2023-02-13,65.0,Supersoaker Water Gun
+32,2023-02-20,26.0,Supersoaker Water Gun
+32,2023-02-27,20.0,Supersoaker Water Gun
+32,2023-03-06,53.0,Supersoaker Water Gun
+32,2023-03-13,36.0,Supersoaker Water Gun
+32,2023-03-20,15.0,Supersoaker Water Gun
+32,2023-03-27,144.0,Supersoaker Water Gun
+32,2023-04-03,53.0,Supersoaker Water Gun
+32,2023-04-10,61.0,Supersoaker Water Gun
+32,2023-04-17,45.0,Supersoaker Water Gun
+32,2023-04-24,132.0,Supersoaker Water Gun
+32,2023-05-01,122.0,Supersoaker Water Gun
+32,2023-05-08,61.0,Supersoaker Water Gun
+32,2023-05-15,95.0,Supersoaker Water Gun
+32,2023-05-22,117.0,Supersoaker Water Gun
+32,2023-05-29,57.0,Supersoaker Water Gun
+32,2023-06-05,107.0,Supersoaker Water Gun
+32,2023-06-12,30.0,Supersoaker Water Gun
+32,2023-06-19,146.0,Supersoaker Water Gun
+32,2023-06-26,83.0,Supersoaker Water Gun
+32,2023-07-03,64.0,Supersoaker Water Gun
+32,2023-07-10,85.0,Supersoaker Water Gun
+32,2023-07-17,109.0,Supersoaker Water Gun
+32,2023-07-24,78.0,Supersoaker Water Gun
+32,2023-07-31,99.0,Supersoaker Water Gun
+32,2023-08-07,21.0,Supersoaker Water Gun
+32,2023-08-14,64.0,Supersoaker Water Gun
+32,2023-08-21,36.0,Supersoaker Water Gun
+32,2023-08-28,98.0,Supersoaker Water Gun
+32,2023-09-04,33.0,Supersoaker Water Gun
+32,2023-09-11,55.0,Supersoaker Water Gun
+32,2023-09-18,60.0,Supersoaker Water Gun
+33,2022-01-03,72.0,Teddy Bear
+33,2022-01-10,116.0,Teddy Bear
+33,2022-01-17,61.0,Teddy Bear
+33,2022-01-24,67.0,Teddy Bear
+33,2022-01-31,73.0,Teddy Bear
+33,2022-02-07,162.0,Teddy Bear
+33,2022-02-14,161.0,Teddy Bear
+33,2022-02-21,44.0,Teddy Bear
+33,2022-02-28,81.0,Teddy Bear
+33,2022-03-07,62.0,Teddy Bear
+33,2022-03-14,73.0,Teddy Bear
+33,2022-03-21,12.0,Teddy Bear
+33,2022-03-28,49.0,Teddy Bear
+33,2022-04-04,12.0,Teddy Bear
+33,2022-04-11,83.0,Teddy Bear
+33,2022-04-18,70.0,Teddy Bear
+33,2022-04-25,74.0,Teddy Bear
+33,2022-05-02,49.0,Teddy Bear
+33,2022-05-09,114.0,Teddy Bear
+33,2022-05-16,86.0,Teddy Bear
+33,2022-05-23,92.0,Teddy Bear
+33,2022-05-30,31.0,Teddy Bear
+33,2022-06-06,116.0,Teddy Bear
+33,2022-06-13,74.0,Teddy Bear
+33,2022-06-20,23.0,Teddy Bear
+33,2022-06-27,55.0,Teddy Bear
+33,2022-07-04,73.0,Teddy Bear
+33,2022-07-11,49.0,Teddy Bear
+33,2022-07-18,7.0,Teddy Bear
+33,2022-07-25,11.0,Teddy Bear
+33,2022-08-01,7.0,Teddy Bear
+33,2022-08-08,24.0,Teddy Bear
+33,2022-08-15,0.0,Teddy Bear
+33,2022-08-22,5.0,Teddy Bear
+33,2022-08-29,47.0,Teddy Bear
+33,2022-09-05,59.0,Teddy Bear
+33,2022-09-12,53.0,Teddy Bear
+33,2022-09-19,117.0,Teddy Bear
+33,2022-09-26,45.0,Teddy Bear
+33,2022-10-03,116.0,Teddy Bear
+33,2022-10-10,42.0,Teddy Bear
+33,2022-10-17,75.0,Teddy Bear
+33,2022-10-24,43.0,Teddy Bear
+33,2022-10-31,55.0,Teddy Bear
+33,2022-11-07,100.0,Teddy Bear
+33,2022-11-14,18.0,Teddy Bear
+33,2022-11-21,77.0,Teddy Bear
+33,2022-11-28,85.0,Teddy Bear
+33,2022-12-05,99.0,Teddy Bear
+33,2022-12-12,89.0,Teddy Bear
+33,2022-12-19,98.0,Teddy Bear
+33,2022-12-26,70.0,Teddy Bear
+33,2023-01-02,49.0,Teddy Bear
+33,2023-01-09,45.0,Teddy Bear
+33,2023-01-16,89.0,Teddy Bear
+33,2023-01-23,31.0,Teddy Bear
+33,2023-01-30,94.0,Teddy Bear
+33,2023-02-06,97.0,Teddy Bear
+33,2023-02-13,182.0,Teddy Bear
+33,2023-02-20,62.0,Teddy Bear
+33,2023-02-27,140.0,Teddy Bear
+33,2023-03-06,81.0,Teddy Bear
+33,2023-03-13,71.0,Teddy Bear
+33,2023-03-20,79.0,Teddy Bear
+33,2023-03-27,70.0,Teddy Bear
+33,2023-04-03,74.0,Teddy Bear
+33,2023-04-10,48.0,Teddy Bear
+33,2023-04-17,119.0,Teddy Bear
+33,2023-04-24,33.0,Teddy Bear
+33,2023-05-01,88.0,Teddy Bear
+33,2023-05-08,103.0,Teddy Bear
+33,2023-05-15,101.0,Teddy Bear
+33,2023-05-22,79.0,Teddy Bear
+33,2023-05-29,148.0,Teddy Bear
+33,2023-06-05,87.0,Teddy Bear
+33,2023-06-12,48.0,Teddy Bear
+33,2023-06-19,57.0,Teddy Bear
+33,2023-06-26,35.0,Teddy Bear
+33,2023-07-03,93.0,Teddy Bear
+33,2023-07-10,59.0,Teddy Bear
+33,2023-07-17,111.0,Teddy Bear
+33,2023-07-24,40.0,Teddy Bear
+33,2023-07-31,66.0,Teddy Bear
+33,2023-08-07,75.0,Teddy Bear
+33,2023-08-14,104.0,Teddy Bear
+33,2023-08-21,62.0,Teddy Bear
+33,2023-08-28,65.0,Teddy Bear
+33,2023-09-04,53.0,Teddy Bear
+33,2023-09-11,60.0,Teddy Bear
+33,2023-09-18,79.0,Teddy Bear
+34,2022-01-03,278.0,Toy Robot
+34,2022-01-10,111.0,Toy Robot
+34,2022-01-17,233.0,Toy Robot
+34,2022-01-24,122.0,Toy Robot
+34,2022-01-31,175.0,Toy Robot
+34,2022-02-07,210.0,Toy Robot
+34,2022-02-14,163.0,Toy Robot
+34,2022-02-21,163.0,Toy Robot
+34,2022-02-28,199.0,Toy Robot
+34,2022-03-07,156.0,Toy Robot
+34,2022-03-14,138.0,Toy Robot
+34,2022-03-21,71.0,Toy Robot
+34,2022-03-28,153.0,Toy Robot
+34,2022-04-04,208.0,Toy Robot
+34,2022-04-11,199.0,Toy Robot
+34,2022-04-18,90.0,Toy Robot
+34,2022-04-25,248.0,Toy Robot
+34,2022-05-02,81.0,Toy Robot
+34,2022-05-09,146.0,Toy Robot
+34,2022-05-16,111.0,Toy Robot
+34,2022-05-23,124.0,Toy Robot
+34,2022-05-30,111.0,Toy Robot
+34,2022-06-06,150.0,Toy Robot
+34,2022-06-13,138.0,Toy Robot
+34,2022-06-20,176.0,Toy Robot
+34,2022-06-27,156.0,Toy Robot
+34,2022-07-04,161.0,Toy Robot
+34,2022-07-11,111.0,Toy Robot
+34,2022-07-18,108.0,Toy Robot
+34,2022-07-25,66.0,Toy Robot
+34,2022-08-01,43.0,Toy Robot
+34,2022-08-08,91.0,Toy Robot
+34,2022-08-15,78.0,Toy Robot
+34,2022-08-22,110.0,Toy Robot
+34,2022-08-29,101.0,Toy Robot
+34,2022-09-05,51.0,Toy Robot
+34,2022-09-12,66.0,Toy Robot
+34,2022-09-19,38.0,Toy Robot
+34,2022-09-26,161.0,Toy Robot
+34,2022-10-03,74.0,Toy Robot
+34,2022-10-10,199.0,Toy Robot
+34,2022-10-17,65.0,Toy Robot
+34,2022-10-24,147.0,Toy Robot
+34,2022-10-31,135.0,Toy Robot
+34,2022-11-07,67.0,Toy Robot
+34,2022-11-14,125.0,Toy Robot
+34,2022-11-21,81.0,Toy Robot
+34,2022-11-28,102.0,Toy Robot
+34,2022-12-05,125.0,Toy Robot
+34,2022-12-12,101.0,Toy Robot
+34,2022-12-19,186.0,Toy Robot
+34,2022-12-26,135.0,Toy Robot
+34,2023-01-02,210.0,Toy Robot
+34,2023-01-09,87.0,Toy Robot
+34,2023-01-16,71.0,Toy Robot
+34,2023-01-23,102.0,Toy Robot
+34,2023-01-30,91.0,Toy Robot
+34,2023-02-06,116.0,Toy Robot
+34,2023-02-13,136.0,Toy Robot
+34,2023-02-20,216.0,Toy Robot
+34,2023-02-27,98.0,Toy Robot
+34,2023-03-06,166.0,Toy Robot
+34,2023-03-13,100.0,Toy Robot
+34,2023-03-20,92.0,Toy Robot
+34,2023-03-27,176.0,Toy Robot
+34,2023-04-03,164.0,Toy Robot
+34,2023-04-10,105.0,Toy Robot
+34,2023-04-17,102.0,Toy Robot
+34,2023-04-24,96.0,Toy Robot
+34,2023-05-01,129.0,Toy Robot
+34,2023-05-08,119.0,Toy Robot
+34,2023-05-15,134.0,Toy Robot
+34,2023-05-22,88.0,Toy Robot
+34,2023-05-29,109.0,Toy Robot
+34,2023-06-05,110.0,Toy Robot
+34,2023-06-12,159.0,Toy Robot
+34,2023-06-19,135.0,Toy Robot
+34,2023-06-26,175.0,Toy Robot
+34,2023-07-03,72.0,Toy Robot
+34,2023-07-10,62.0,Toy Robot
+34,2023-07-17,211.0,Toy Robot
+34,2023-07-24,177.0,Toy Robot
+34,2023-07-31,43.0,Toy Robot
+34,2023-08-07,133.0,Toy Robot
+34,2023-08-14,188.0,Toy Robot
+34,2023-08-21,104.0,Toy Robot
+34,2023-08-28,138.0,Toy Robot
+34,2023-09-04,159.0,Toy Robot
+34,2023-09-11,23.0,Toy Robot
+34,2023-09-18,107.0,Toy Robot
+35,2022-01-03,14.0,Uno Card Game
+35,2022-01-10,0.0,Uno Card Game
+35,2022-01-17,0.0,Uno Card Game
+35,2022-01-24,0.0,Uno Card Game
+35,2022-01-31,3.0,Uno Card Game
+35,2022-02-07,0.0,Uno Card Game
+35,2022-02-14,0.0,Uno Card Game
+35,2022-02-21,0.0,Uno Card Game
+35,2022-02-28,0.0,Uno Card Game
+35,2022-03-07,3.0,Uno Card Game
+35,2022-03-14,0.0,Uno Card Game
+35,2022-03-21,0.0,Uno Card Game
+35,2022-03-28,32.0,Uno Card Game
+35,2022-04-04,27.0,Uno Card Game
+35,2022-04-11,12.0,Uno Card Game
+35,2022-04-18,27.0,Uno Card Game
+35,2022-04-25,14.0,Uno Card Game
+35,2022-05-02,19.0,Uno Card Game
+35,2022-05-09,18.0,Uno Card Game
+35,2022-05-16,18.0,Uno Card Game
+35,2022-05-23,18.0,Uno Card Game
+35,2022-05-30,45.0,Uno Card Game
+35,2022-06-06,23.0,Uno Card Game
+35,2022-06-13,5.0,Uno Card Game
+35,2022-06-20,37.0,Uno Card Game
+35,2022-06-27,43.0,Uno Card Game
+35,2022-07-04,47.0,Uno Card Game
+35,2022-07-11,41.0,Uno Card Game
+35,2022-07-18,32.0,Uno Card Game
+35,2022-07-25,32.0,Uno Card Game
+35,2022-08-01,42.0,Uno Card Game
+35,2022-08-08,41.0,Uno Card Game
+35,2022-08-15,21.0,Uno Card Game
+35,2022-08-22,24.0,Uno Card Game
+35,2022-08-29,14.0,Uno Card Game
+35,2022-09-05,4.0,Uno Card Game
+35,2022-09-12,49.0,Uno Card Game
+35,2022-09-19,2.0,Uno Card Game
+35,2022-09-26,14.0,Uno Card Game
+35,2022-10-03,6.0,Uno Card Game
+35,2022-10-10,19.0,Uno Card Game
+35,2022-10-17,24.0,Uno Card Game
+35,2022-10-24,0.0,Uno Card Game
+35,2022-10-31,5.0,Uno Card Game
+35,2022-11-07,27.0,Uno Card Game
+35,2022-11-14,50.0,Uno Card Game
+35,2022-11-21,10.0,Uno Card Game
+35,2022-11-28,11.0,Uno Card Game
+35,2022-12-05,38.0,Uno Card Game
+35,2022-12-12,26.0,Uno Card Game
+35,2022-12-19,148.0,Uno Card Game
+35,2022-12-26,95.0,Uno Card Game
+35,2023-01-02,59.0,Uno Card Game
+35,2023-01-09,58.0,Uno Card Game
+35,2023-01-16,46.0,Uno Card Game
+35,2023-01-23,17.0,Uno Card Game
+35,2023-01-30,30.0,Uno Card Game
+35,2023-02-06,63.0,Uno Card Game
+35,2023-02-13,32.0,Uno Card Game
+35,2023-02-20,51.0,Uno Card Game
+35,2023-02-27,10.0,Uno Card Game
+35,2023-03-06,30.0,Uno Card Game
+35,2023-03-13,41.0,Uno Card Game
+35,2023-03-20,40.0,Uno Card Game
+35,2023-03-27,51.0,Uno Card Game
+35,2023-04-03,37.0,Uno Card Game
+35,2023-04-10,42.0,Uno Card Game
+35,2023-04-17,25.0,Uno Card Game
+35,2023-04-24,51.0,Uno Card Game
+35,2023-05-01,36.0,Uno Card Game
+35,2023-05-08,4.0,Uno Card Game
+35,2023-05-15,74.0,Uno Card Game
+35,2023-05-22,8.0,Uno Card Game
+35,2023-05-29,25.0,Uno Card Game
+35,2023-06-05,18.0,Uno Card Game
+35,2023-06-12,48.0,Uno Card Game
+35,2023-06-19,39.0,Uno Card Game
+35,2023-06-26,64.0,Uno Card Game
+35,2023-07-03,52.0,Uno Card Game
+35,2023-07-10,60.0,Uno Card Game
+35,2023-07-17,96.0,Uno Card Game
+35,2023-07-24,23.0,Uno Card Game
+35,2023-07-31,17.0,Uno Card Game
+35,2023-08-07,32.0,Uno Card Game
+35,2023-08-14,15.0,Uno Card Game
+35,2023-08-21,59.0,Uno Card Game
+35,2023-08-28,58.0,Uno Card Game
+35,2023-09-04,21.0,Uno Card Game
+35,2023-09-11,0.0,Uno Card Game
+35,2023-09-18,3.0,Uno Card Game

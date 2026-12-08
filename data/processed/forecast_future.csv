@@ -1,0 +1,281 @@
+product_id,forecast_date,predicted_quantity,model_name,selected,product_name
+1,2023-09-25,412.5,moving_average_4w,True,Action Figure
+1,2023-10-02,403.88,moving_average_4w,True,Action Figure
+1,2023-10-09,427.84,moving_average_4w,True,Action Figure
+1,2023-10-16,442.05,moving_average_4w,True,Action Figure
+2,2023-09-25,416.25,moving_average_4w,True,Animal Figures
+2,2023-10-02,415.31,moving_average_4w,True,Animal Figures
+2,2023-10-09,395.39,moving_average_4w,True,Animal Figures
+2,2023-10-16,418.99,moving_average_4w,True,Animal Figures
+3,2023-09-25,1041.0,moving_average_4w,True,Barrel O' Slime
+3,2023-10-02,1120.75,moving_average_4w,True,Barrel O' Slime
+3,2023-10-09,1174.19,moving_average_4w,True,Barrel O' Slime
+3,2023-10-16,1128.48,moving_average_4w,True,Barrel O' Slime
+4,2023-09-25,41.75,moving_average_4w,True,Chutes & Ladders
+4,2023-10-02,38.94,moving_average_4w,True,Chutes & Ladders
+4,2023-10-09,39.42,moving_average_4w,True,Chutes & Ladders
+4,2023-10-16,38.03,moving_average_4w,True,Chutes & Ladders
+5,2023-09-25,39.0,moving_average_4w,True,Classic Dominoes
+5,2023-10-02,40.0,moving_average_4w,True,Classic Dominoes
+5,2023-10-09,44.5,moving_average_4w,True,Classic Dominoes
+5,2023-10-16,45.62,moving_average_4w,True,Classic Dominoes
+6,2023-09-25,621.5,moving_average_4w,True,Colorbuds
+6,2023-10-02,608.38,moving_average_4w,True,Colorbuds
+6,2023-10-09,618.72,moving_average_4w,True,Colorbuds
+6,2023-10-16,592.65,moving_average_4w,True,Colorbuds
+7,2023-09-25,243.0,moving_average_4w,True,Dart Gun
+7,2023-10-02,227.25,moving_average_4w,True,Dart Gun
+7,2023-10-09,223.31,moving_average_4w,True,Dart Gun
+7,2023-10-16,212.39,moving_average_4w,True,Dart Gun
+8,2023-09-25,719.75,moving_average_4w,True,Deck Of Cards
+8,2023-10-02,689.19,moving_average_4w,True,Deck Of Cards
+8,2023-10-09,709.98,moving_average_4w,True,Deck Of Cards
+8,2023-10-16,708.98,moving_average_4w,True,Deck Of Cards
+9,2023-09-25,537.5,moving_average_4w,True,Dino Egg
+9,2023-10-02,518.62,moving_average_4w,True,Dino Egg
+9,2023-10-09,521.03,moving_average_4w,True,Dino Egg
+9,2023-10-16,534.79,moving_average_4w,True,Dino Egg
+10,2023-09-25,315.25,moving_average_4w,True,Dinosaur Figures
+10,2023-10-02,329.81,moving_average_4w,True,Dinosaur Figures
+10,2023-10-09,330.77,moving_average_4w,True,Dinosaur Figures
+10,2023-10-16,326.71,moving_average_4w,True,Dinosaur Figures
+11,2023-09-25,160.25,moving_average_4w,True,Etch A Sketch
+11,2023-10-02,154.81,moving_average_4w,True,Etch A Sketch
+11,2023-10-09,140.77,moving_average_4w,True,Etch A Sketch
+11,2023-10-16,142.21,moving_average_4w,True,Etch A Sketch
+12,2023-09-25,160.5,moving_average_4w,True,Foam Disk Launcher
+12,2023-10-02,157.12,moving_average_4w,True,Foam Disk Launcher
+12,2023-10-09,176.41,moving_average_4w,True,Foam Disk Launcher
+12,2023-10-16,178.51,moving_average_4w,True,Foam Disk Launcher
+13,2023-09-25,233.25,moving_average_4w,True,Gamer Headphones
+13,2023-10-02,221.81,moving_average_4w,True,Gamer Headphones
+13,2023-10-09,220.52,moving_average_4w,True,Gamer Headphones
+13,2023-10-16,219.89,moving_average_4w,True,Gamer Headphones
+14,2023-09-25,253.75,moving_average_4w,True,Glass Marbles
+14,2023-10-02,245.19,moving_average_4w,True,Glass Marbles
+14,2023-10-09,250.98,moving_average_4w,True,Glass Marbles
+14,2023-10-16,268.73,moving_average_4w,True,Glass Marbles
+15,2023-09-25,306.5,moving_average_4w,True,Hot Wheels 5-Pack
+15,2023-10-02,322.88,moving_average_4w,True,Hot Wheels 5-Pack
+15,2023-10-09,324.09,moving_average_4w,True,Hot Wheels 5-Pack
+15,2023-10-16,322.87,moving_average_4w,True,Hot Wheels 5-Pack
+16,2023-09-25,23.5,moving_average_4w,True,Jenga
+16,2023-10-02,21.88,moving_average_4w,True,Jenga
+16,2023-10-09,21.59,moving_average_4w,True,Jenga
+16,2023-10-16,18.99,moving_average_4w,True,Jenga
+17,2023-09-25,208.25,moving_average_4w,True,Kids Makeup Kit
+17,2023-10-02,189.81,moving_average_4w,True,Kids Makeup Kit
+17,2023-10-09,208.02,moving_average_4w,True,Kids Makeup Kit
+17,2023-10-16,208.77,moving_average_4w,True,Kids Makeup Kit
+18,2023-09-25,537.0,moving_average_4w,True,Lego Bricks
+18,2023-10-02,523.0,moving_average_4w,True,Lego Bricks
+18,2023-10-09,515.0,moving_average_4w,True,Lego Bricks
+18,2023-10-16,520.0,moving_average_4w,True,Lego Bricks
+19,2023-09-25,973.25,moving_average_4w,True,Magic Sand
+19,2023-10-02,970.56,moving_average_4w,True,Magic Sand
+19,2023-10-09,1032.45,moving_average_4w,True,Magic Sand
+19,2023-10-16,1022.07,moving_average_4w,True,Magic Sand
+20,2023-09-25,17.25,moving_average_4w,True,Mini Basketball Hoop
+20,2023-10-02,20.31,moving_average_4w,True,Mini Basketball Hoop
+20,2023-10-09,17.89,moving_average_4w,True,Mini Basketball Hoop
+20,2023-10-16,17.11,moving_average_4w,True,Mini Basketball Hoop
+21,2023-09-25,455.0,moving_average_4w,True,Mini Ping Pong Set
+21,2023-10-02,480.75,moving_average_4w,True,Mini Ping Pong Set
+21,2023-10-09,508.94,moving_average_4w,True,Mini Ping Pong Set
+21,2023-10-16,462.67,moving_average_4w,True,Mini Ping Pong Set
+22,2023-09-25,39.75,moving_average_4w,True,Monopoly
+22,2023-10-02,43.19,moving_average_4w,True,Monopoly
+22,2023-10-09,41.98,moving_average_4w,True,Monopoly
+22,2023-10-16,39.48,moving_average_4w,True,Monopoly
+23,2023-09-25,83.5,moving_average_4w,True,Mr. Potatohead
+23,2023-10-02,81.38,moving_average_4w,True,Mr. Potatohead
+23,2023-10-09,78.47,moving_average_4w,True,Mr. Potatohead
+23,2023-10-16,86.34,moving_average_4w,True,Mr. Potatohead
+24,2023-09-25,443.5,moving_average_4w,True,Nerf Gun
+24,2023-10-02,453.88,moving_average_4w,True,Nerf Gun
+24,2023-10-09,471.84,moving_average_4w,True,Nerf Gun
+24,2023-10-16,481.3,moving_average_4w,True,Nerf Gun
+25,2023-09-25,1313.5,moving_average_4w,True,PlayDoh Can
+25,2023-10-02,1303.88,moving_average_4w,True,PlayDoh Can
+25,2023-10-09,1299.84,moving_average_4w,True,PlayDoh Can
+25,2023-10-16,1323.55,moving_average_4w,True,PlayDoh Can
+26,2023-09-25,71.0,moving_average_4w,True,PlayDoh Playset
+26,2023-10-02,63.25,moving_average_4w,True,PlayDoh Playset
+26,2023-10-09,64.81,moving_average_4w,True,PlayDoh Playset
+26,2023-10-16,56.52,moving_average_4w,True,PlayDoh Playset
+27,2023-09-25,207.5,moving_average_4w,True,PlayDoh Toolkit
+27,2023-10-02,206.12,moving_average_4w,True,PlayDoh Toolkit
+27,2023-10-09,194.91,moving_average_4w,True,PlayDoh Toolkit
+27,2023-10-16,197.38,moving_average_4w,True,PlayDoh Toolkit
+28,2023-09-25,685.0,moving_average_4w,True,Playfoam
+28,2023-10-02,667.0,moving_average_4w,True,Playfoam
+28,2023-10-09,677.0,moving_average_4w,True,Playfoam
+28,2023-10-16,669.75,moving_average_4w,True,Playfoam
+29,2023-09-25,40.5,moving_average_4w,True,Plush Pony
+29,2023-10-02,43.88,moving_average_4w,True,Plush Pony
+29,2023-10-09,39.84,moving_average_4w,True,Plush Pony
+29,2023-10-16,38.3,moving_average_4w,True,Plush Pony
+30,2023-09-25,348.25,moving_average_4w,True,Rubik's Cube
+30,2023-10-02,337.81,moving_average_4w,True,Rubik's Cube
+30,2023-10-09,356.02,moving_average_4w,True,Rubik's Cube
+30,2023-10-16,348.02,moving_average_4w,True,Rubik's Cube
+31,2023-09-25,384.25,moving_average_4w,True,Splash Balls
+31,2023-10-02,365.31,moving_average_4w,True,Splash Balls
+31,2023-10-09,355.39,moving_average_4w,True,Splash Balls
+31,2023-10-16,340.99,moving_average_4w,True,Splash Balls
+32,2023-09-25,61.5,moving_average_4w,True,Supersoaker Water Gun
+32,2023-10-02,52.38,moving_average_4w,True,Supersoaker Water Gun
+32,2023-10-09,57.22,moving_average_4w,True,Supersoaker Water Gun
+32,2023-10-16,57.77,moving_average_4w,True,Supersoaker Water Gun
+33,2023-09-25,64.25,moving_average_4w,True,Teddy Bear
+33,2023-10-02,64.06,moving_average_4w,True,Teddy Bear
+33,2023-10-09,66.83,moving_average_4w,True,Teddy Bear
+33,2023-10-16,68.54,moving_average_4w,True,Teddy Bear
+34,2023-09-25,106.75,moving_average_4w,True,Toy Robot
+34,2023-10-02,98.94,moving_average_4w,True,Toy Robot
+34,2023-10-09,83.92,moving_average_4w,True,Toy Robot
+34,2023-10-16,99.15,moving_average_4w,True,Toy Robot
+35,2023-09-25,20.5,moving_average_4w,True,Uno Card Game
+35,2023-10-02,11.12,moving_average_4w,True,Uno Card Game
+35,2023-10-09,8.66,moving_average_4w,True,Uno Card Game
+35,2023-10-16,10.82,moving_average_4w,True,Uno Card Game
+1,2023-09-25,496.7,linear_regression_lags,False,Action Figure
+1,2023-10-02,516.92,linear_regression_lags,False,Action Figure
+1,2023-10-09,534.34,linear_regression_lags,False,Action Figure
+1,2023-10-16,554.86,linear_regression_lags,False,Action Figure
+2,2023-09-25,409.07,linear_regression_lags,False,Animal Figures
+2,2023-10-02,421.02,linear_regression_lags,False,Animal Figures
+2,2023-10-09,411.7,linear_regression_lags,False,Animal Figures
+2,2023-10-16,420.23,linear_regression_lags,False,Animal Figures
+3,2023-09-25,1109.59,linear_regression_lags,False,Barrel O' Slime
+3,2023-10-02,1096.51,linear_regression_lags,False,Barrel O' Slime
+3,2023-10-09,1098.66,linear_regression_lags,False,Barrel O' Slime
+3,2023-10-16,1076.5,linear_regression_lags,False,Barrel O' Slime
+4,2023-09-25,39.77,linear_regression_lags,False,Chutes & Ladders
+4,2023-10-02,38.63,linear_regression_lags,False,Chutes & Ladders
+4,2023-10-09,39.67,linear_regression_lags,False,Chutes & Ladders
+4,2023-10-16,39.31,linear_regression_lags,False,Chutes & Ladders
+5,2023-09-25,46.8,linear_regression_lags,False,Classic Dominoes
+5,2023-10-02,47.6,linear_regression_lags,False,Classic Dominoes
+5,2023-10-09,48.0,linear_regression_lags,False,Classic Dominoes
+5,2023-10-16,48.88,linear_regression_lags,False,Classic Dominoes
+6,2023-09-25,760.5,linear_regression_lags,False,Colorbuds
+6,2023-10-02,795.17,linear_regression_lags,False,Colorbuds
+6,2023-10-09,858.22,linear_regression_lags,False,Colorbuds
+6,2023-10-16,889.28,linear_regression_lags,False,Colorbuds
+7,2023-09-25,254.46,linear_regression_lags,False,Dart Gun
+7,2023-10-02,257.6,linear_regression_lags,False,Dart Gun
+7,2023-10-09,274.53,linear_regression_lags,False,Dart Gun
+7,2023-10-16,279.56,linear_regression_lags,False,Dart Gun
+8,2023-09-25,774.69,linear_regression_lags,False,Deck Of Cards
+8,2023-10-02,783.58,linear_regression_lags,False,Deck Of Cards
+8,2023-10-09,808.73,linear_regression_lags,False,Deck Of Cards
+8,2023-10-16,823.75,linear_regression_lags,False,Deck Of Cards
+9,2023-09-25,497.33,linear_regression_lags,False,Dino Egg
+9,2023-10-02,486.71,linear_regression_lags,False,Dino Egg
+9,2023-10-09,472.44,linear_regression_lags,False,Dino Egg
+9,2023-10-16,468.01,linear_regression_lags,False,Dino Egg
+10,2023-09-25,324.32,linear_regression_lags,False,Dinosaur Figures
+10,2023-10-02,325.68,linear_regression_lags,False,Dinosaur Figures
+10,2023-10-09,325.01,linear_regression_lags,False,Dinosaur Figures
+10,2023-10-16,323.29,linear_regression_lags,False,Dinosaur Figures
+11,2023-09-25,174.42,linear_regression_lags,False,Etch A Sketch
+11,2023-10-02,185.62,linear_regression_lags,False,Etch A Sketch
+11,2023-10-09,195.56,linear_regression_lags,False,Etch A Sketch
+11,2023-10-16,204.45,linear_regression_lags,False,Etch A Sketch
+12,2023-09-25,205.01,linear_regression_lags,False,Foam Disk Launcher
+12,2023-10-02,211.52,linear_regression_lags,False,Foam Disk Launcher
+12,2023-10-09,221.37,linear_regression_lags,False,Foam Disk Launcher
+12,2023-10-16,229.09,linear_regression_lags,False,Foam Disk Launcher
+13,2023-09-25,238.94,linear_regression_lags,False,Gamer Headphones
+13,2023-10-02,241.38,linear_regression_lags,False,Gamer Headphones
+13,2023-10-09,248.42,linear_regression_lags,False,Gamer Headphones
+13,2023-10-16,252.49,linear_regression_lags,False,Gamer Headphones
+14,2023-09-25,305.09,linear_regression_lags,False,Glass Marbles
+14,2023-10-02,323.47,linear_regression_lags,False,Glass Marbles
+14,2023-10-09,332.89,linear_regression_lags,False,Glass Marbles
+14,2023-10-16,350.33,linear_regression_lags,False,Glass Marbles
+15,2023-09-25,307.71,linear_regression_lags,False,Hot Wheels 5-Pack
+15,2023-10-02,307.04,linear_regression_lags,False,Hot Wheels 5-Pack
+15,2023-10-09,301.43,linear_regression_lags,False,Hot Wheels 5-Pack
+15,2023-10-16,297.79,linear_regression_lags,False,Hot Wheels 5-Pack
+16,2023-09-25,66.46,linear_regression_lags,False,Jenga
+16,2023-10-02,79.94,linear_regression_lags,False,Jenga
+16,2023-10-09,96.49,linear_regression_lags,False,Jenga
+16,2023-10-16,107.65,linear_regression_lags,False,Jenga
+17,2023-09-25,229.65,linear_regression_lags,False,Kids Makeup Kit
+17,2023-10-02,229.03,linear_regression_lags,False,Kids Makeup Kit
+17,2023-10-09,237.98,linear_regression_lags,False,Kids Makeup Kit
+17,2023-10-16,242.73,linear_regression_lags,False,Kids Makeup Kit
+18,2023-09-25,555.92,linear_regression_lags,False,Lego Bricks
+18,2023-10-02,566.95,linear_regression_lags,False,Lego Bricks
+18,2023-10-09,578.24,linear_regression_lags,False,Lego Bricks
+18,2023-10-16,589.27,linear_regression_lags,False,Lego Bricks
+19,2023-09-25,1026.07,linear_regression_lags,False,Magic Sand
+19,2023-10-02,1013.59,linear_regression_lags,False,Magic Sand
+19,2023-10-09,1021.03,linear_regression_lags,False,Magic Sand
+19,2023-10-16,1016.85,linear_regression_lags,False,Magic Sand
+20,2023-09-25,20.08,linear_regression_lags,False,Mini Basketball Hoop
+20,2023-10-02,21.84,linear_regression_lags,False,Mini Basketball Hoop
+20,2023-10-09,22.69,linear_regression_lags,False,Mini Basketball Hoop
+20,2023-10-16,23.29,linear_regression_lags,False,Mini Basketball Hoop
+21,2023-09-25,453.21,linear_regression_lags,False,Mini Ping Pong Set
+21,2023-10-02,429.07,linear_regression_lags,False,Mini Ping Pong Set
+21,2023-10-09,435.71,linear_regression_lags,False,Mini Ping Pong Set
+21,2023-10-16,412.77,linear_regression_lags,False,Mini Ping Pong Set
+22,2023-09-25,39.05,linear_regression_lags,False,Monopoly
+22,2023-10-02,38.72,linear_regression_lags,False,Monopoly
+22,2023-10-09,38.84,linear_regression_lags,False,Monopoly
+22,2023-10-16,37.74,linear_regression_lags,False,Monopoly
+23,2023-09-25,98.94,linear_regression_lags,False,Mr. Potatohead
+23,2023-10-02,107.1,linear_regression_lags,False,Mr. Potatohead
+23,2023-10-09,109.67,linear_regression_lags,False,Mr. Potatohead
+23,2023-10-16,116.58,linear_regression_lags,False,Mr. Potatohead
+24,2023-09-25,424.77,linear_regression_lags,False,Nerf Gun
+24,2023-10-02,412.84,linear_regression_lags,False,Nerf Gun
+24,2023-10-09,392.5,linear_regression_lags,False,Nerf Gun
+24,2023-10-16,382.64,linear_regression_lags,False,Nerf Gun
+25,2023-09-25,1258.59,linear_regression_lags,False,PlayDoh Can
+25,2023-10-02,1248.21,linear_regression_lags,False,PlayDoh Can
+25,2023-10-09,1221.8,linear_regression_lags,False,PlayDoh Can
+25,2023-10-16,1215.37,linear_regression_lags,False,PlayDoh Can
+26,2023-09-25,68.87,linear_regression_lags,False,PlayDoh Playset
+26,2023-10-02,65.67,linear_regression_lags,False,PlayDoh Playset
+26,2023-10-09,72.0,linear_regression_lags,False,PlayDoh Playset
+26,2023-10-16,70.89,linear_regression_lags,False,PlayDoh Playset
+27,2023-09-25,210.31,linear_regression_lags,False,PlayDoh Toolkit
+27,2023-10-02,216.76,linear_regression_lags,False,PlayDoh Toolkit
+27,2023-10-09,219.97,linear_regression_lags,False,PlayDoh Toolkit
+27,2023-10-16,224.5,linear_regression_lags,False,PlayDoh Toolkit
+28,2023-09-25,680.83,linear_regression_lags,False,Playfoam
+28,2023-10-02,673.65,linear_regression_lags,False,Playfoam
+28,2023-10-09,680.4,linear_regression_lags,False,Playfoam
+28,2023-10-16,678.84,linear_regression_lags,False,Playfoam
+29,2023-09-25,49.52,linear_regression_lags,False,Plush Pony
+29,2023-10-02,53.81,linear_regression_lags,False,Plush Pony
+29,2023-10-09,57.47,linear_regression_lags,False,Plush Pony
+29,2023-10-16,59.89,linear_regression_lags,False,Plush Pony
+30,2023-09-25,398.03,linear_regression_lags,False,Rubik's Cube
+30,2023-10-02,404.46,linear_regression_lags,False,Rubik's Cube
+30,2023-10-09,424.57,linear_regression_lags,False,Rubik's Cube
+30,2023-10-16,433.3,linear_regression_lags,False,Rubik's Cube
+31,2023-09-25,436.18,linear_regression_lags,False,Splash Balls
+31,2023-10-02,454.31,linear_regression_lags,False,Splash Balls
+31,2023-10-09,489.6,linear_regression_lags,False,Splash Balls
+31,2023-10-16,506.79,linear_regression_lags,False,Splash Balls
+32,2023-09-25,66.85,linear_regression_lags,False,Supersoaker Water Gun
+32,2023-10-02,66.71,linear_regression_lags,False,Supersoaker Water Gun
+32,2023-10-09,70.42,linear_regression_lags,False,Supersoaker Water Gun
+32,2023-10-16,72.54,linear_regression_lags,False,Supersoaker Water Gun
+33,2023-09-25,68.9,linear_regression_lags,False,Teddy Bear
+33,2023-10-02,69.6,linear_regression_lags,False,Teddy Bear
+33,2023-10-09,69.56,linear_regression_lags,False,Teddy Bear
+33,2023-10-16,70.44,linear_regression_lags,False,Teddy Bear
+34,2023-09-25,100.02,linear_regression_lags,False,Toy Robot
+34,2023-10-02,108.11,linear_regression_lags,False,Toy Robot
+34,2023-10-09,104.78,linear_regression_lags,False,Toy Robot
+34,2023-10-16,111.79,linear_regression_lags,False,Toy Robot
+35,2023-09-25,15.54,linear_regression_lags,False,Uno Card Game
+35,2023-10-02,15.66,linear_regression_lags,False,Uno Card Game
+35,2023-10-09,17.13,linear_regression_lags,False,Uno Card Game
+35,2023-10-16,18.87,linear_regression_lags,False,Uno Card Game

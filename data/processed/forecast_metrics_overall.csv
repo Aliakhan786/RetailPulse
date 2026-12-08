@@ -1,0 +1,5 @@
+model,mae_units,rmse_units,mae_pct_of_avg_weekly_units,product_weeks,period,selected
+moving_average_4w,80.89267676767676,133.8412520299683,18.292940598695704,396,validation,True
+linear_regression_lags,85.00442222404402,145.14093927048964,19.222764142627906,396,validation,False
+moving_average_4w,71.79473039215686,107.43384521096564,19.87923393801196,408,test,True
+linear_regression_lags,69.66836554384099,100.04346790377399,19.2904650405407,408,test,False
