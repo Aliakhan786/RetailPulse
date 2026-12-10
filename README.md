@@ -82,7 +82,7 @@ docs/            project_overview, database_schema, business_rules, methodology,
    ```powershell
    .\.venv\Scripts\python.exe -m unittest discover -s tests
    ```
-8. **Open the dashboard:** open `powerbi\RetailPulse.pbix` in Power BI Desktop and click **Refresh**.
+8. **Open the dashboard:** double-click `powerbi\RetailPulse.pbip` (Power BI Project) and click **Refresh**. If your project folder is not `C:\projects\RetailPulse`, change the `DataFolder` parameter (**Transform data > Edit parameters**).
 
 > To skip typing the password, save it in your own `%APPDATA%\postgresql\pgpass.conf` (format `127.0.0.1:5432:*:postgres:YOUR_PASSWORD`). That file is outside the project and is listed in `.gitignore`.
 
