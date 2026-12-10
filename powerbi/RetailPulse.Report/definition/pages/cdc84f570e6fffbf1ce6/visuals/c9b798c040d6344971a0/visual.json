@@ -2,102 +2,69 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "c9b798c040d6344971a0",
   "position": {
-    "x": 648,
+    "x": 24,
     "y": 180,
     "z": 12000,
-    "height": 120,
-    "width": 608,
+    "height": 250,
+    "width": 616,
     "tabOrder": 12000
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "forecast_metrics"
+                      "Entity": "forecast_weekly"
                     }
                   },
-                  "Property": "period"
+                  "Property": "week_start"
                 }
               },
-              "queryRef": "forecast_metrics.period",
-              "nativeQueryRef": "period"
-            },
+              "queryRef": "forecast_weekly.week_start",
+              "nativeQueryRef": "week_start",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Weekly Units"
+                }
+              },
+              "queryRef": "_Measures.Weekly Units",
+              "nativeQueryRef": "Weekly Units"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "forecast_metrics"
+                      "Entity": "forecast_weekly"
                     }
                   },
-                  "Property": "model_label"
+                  "Property": "series"
                 }
               },
-              "queryRef": "forecast_metrics.model_label",
-              "nativeQueryRef": "model_label"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "forecast_metrics"
-                    }
-                  },
-                  "Property": "mae_units"
-                }
-              },
-              "queryRef": "forecast_metrics.mae_units",
-              "nativeQueryRef": "mae_units"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "forecast_metrics"
-                    }
-                  },
-                  "Property": "rmse_units"
-                }
-              },
-              "queryRef": "forecast_metrics.rmse_units",
-              "nativeQueryRef": "rmse_units"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "forecast_metrics"
-                    }
-                  },
-                  "Property": "mae_pct_of_avg_weekly_units"
-                }
-              },
-              "queryRef": "forecast_metrics.mae_pct_of_avg_weekly_units",
-              "nativeQueryRef": "mae_pct_of_avg_weekly_units"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "forecast_metrics"
-                    }
-                  },
-                  "Property": "selected"
-                }
-              },
-              "queryRef": "forecast_metrics.selected",
-              "nativeQueryRef": "selected"
+              "queryRef": "forecast_weekly.series",
+              "nativeQueryRef": "series"
             }
           ]
         }
@@ -109,18 +76,181 @@
               "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "forecast_metrics"
+                    "Entity": "forecast_weekly"
                   }
                 },
-                "Property": "period"
+                "Property": "week_start"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ]
       }
     },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Custom'"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A44'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "88L"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E3E8EF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -134,7 +264,32 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Model accuracy on unseen weeks (one week ahead)'"
+                  "Value": "'Weekly units: actual, test predictions and 4-week forecast (pick a product)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A44'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
                 }
               }
             }

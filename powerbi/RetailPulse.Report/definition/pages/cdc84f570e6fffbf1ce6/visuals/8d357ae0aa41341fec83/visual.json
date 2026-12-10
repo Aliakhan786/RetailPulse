@@ -3,50 +3,101 @@
   "name": "8d357ae0aa41341fec83",
   "position": {
     "x": 648,
-    "y": 308,
+    "y": 180,
     "z": 13000,
-    "height": 122,
+    "height": 120,
     "width": 608,
     "tabOrder": 13000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "tableEx",
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_product"
+                      "Entity": "forecast_metrics"
                     }
                   },
-                  "Property": "product_name"
+                  "Property": "period"
                 }
               },
-              "queryRef": "dim_product.product_name",
-              "nativeQueryRef": "product_name",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
+              "queryRef": "forecast_metrics.period",
+              "nativeQueryRef": "period"
+            },
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "_Measures"
+                      "Entity": "forecast_metrics"
                     }
                   },
-                  "Property": "Demand Change vs Last Year %"
+                  "Property": "model_label"
                 }
               },
-              "queryRef": "_Measures.Demand Change vs Last Year %",
-              "nativeQueryRef": "Demand Change vs Last Year %"
+              "queryRef": "forecast_metrics.model_label",
+              "nativeQueryRef": "model_label"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "mae_units"
+                }
+              },
+              "queryRef": "forecast_metrics.mae_units",
+              "nativeQueryRef": "mae_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "rmse_units"
+                }
+              },
+              "queryRef": "forecast_metrics.rmse_units",
+              "nativeQueryRef": "rmse_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "mae_pct_of_avg_weekly_units"
+                }
+              },
+              "queryRef": "forecast_metrics.mae_pct_of_avg_weekly_units",
+              "nativeQueryRef": "mae_pct_of_avg_weekly_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "selected"
+                }
+              },
+              "queryRef": "forecast_metrics.selected",
+              "nativeQueryRef": "selected"
             }
           ]
         }
@@ -55,13 +106,13 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "forecast_metrics"
                   }
                 },
-                "Property": "Demand Change vs Last Year %"
+                "Property": "period"
               }
             },
             "direction": "Descending"
@@ -69,42 +120,135 @@
         ]
       }
     },
-    "objects": {
-      "categoryAxis": [
+    "visualContainerObjects": {
+      "dropShadow": [
         {
           "properties": {
-            "showAxisTitle": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
-            "fontSize": {
+            "preset": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "'Custom'"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A44'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "88L"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "90L"
                 }
               }
             }
           }
         }
       ],
-      "valueAxis": [
+      "border": [
         {
           "properties": {
-            "showAxisTitle": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E3E8EF'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
                 }
               }
             }
           }
         }
-      ]
-    },
-    "visualContainerObjects": {
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "title": [
         {
           "properties": {
@@ -118,7 +262,32 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Demand change: last 8 weeks vs same weeks last year'"
+                  "Value": "'Model accuracy on unseen weeks (one week ahead)'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2A44'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
                 }
               }
             }

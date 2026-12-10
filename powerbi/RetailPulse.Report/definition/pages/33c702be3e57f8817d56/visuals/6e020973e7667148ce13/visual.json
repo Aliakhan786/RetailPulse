@@ -3,9 +3,9 @@
   "name": "6e020973e7667148ce13",
   "position": {
     "x": 16,
-    "y": 40,
+    "y": 4,
     "z": 2000,
-    "height": 34,
+    "height": 44,
     "width": 600,
     "tabOrder": 2000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Snapshot 30 Sep 2023 · reorder point = avg daily demand × 7-day lead time + safety stock",
+                    "value": "Inventory Monitoring",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#666666"
+                      "fontSize": "18pt",
+                      "color": "#FFFFFF",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

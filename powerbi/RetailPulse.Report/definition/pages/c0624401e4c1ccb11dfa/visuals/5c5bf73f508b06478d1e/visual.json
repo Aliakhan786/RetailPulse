@@ -3,9 +3,9 @@
   "name": "5c5bf73f508b06478d1e",
   "position": {
     "x": 16,
-    "y": 40,
+    "y": 4,
     "z": 2000,
-    "height": 34,
+    "height": 44,
     "width": 600,
     "tabOrder": 2000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Maven Toys (fictitious data) · Jan 2022 – Sep 2023 · inventory as of 30 Sep 2023",
+                    "value": "Executive Overview",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#666666"
+                      "fontSize": "18pt",
+                      "color": "#FFFFFF",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

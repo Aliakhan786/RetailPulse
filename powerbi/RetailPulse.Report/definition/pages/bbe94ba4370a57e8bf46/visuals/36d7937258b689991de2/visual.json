@@ -3,9 +3,9 @@
   "name": "36d7937258b689991de2",
   "position": {
     "x": 16,
-    "y": 40,
+    "y": 4,
     "z": 2000,
-    "height": 34,
+    "height": 44,
     "width": 600,
     "tabOrder": 2000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Year-over-year comparison uses only months that exist in both years (Jan–Sep)",
+                    "value": "Sales Analytics",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#666666"
+                      "fontSize": "18pt",
+                      "color": "#FFFFFF",
+                      "fontWeight": "bold"
                     }
                   }
                 ]
