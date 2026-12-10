@@ -42,7 +42,7 @@ data/            raw/ (source CSVs), processed/ (clean data and results), README
 database/        create_tables.sql, load_data.sql, analysis_queries.sql (20 queries: joins, CTEs, window functions)
 notebooks/       exploratory_analysis.ipynb (charts and findings)
 src/             data_cleaning, sales_analysis, inventory_analysis, forecasting, recommendations, data_export
-powerbi/         RetailPulse.pbix, measures.dax, theme, build guide, dashboard_screenshots/
+powerbi/         RetailPulse.pbip (+ .Report / .SemanticModel), measures.dax, theme, build guide, dashboard_screenshots/
 tests/           test_sales, test_inventory, test_forecasting, test_recommendations
 docs/            project_overview, database_schema, business_rules, methodology, limitations
 ```
