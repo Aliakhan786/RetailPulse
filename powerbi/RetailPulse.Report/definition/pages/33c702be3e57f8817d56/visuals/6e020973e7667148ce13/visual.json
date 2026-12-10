@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "6e020973e7667148ce13",
   "position": {
-    "x": 24,
-    "y": 44,
+    "x": 16,
+    "y": 40,
     "z": 2000,
-    "height": 24,
-    "width": 760,
+    "height": 34,
+    "width": 600,
     "tabOrder": 2000
   },
   "visual": {
@@ -22,7 +22,7 @@
                     "value": "Snapshot 30 Sep 2023 · reorder point = avg daily demand × 7-day lead time + safety stock",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "9pt",
                       "color": "#666666"
                     }
                   }

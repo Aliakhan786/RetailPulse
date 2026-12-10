@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
   "name": "3ccf78a6a820888a49cd",
   "position": {
-    "x": 800,
-    "y": 8,
+    "x": 624,
+    "y": 6,
     "z": 3000,
-    "height": 64,
-    "width": 116,
+    "height": 68,
+    "width": 150,
     "tabOrder": 3000
   },
   "visual": {
@@ -23,11 +23,11 @@
                       "Entity": "dim_date"
                     }
                   },
-                  "Property": "date"
+                  "Property": "year_month"
                 }
               },
-              "queryRef": "dim_date.date",
-              "nativeQueryRef": "date"
+              "queryRef": "dim_date.year_month",
+              "nativeQueryRef": "year_month"
             }
           ]
         }
@@ -40,7 +40,20 @@
             "mode": {
               "expr": {
                 "Literal": {
-                  "Value": "'Between'"
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -62,7 +75,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Date'"
+                  "Value": "'Date (month)'"
                 }
               }
             }
