@@ -1,0 +1,130 @@
+table _Measures
+
+	measure 'Total Revenue' = SUM ( fact_sales[revenue] )
+		formatString: \$#,0
+
+	measure 'Total Cost' = SUM ( fact_sales[cost] )
+		formatString: \$#,0
+
+	measure 'Total Profit' = SUM ( fact_sales[profit] )
+		formatString: \$#,0
+
+	measure 'Profit Margin %' = DIVIDE ( [Total Profit], [Total Revenue] )
+		formatString: 0.0%
+
+	measure 'Total Orders' = DISTINCTCOUNT ( fact_sales[order_id] )
+		formatString: #,0
+
+	measure 'Units Sold' = SUM ( fact_sales[quantity] )
+		formatString: #,0
+
+	measure 'Average Order Value' = DIVIDE ( [Total Revenue], [Total Orders] )
+		formatString: \$#,0.00
+
+	measure 'Revenue PY' = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+		formatString: \$#,0
+
+	measure 'Revenue YoY %' = VAR _firstSale = CALCULATE ( MIN ( fact_sales[order_date] ), REMOVEFILTERS () ) VAR _lastSale = CALCULATE ( MAX ( fact_sales[order_date] ), REMOVEFILTERS () ) VAR _dates = CALCULATETABLE ( VALUES ( dim_date[date] ), KEEPFILTERS ( dim_date[date] >= EDATE ( _firstSale, 12 ) && dim_date[date] <= _lastSale ) ) VAR _cur = CALCULATE ( [Total Revenue], _dates ) VAR _py = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( _dates ) ) RETURN IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+		formatString: 0.0%
+
+	measure 'Revenue Share %' = DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALLSELECTED ( dim_product ) ) )
+		formatString: 0.0%
+
+	measure 'Top 10 Products Revenue' = IF ( RANKX ( ALLSELECTED ( dim_product[product_name] ), [Total Revenue] ) <= 10, [Total Revenue] )
+		formatString: \$#,0
+
+	measure 'Top 10 Stores Revenue' = IF ( RANKX ( ALLSELECTED ( dim_store[store_name] ), [Total Revenue] ) <= 10, [Total Revenue] )
+		formatString: \$#,0
+
+	measure 'Bottom 5 Stores Revenue' = IF ( [Total Revenue] > 0 && RANKX ( FILTER ( ALLSELECTED ( dim_store[store_name] ), [Total Revenue] > 0 ), [Total Revenue], , ASC ) <= 5, [Total Revenue] )
+		formatString: \$#,0
+
+	measure 'Units In Stock' = SUM ( inventory_status[available_stock] )
+		formatString: #,0
+
+	measure 'Stock Value at Cost' = SUM ( inventory_status[stock_value_at_cost] )
+		formatString: \$#,0
+
+	measure 'Out of Stock Items' = CALCULATE ( COUNTROWS ( inventory_status ), inventory_status[stock_status] = "Out of stock" )
+		formatString: #,0
+
+	measure 'Items Needing Reorder' = CALCULATE ( COUNTROWS ( inventory_status ), inventory_status[reorder_needed] = TRUE () )
+		formatString: #,0
+
+	measure 'High Risk Items' = CALCULATE ( COUNTROWS ( inventory_status ), inventory_status[stockout_risk] = "High" )
+		formatString: #,0
+
+	measure 'Slow-Moving Items' = CALCULATE ( COUNTROWS ( inventory_status ), inventory_status[movement_class] IN { "Slow-moving", "Not selling" }, inventory_status[available_stock] > 0 )
+		formatString: #,0
+
+	measure 'Units To Reorder' = SUM ( inventory_status[suggested_reorder_qty] )
+		formatString: #,0
+
+	measure 'Reorder Cost' = SUM ( inventory_status[reorder_cost] )
+		formatString: \$#,0
+
+	measure 'Store-Product Items' = COUNTROWS ( inventory_status )
+		formatString: #,0
+
+	measure 'Actual Units' = CALCULATE ( SUM ( forecast_weekly[units] ), forecast_weekly[series] = "Actual" )
+		formatString: #,0
+
+	measure 'Forecast Units' = CALCULATE ( SUM ( forecast_weekly[units] ), forecast_weekly[series] = "Forecast" )
+		formatString: #,0
+
+	measure 'Test MAE % (Selected Model)' = CALCULATE ( MAX ( forecast_metrics[mae_pct_of_avg_weekly_units] ), forecast_metrics[period] = "test", forecast_metrics[selected] = TRUE () ) / 100
+		formatString: 0.0%
+
+	measure 'Products Increasing' = CALCULATE ( COUNTROWS ( demand_trend ), demand_trend[trend] = "Increasing" )
+		formatString: #,0
+
+	measure 'Products Decreasing' = CALCULATE ( COUNTROWS ( demand_trend ), demand_trend[trend] = "Decreasing" )
+		formatString: #,0
+
+	measure Recommendations = COUNTROWS ( recommendations )
+		formatString: #,0
+
+	measure 'High Priority Recommendations' = CALCULATE ( COUNTROWS ( recommendations ), recommendations[priority] = "High" )
+		formatString: #,0
+
+	measure 'Revenue per Store' = DIVIDE ( [Total Revenue], DISTINCTCOUNT ( fact_sales[store_id] ) )
+		formatString: \$#,0
+
+	measure 'Slow-Moving Stock Value' = CALCULATE ( SUM ( inventory_status[stock_value_at_cost] ), inventory_status[movement_class] IN { "Slow-moving", "Not selling" }, inventory_status[available_stock] > 0 )
+		formatString: \$#,0
+
+	measure 'Reorder Priority' = CALCULATE ( MIN ( inventory_status[reorder_priority_rank] ), inventory_status[reorder_needed] = TRUE () )
+		formatString: 0
+
+	measure 'Stock On Hand' = CALCULATE ( SUM ( inventory_status[available_stock] ), inventory_status[reorder_needed] = TRUE () )
+		formatString: #,0
+
+	measure 'Reorder Point' = CALCULATE ( SUM ( inventory_status[reorder_point] ), inventory_status[reorder_needed] = TRUE () )
+		formatString: #,0
+
+	measure 'Days of Cover' = CALCULATE ( SUM ( inventory_status[days_of_cover] ), inventory_status[reorder_needed] = TRUE () )
+		formatString: 0.0
+
+	measure 'Suggested Order Qty' = CALCULATE ( SUM ( inventory_status[suggested_reorder_qty] ), inventory_status[reorder_needed] = TRUE () )
+		formatString: #,0
+
+	measure 'Order Cost' = CALCULATE ( SUM ( inventory_status[reorder_cost] ), inventory_status[reorder_needed] = TRUE () )
+		formatString: \$#,0
+
+	measure 'Weekly Units' = SUM ( forecast_weekly[units] )
+		formatString: #,0
+
+	measure 'Demand Change vs Last Year %' = DIVIDE ( SUM ( demand_trend[change_vs_last_year_pct] ), 100 )
+		formatString: 0%
+
+	column Hidden
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Hidden
+
+	partition _Measures = m
+		mode: import
+		source = #table(type table [Hidden = text], {})
+
+	annotation PBI_ResultType = Table

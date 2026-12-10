@@ -1,0 +1,37 @@
+table forecast_weekly
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column week_start
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: week_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column units
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: units
+
+	column series
+		dataType: string
+		summarizeBy: none
+		sourceColumn: series
+
+	partition forecast_weekly = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "forecast_weekly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"product_id", Int64.Type}, {"week_start", type date}, {"units", type number}, {"series", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

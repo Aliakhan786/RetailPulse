@@ -25,10 +25,15 @@ Revenue PY = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) 
 
 Profit PY = CALCULATE ( [Total Profit], SAMEPERIODLASTYEAR ( dim_date[date] ) )
 
-// Only shown where last year has data (Jan-Sep 2023 vs Jan-Sep 2022).
+// Growth vs last year, using only dates that have a full year of history before them
+// (so with no filter it compares Jan-Sep 2023 with Jan-Sep 2022).
 Revenue YoY % =
-VAR py = [Revenue PY]
-RETURN IF ( NOT ISBLANK ( py ) && py <> 0, DIVIDE ( [Total Revenue] - py, py ) )
+VAR _firstSale = CALCULATE ( MIN ( fact_sales[order_date] ), REMOVEFILTERS () )
+VAR _lastSale = CALCULATE ( MAX ( fact_sales[order_date] ), REMOVEFILTERS () )
+VAR _dates = CALCULATETABLE ( VALUES ( dim_date[date] ), KEEPFILTERS ( dim_date[date] >= EDATE ( _firstSale, 12 ) && dim_date[date] <= _lastSale ) )
+VAR _cur = CALCULATE ( [Total Revenue], _dates )
+VAR _py = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( _dates ) )
+RETURN IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
 
 Revenue PM = CALCULATE ( [Total Revenue], DATEADD ( dim_date[date], -1, MONTH ) )
 
@@ -99,3 +104,37 @@ Recommendations = COUNTROWS ( recommendations )
 
 High Priority Recommendations =
 CALCULATE ( COUNTROWS ( recommendations ), recommendations[priority] = "High" )
+
+// ---------- Ranking helpers for Top N / Bottom N bar charts (blank outside the rank) ----------
+Top 10 Products Revenue = IF ( RANKX ( ALLSELECTED ( dim_product[product_name] ), [Total Revenue] ) <= 10, [Total Revenue] )
+
+Top 10 Stores Revenue = IF ( RANKX ( ALLSELECTED ( dim_store[store_name] ), [Total Revenue] ) <= 10, [Total Revenue] )
+
+Bottom 5 Stores Revenue =
+IF (
+    [Total Revenue] > 0
+        && RANKX ( FILTER ( ALLSELECTED ( dim_store[store_name] ), [Total Revenue] > 0 ), [Total Revenue], , ASC ) <= 5,
+    [Total Revenue]
+)
+
+Store-Product Items = COUNTROWS ( inventory_status )
+
+// ---------- Helpers used by the report visuals ----------
+Slow-Moving Stock Value = CALCULATE ( SUM ( inventory_status[stock_value_at_cost] ), inventory_status[movement_class] IN { "Slow-moving", "Not selling" }, inventory_status[available_stock] > 0 )
+
+Reorder Priority = CALCULATE ( MIN ( inventory_status[reorder_priority_rank] ), inventory_status[reorder_needed] = TRUE () )
+
+Stock On Hand = CALCULATE ( SUM ( inventory_status[available_stock] ), inventory_status[reorder_needed] = TRUE () )
+
+Reorder Point = CALCULATE ( SUM ( inventory_status[reorder_point] ), inventory_status[reorder_needed] = TRUE () )
+
+Days of Cover = CALCULATE ( SUM ( inventory_status[days_of_cover] ), inventory_status[reorder_needed] = TRUE () )
+
+Suggested Order Qty = CALCULATE ( SUM ( inventory_status[suggested_reorder_qty] ), inventory_status[reorder_needed] = TRUE () )
+
+Order Cost = CALCULATE ( SUM ( inventory_status[reorder_cost] ), inventory_status[reorder_needed] = TRUE () )
+
+Weekly Units = SUM ( forecast_weekly[units] )
+
+Demand Change vs Last Year % = DIVIDE ( SUM ( demand_trend[change_vs_last_year_pct] ), 100 )
+

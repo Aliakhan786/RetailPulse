@@ -1,0 +1,59 @@
+table recommendations
+
+	column recommendation_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: recommendation_id
+
+	column rule
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rule
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column product_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column problem
+		dataType: string
+		summarizeBy: none
+		sourceColumn: problem
+
+	column supporting_metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: supporting_metric
+
+	column recommendation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: recommendation
+
+	column reason
+		dataType: string
+		summarizeBy: none
+		sourceColumn: reason
+
+	column priority
+		dataType: string
+		summarizeBy: none
+		sourceColumn: priority
+
+	partition recommendations = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "recommendations.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"recommendation_id", type text}, {"rule", type text}, {"product_id", Int64.Type}, {"product_name", type text}, {"problem", type text}, {"supporting_metric", type text}, {"recommendation", type text}, {"reason", type text}, {"priority", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

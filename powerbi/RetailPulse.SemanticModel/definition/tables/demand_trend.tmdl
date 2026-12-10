@@ -1,0 +1,54 @@
+table demand_trend
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column recent_avg
+		dataType: double
+		summarizeBy: none
+		sourceColumn: recent_avg
+
+	column same_weeks_last_year_avg
+		dataType: double
+		summarizeBy: none
+		sourceColumn: same_weeks_last_year_avg
+
+	column change_vs_last_year_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: change_vs_last_year_pct
+
+	column previous_weeks_avg
+		dataType: double
+		summarizeBy: none
+		sourceColumn: previous_weeks_avg
+
+	column change_vs_previous_weeks_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: change_vs_previous_weeks_pct
+
+	column trend
+		dataType: string
+		summarizeBy: none
+		sourceColumn: trend
+
+	column trend_basis
+		dataType: string
+		summarizeBy: none
+		sourceColumn: trend_basis
+
+	partition demand_trend = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "demand_trend.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"product_id", Int64.Type}, {"recent_avg", type number}, {"same_weeks_last_year_avg", type number}, {"change_vs_last_year_pct", type number}, {"previous_weeks_avg", type number}, {"change_vs_previous_weeks_pct", type number}, {"trend", type text}, {"trend_basis", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

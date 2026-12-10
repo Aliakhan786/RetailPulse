@@ -1,0 +1,54 @@
+table forecast_metrics
+
+	column model
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model
+
+	column mae_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: mae_units
+
+	column rmse_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: rmse_units
+
+	column mae_pct_of_avg_weekly_units
+		dataType: double
+		summarizeBy: none
+		sourceColumn: mae_pct_of_avg_weekly_units
+
+	column product_weeks
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_weeks
+
+	column period
+		dataType: string
+		summarizeBy: none
+		sourceColumn: period
+
+	column selected
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: selected
+
+	column model_label
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_label
+
+	partition forecast_metrics = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "forecast_metrics.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"model", type text}, {"mae_units", type number}, {"rmse_units", type number}, {"mae_pct_of_avg_weekly_units", type number}, {"product_weeks", Int64.Type}, {"period", type text}, {"selected", type logical}, {"model_label", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,3 @@
+expression DataFolder = "C:\projects\RetailPulse\data\processed\powerbi\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+	annotation PBI_ResultType = Text

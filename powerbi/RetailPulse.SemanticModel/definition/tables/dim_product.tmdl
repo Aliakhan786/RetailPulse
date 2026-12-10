@@ -1,0 +1,46 @@
+table dim_product
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column product_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column unit_cost
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: none
+		sourceColumn: unit_cost
+
+	column selling_price
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: none
+		sourceColumn: selling_price
+
+	column list_margin_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: list_margin_pct
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "dim_product.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"product_id", Int64.Type}, {"product_name", type text}, {"category", type text}, {"unit_cost", type number}, {"selling_price", type number}, {"list_margin_pct", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -106,7 +106,7 @@ def build_exports() -> dict[str, pd.DataFrame]:
     metrics["model_label"] = metrics["model"].map({"moving_average_4w": "4-week moving average",
                                                    "linear_regression_lags": "Linear regression (lags 1-4)"})
     trend = pd.read_csv(P / "demand_trend.csv").drop(columns=["product_name"])
-    recs = pd.read_csv(P / "recommendations.csv").drop(columns=["product_name", "category"])
+    recs = pd.read_csv(P / "recommendations.csv").drop(columns=["category"])
 
     k = {
         "Total Revenue": fact_sales["revenue"].sum(),

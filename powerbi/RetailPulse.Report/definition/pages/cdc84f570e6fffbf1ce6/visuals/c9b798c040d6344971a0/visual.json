@@ -1,0 +1,147 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "c9b798c040d6344971a0",
+  "position": {
+    "x": 648,
+    "y": 180,
+    "z": 12000,
+    "height": 120,
+    "width": 608,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "forecast_metrics.period",
+              "nativeQueryRef": "period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "model_label"
+                }
+              },
+              "queryRef": "forecast_metrics.model_label",
+              "nativeQueryRef": "model_label"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "mae_units"
+                }
+              },
+              "queryRef": "forecast_metrics.mae_units",
+              "nativeQueryRef": "mae_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "rmse_units"
+                }
+              },
+              "queryRef": "forecast_metrics.rmse_units",
+              "nativeQueryRef": "rmse_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "mae_pct_of_avg_weekly_units"
+                }
+              },
+              "queryRef": "forecast_metrics.mae_pct_of_avg_weekly_units",
+              "nativeQueryRef": "mae_pct_of_avg_weekly_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forecast_metrics"
+                    }
+                  },
+                  "Property": "selected"
+                }
+              },
+              "queryRef": "forecast_metrics.selected",
+              "nativeQueryRef": "selected"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "forecast_metrics"
+                  }
+                },
+                "Property": "period"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Model accuracy on unseen weeks (one week ahead)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","_Measures","fact_sales","dim_date","dim_product","dim_store","inventory_status","forecast_weekly","forecast_metrics","demand_trend","recommendations"]
+
+ref table _Measures
+ref table fact_sales
+ref table dim_date
+ref table dim_product
+ref table dim_store
+ref table inventory_status
+ref table forecast_weekly
+ref table forecast_metrics
+ref table demand_trend
+ref table recommendations

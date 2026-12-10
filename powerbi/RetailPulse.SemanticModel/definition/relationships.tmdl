@@ -1,0 +1,35 @@
+relationship fact_sales_order_date_dim_date
+	fromColumn: fact_sales.order_date
+	toColumn: dim_date.date
+
+relationship fact_sales_product_id_dim_product
+	fromColumn: fact_sales.product_id
+	toColumn: dim_product.product_id
+
+relationship fact_sales_store_id_dim_store
+	fromColumn: fact_sales.store_id
+	toColumn: dim_store.store_id
+
+relationship inventory_status_product_id_dim_product
+	fromColumn: inventory_status.product_id
+	toColumn: dim_product.product_id
+
+relationship inventory_status_store_id_dim_store
+	fromColumn: inventory_status.store_id
+	toColumn: dim_store.store_id
+
+relationship forecast_weekly_product_id_dim_product
+	fromColumn: forecast_weekly.product_id
+	toColumn: dim_product.product_id
+
+relationship forecast_weekly_week_start_dim_date
+	fromColumn: forecast_weekly.week_start
+	toColumn: dim_date.date
+
+relationship demand_trend_product_id_dim_product
+	fromColumn: demand_trend.product_id
+	toColumn: dim_product.product_id
+
+relationship recommendations_product_id_dim_product
+	fromColumn: recommendations.product_id
+	toColumn: dim_product.product_id

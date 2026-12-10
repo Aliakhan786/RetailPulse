@@ -1,0 +1,75 @@
+table fact_sales
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_date
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: store_id
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: quantity
+
+	column unit_price
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column unit_cost
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: none
+		sourceColumn: unit_cost
+
+	column revenue
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: sum
+		sourceColumn: revenue
+
+	column cost
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: sum
+		sourceColumn: cost
+
+	column profit
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: sum
+		sourceColumn: profit
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "fact_sales.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"order_id", Int64.Type}, {"order_date", type date}, {"store_id", Int64.Type}, {"product_id", Int64.Type}, {"quantity", Int64.Type}, {"unit_price", type number}, {"unit_cost", type number}, {"revenue", type number}, {"cost", type number}, {"profit", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

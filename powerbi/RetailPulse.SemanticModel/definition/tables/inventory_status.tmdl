@@ -1,0 +1,137 @@
+table inventory_status
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: store_id
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column has_inventory_record
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: has_inventory_record
+
+	column available_stock
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: available_stock
+
+	column avg_daily_demand
+		dataType: double
+		summarizeBy: none
+		sourceColumn: avg_daily_demand
+
+	column demand_std
+		dataType: double
+		summarizeBy: none
+		sourceColumn: demand_std
+
+	column safety_stock
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: safety_stock
+
+	column reorder_point
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: reorder_point
+
+	column target_stock
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: target_stock
+
+	column days_of_cover
+		dataType: double
+		summarizeBy: none
+		sourceColumn: days_of_cover
+
+	column suggested_reorder_qty
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: suggested_reorder_qty
+
+	column reorder_needed
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: reorder_needed
+
+	column reorder_priority_rank
+		dataType: double
+		summarizeBy: none
+		sourceColumn: reorder_priority_rank
+
+	column reorder_cost
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: sum
+		sourceColumn: reorder_cost
+
+	column stock_value_at_cost
+		dataType: double
+		formatString: \$#,0.00
+		summarizeBy: sum
+		sourceColumn: stock_value_at_cost
+
+	column stock_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: stock_status
+
+	column stockout_risk
+		dataType: string
+		summarizeBy: none
+		sourceColumn: stockout_risk
+
+	column movement_class
+		dataType: string
+		summarizeBy: none
+		sourceColumn: movement_class
+
+	column not_sold_long_period
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: not_sold_long_period
+
+	column last_sale
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: last_sale
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column days_since_last_sale
+		dataType: double
+		summarizeBy: none
+		sourceColumn: days_since_last_sale
+
+	column snapshot_date
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: snapshot_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition inventory_status = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "inventory_status.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"store_id", Int64.Type}, {"product_id", Int64.Type}, {"has_inventory_record", type logical}, {"available_stock", type number}, {"avg_daily_demand", type number}, {"demand_std", type number}, {"safety_stock", Int64.Type}, {"reorder_point", Int64.Type}, {"target_stock", Int64.Type}, {"days_of_cover", type number}, {"suggested_reorder_qty", Int64.Type}, {"reorder_needed", type logical}, {"reorder_priority_rank", type number}, {"reorder_cost", type number}, {"stock_value_at_cost", type number}, {"stock_status", type text}, {"stockout_risk", type text}, {"movement_class", type text}, {"not_sold_long_period", type logical}, {"last_sale", type date}, {"days_since_last_sale", type number}, {"snapshot_date", type date}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

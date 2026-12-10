@@ -53,7 +53,7 @@ Delete any relationship Power BI created automatically that is not in this list.
 ## Step 3: Measures and theme
 
 1. Go to **Home > Enter data**, name the table `_Measures` and click **Load**.
-2. Select `_Measures` and choose **Modeling > New measure**. Copy each measure from [`measures.dax`](measures.dax), **one at a time**.
+2. Faster: open **TMDL view** (left bar), paste the whole of [`setup_script.tmdl`](setup_script.tmdl) and click **Apply**. It creates every measure with its format and all 9 relationships. (Or add each measure from [`measures.dax`](measures.dax) with **Modeling > New measure**.)
 3. Format the measures:
    - `Profit Margin %`, `Revenue YoY %`, `Revenue MoM %`, `Revenue Share %` and `Test MAE % (Selected Model)`: **Percentage**, 1 decimal.
    - Money measures: **Currency**, 0 decimals.

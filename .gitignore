@@ -24,3 +24,7 @@ data/processed/sales_clean.csv
 
 # Power BI fact table (43 MB; run src/data_export.py to recreate)
 data/processed/powerbi/fact_sales.csv
+
+# Power BI project local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
