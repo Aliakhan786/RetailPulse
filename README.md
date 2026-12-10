@@ -23,6 +23,18 @@ The dashboard's numbers are validated against both SQL and Python.
 
 ## Dashboard
 
+**Executive Overview**
+![Executive Overview](powerbi/dashboard_screenshots/1_executive_overview.png)
+
+**Sales Analytics**
+![Sales Analytics](powerbi/dashboard_screenshots/2_sales_analytics.png)
+
+**Inventory Monitoring**
+![Inventory Monitoring](powerbi/dashboard_screenshots/3_inventory_monitoring.png)
+
+**Forecasting & Recommendations**
+![Forecasting & Recommendations](powerbi/dashboard_screenshots/4_forecasting_recommendations.png)
+
 A 4-page Power BI report, saved as a Power BI Project ([powerbi/RetailPulse.pbip](powerbi/RetailPulse.pbip)), so every page, visual and DAX measure is readable text in this repository.
 
 | Page | What it shows |
