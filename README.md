@@ -19,16 +19,20 @@ The dashboard's numbers are validated against both SQL and Python.
 | Forecast | 4-week moving average, about 20% MAE on unseen weeks (the regression did not beat it) |
 | Actions | 91 explainable recommendations, 32 High priority |
 | Quality | 81 unit tests; Python = PostgreSQL = Power BI on every headline number |
+| Dashboard | 4-page Power BI report, 39 DAX measures, 4 slicers on every page |
 
 ## Dashboard
 
-| Executive Overview | Sales Analytics |
-|---|---|
-| ![](powerbi/dashboard_screenshots/1_executive_overview.png) | ![](powerbi/dashboard_screenshots/2_sales_analytics.png) |
-| **Inventory Monitoring** | **Forecasting & Recommendations** |
-| ![](powerbi/dashboard_screenshots/3_inventory_monitoring.png) | ![](powerbi/dashboard_screenshots/4_forecasting_recommendations.png) |
+A 4-page Power BI report, saved as a Power BI Project ([powerbi/RetailPulse.pbip](powerbi/RetailPulse.pbip)), so every page, visual and DAX measure is readable text in this repository.
 
-Slicers: Date, Category, Store and Product, synced across all pages. The build steps are in [powerbi/POWERBI_BUILD_GUIDE.md](powerbi/POWERBI_BUILD_GUIDE.md).
+| Page | What it shows |
+|---|---|
+| **1. Executive Overview** | Revenue, profit, margin, orders, units and average order value; monthly revenue trend; revenue by category and store location; top 10 products; margin by category; reorder and priority-action alerts |
+| **2. Sales Analytics** | Growth vs last year; 2022 vs 2023 by month; product performance matrix; top 10 and bottom 5 stores; revenue by city |
+| **3. Inventory Monitoring** | Stock, stock value, out-of-stock, reorder and slow-moving counts; stock status; stockout risk by category; cash in slow-moving stock; reorder list ranked by urgency |
+| **4. Forecasting & Recommendations** | Actual vs forecast weekly units; model accuracy table; demand trend vs last year; all 91 recommendations with problem, metric, action, reason and priority |
+
+Every page has Date, Category, Store and Product slicers. All 39 DAX measures are in [powerbi/measures.dax](powerbi/measures.dax), and every card was checked against SQL and Python (see [Methodology](docs/methodology.md)).
 
 ## Modules
 1. **Sales performance** ([src/sales_analysis.py](src/sales_analysis.py)): KPIs, monthly and quarterly trends, year-over-year growth, top and bottom products and stores, categories, store locations, and why the margin fell (mix vs rate).
